@@ -1,0 +1,1379 @@
+{
+  "hitCount": 33,
+  "nextCursorMark": "AoIIQEz45Cg0NzY1NzA3Nw==",
+  "results": [
+    {
+      "id": "42292258",
+      "source": "MED",
+      "pmid": "42292258",
+      "pmcid": "PMC13253488",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC13253488"
+        ]
+      },
+      "doi": "10.3389/fmed.2026.1851178",
+      "title": "Trametinib as second-line therapy for advanced KRAS G12C-mutant non-small cell lung cancer: a single-center clinical analysis of 20 cases.",
+      "authorString": "Wang X, Yu J.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Wang X",
+            "lastName": "Wang",
+            "firstName": "Xinhui",
+            "initials": "X",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Heping Hospital Affiliated to Changzhi Medical College, Changzhi, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Yu J",
+            "lastName": "Yu",
+            "firstName": "Junyan",
+            "initials": "J",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Heping Hospital Affiliated to Changzhi Medical College, Changzhi, China."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "altmetrics",
+          "supporting_data"
+        ]
+      },
+      "journalInfo": {
+        "volume": "13",
+        "journalIssueId": 4110742,
+        "dateOfPublication": "2026 ",
+        "monthOfPublication": 0,
+        "yearOfPublication": 2026,
+        "journal": {
+          "medlineAbbreviation": "Front Med (Lausanne)",
+          "title": "Frontiers in medicine",
+          "essn": "2296-858X",
+          "issn": "2296-858X",
+          "nlmid": "101648047",
+          "isoabbreviation": "Front Med (Lausanne)"
+        },
+        "printPublicationDate": "2026-01-01"
+      },
+      "pubYear": "2026",
+      "pageInfo": "1851178",
+      "abstractText": "<h4>Objective</h4>To investigate the clinical efficacy and safety of the MEK1/2 inhibitor trametinib in the second-line treatment of advanced non-small cell lung cancer (NSCLC) with a KRAS G12C mutation and to explore potential clinical factors associated with treatment response.<h4>Methods</h4>A retrospective analysis was performed on 20 patients with advanced NSCLC harboring the KRAS G12C mutation who were admitted to Heping Hospital, which is affiliated with Changzhi Medical College, from January 2020 to June 2023. After disease progression following first-line platinum-based doublet chemotherapy combined with PD-1/PD-L1 inhibitor therapy, all patients received 2 mg of trametinib orally once daily, with 21 days defined as one treatment cycle, until disease progression, death, or intolerable toxicity occurred. The primary endpoint was the objective response rate (ORR), and the secondary endpoints included the disease control rate (DCR), progression-free survival (PFS), overall survival (OS), and treatment-related adverse reactions.<h4>Results</h4>Among the 20 patients, 16 were male, and 4 were female, with a median age of 65 years (range 51-78 years); 18 patients had a history of smoking, and the predominant histological type was adenocarcinoma (19 cases). The ORR was 27.8% (5/18), and the DCR was 72.2% (13/18). The median follow-up duration was 10.2 months, the median PFS was 3.8 months (95% CI: 2.9-4.7 months), and the median OS was 8.6 months (95% CI: 6.4-10.8 months). Univariate analysis indicated that the ORR of patients without bone metastasis was significantly greater than that of patients with bone metastasis (35.7% vs. 0%, <i>P</i> = 0.042). The DCR was greater in patients with PD-L1 expression \u22651% (81.8% vs. 50.0%, <i>P</i> = 0.039). The most common treatment-related adverse reactions in the overall cohort were rash (35.0%), diarrhea (25.0%), and fatigue (20.0%). The incidence of grade 3 adverse reactions was 15.0%. No grade 4 or higher adverse reactions or treatment-related deaths were observed.<h4>Conclusion</h4>Trametinib, as a second-line treatment for advanced NSCLC with a KRAS G12C mutation, has demonstrated evident anti-tumor activity, manageable toxicity, and favorable tolerability; exploratory analysis indicated that the absence of bone metastasis and PD-L1 positivity might be associated with improved outcomes. This regimen is highly clinically accessible and may serve as a second-line treatment option when KRAS G12C-specific inhibitors are unavailable. Its clinical value requires further validation through large-sample prospective studies.",
+      "affiliation": "Heping Hospital Affiliated to Changzhi Medical College, Changzhi, China.",
+      "publicationStatus": "epublish",
+      "language": "eng",
+      "pubModel": "Electronic-eCollection",
+      "pubTypeList": {
+        "pubType": [
+          "research-article",
+          "Journal Article"
+        ]
+      },
+      "keywordList": {
+        "keyword": [
+          "Non-small cell lung cancer",
+          "Second-line Therapy",
+          "Trametinib",
+          "Mek Inhibitor",
+          "Kras G12c Mutation"
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.3389/fmed.2026.1851178"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC13253488"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC13253488?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 0,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "N",
+      "hasLabsLinks": "Y",
+      "hasData": "Y",
+      "license": "cc by",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "Y",
+      "tmAccessionTypeList": {
+        "accessionType": [
+          "doi"
+        ]
+      },
+      "dateOfCompletion": "2026-06-15",
+      "dateOfCreation": "2026-06-15",
+      "dateOfRevision": "2026-08-13",
+      "electronicPublicationDate": "2026-05-28",
+      "firstPublicationDate": "2026-05-28",
+      "firstIndexDate": "2026-06-16",
+      "fullTextReceivedDate": "2026-06-13",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "42794917",
+      "source": "MED",
+      "pmid": "42794917",
+      "pmcid": "PMC13605925",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC13605925"
+        ]
+      },
+      "doi": "10.3390/cancers18182950",
+      "title": "Mechanisms of Resistance to MEK Inhibitors (RAS-MAPK Pathway) in Malignant Peripheral Nerve Sheath Tumors and Their Precursor Lesions (Plexiform Neurofibromas) Associated with Neurofibromatosis Type 1.",
+      "authorString": "Sologov SI, Sologova D, Dubinin D, Anikin G, Bekhorashvili N, Rayisyan M, Krylova E, Yarkova M, Grigorevskikh EM, Smolyarchuk E, Sologova S.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Sologov SI",
+            "lastName": "Sologov",
+            "firstName": "Sergey I",
+            "initials": "SI",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0009-0001-8420-6852"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Sklifosovsky Institute of Clinical Medicine, Sechenov First Moscow State Medical University (Sechenov University), Moscow 119991, Russia."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Sologova D",
+            "lastName": "Sologova",
+            "firstName": "Diana",
+            "initials": "D",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-6376-7802"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Oral Surgery, Institute of Dentistry, Sechenov First Moscow State Medical University (Sechenov University), Moscow 119991, Russia."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Dubinin D",
+            "lastName": "Dubinin",
+            "firstName": "Denis",
+            "initials": "D",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Sklifosovsky Institute of Clinical Medicine, Sechenov First Moscow State Medical University (Sechenov University), Moscow 119991, Russia."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Anikin G",
+            "lastName": "Anikin",
+            "firstName": "George",
+            "initials": "G",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Sklifosovsky Institute of Clinical Medicine, Sechenov First Moscow State Medical University (Sechenov University), Moscow 119991, Russia."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Bekhorashvili N",
+            "lastName": "Bekhorashvili",
+            "firstName": "Nana",
+            "initials": "N",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Regulatory Relations in the Field of Circulation of Medicines and Medical Devices, Sechenov First Moscow State Medical University (Sechenov University), Moscow 119991, Russia."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Rayisyan M",
+            "lastName": "Rayisyan",
+            "firstName": "Maria",
+            "initials": "M",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Regulatory Relations in the Field of Circulation of Medicines and Medical Devices, Sechenov First Moscow State Medical University (Sechenov University), Moscow 119991, Russia."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Krylova E",
+            "lastName": "Krylova",
+            "firstName": "Elena",
+            "initials": "E",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Pharmacology, A.P. Nelyubin Institute of Pharmacy of Sechenov First Moscow State Medical University (Sechenov University), Moscow 119991, Russia."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Yarkova M",
+            "lastName": "Yarkova",
+            "firstName": "Milada",
+            "initials": "M",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-2877-5786"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Pharmacology, A.P. Nelyubin Institute of Pharmacy of Sechenov First Moscow State Medical University (Sechenov University), Moscow 119991, Russia."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Grigorevskikh EM",
+            "lastName": "Grigorevskikh",
+            "firstName": "Ekaterina M",
+            "initials": "EM",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-4290-4396"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Pharmacology, A.P. Nelyubin Institute of Pharmacy of Sechenov First Moscow State Medical University (Sechenov University), Moscow 119991, Russia."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Smolyarchuk E",
+            "lastName": "Smolyarchuk",
+            "firstName": "Elena",
+            "initials": "E",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-2615-7167"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Pharmacology, A.P. Nelyubin Institute of Pharmacy of Sechenov First Moscow State Medical University (Sechenov University), Moscow 119991, Russia."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Sologova S",
+            "lastName": "Sologova",
+            "firstName": "Susanna",
+            "initials": "S",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-8526-7147"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Pharmacology, A.P. Nelyubin Institute of Pharmacy of Sechenov First Moscow State Medical University (Sechenov University), Moscow 119991, Russia."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0002-2615-7167"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-2877-5786"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-4290-4396"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-6376-7802"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-8526-7147"
+          },
+          {
+            "type": "ORCID",
+            "value": "0009-0001-8420-6852"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "altmetrics",
+          "supporting_data"
+        ]
+      },
+      "journalInfo": {
+        "issue": "18",
+        "volume": "18",
+        "journalIssueId": 4265245,
+        "dateOfPublication": "2026 Sep",
+        "monthOfPublication": 9,
+        "yearOfPublication": 2026,
+        "journal": {
+          "medlineAbbreviation": "Cancers (Basel)",
+          "title": "Cancers",
+          "essn": "2072-6694",
+          "issn": "2072-6694",
+          "nlmid": "101526829",
+          "isoabbreviation": "Cancers (Basel)"
+        },
+        "printPublicationDate": "2026-09-01"
+      },
+      "pubYear": "2026",
+      "pageInfo": "2950",
+      "abstractText": "<h4>Background/objectives</h4>MEK inhibitors (selumetinib, mirdametinib) are the only approved class of targeted therapy for neurofibromatosis type 1 (NF1)-associated plexiform neurofibroma (PN), producing partial responses in a substantial proportion of patients (up to 63.6% in adults; objective response rate 19.7% versus 5.4% with placebo in the KOMET trial). Responses, however, are rarely complete or durable, and in malignant peripheral nerve sheath tumor (MPNST) single-agent MEK inhibition is clinically ineffective. Mechanisms of escape from MEK inhibition in these tumors remain poorly characterized and are reported in the literature as isolated primary studies without an integrative analysis. The aim of this review was to systematize both the established molecular mechanisms of resistance to MEK inhibitors in PN and MPNST and the biologically plausible candidate mechanisms extrapolated from other RAS-driven malignancies.<h4>Methods</h4>This is a narrative review. A structured search was performed in PubMed, PubMed Central, NCBI Bookshelf, and Scopus, supplemented by clinical practice guidelines and regulatory documents; it covered publications up to 31 May 2026 and was updated in August 2026. Ninety-six sources are cited, and their composition by publication type is reported; record counts at the intermediate screening steps were not maintained, and no PRISMA flow diagram is presented.<h4>Results</h4>Mechanisms were classified within a convergent framework into six categories: reactivation of MAPK signaling within the cascade; parallel (bypass) reactivation through receptor tyrosine kinases and adjacent inputs; epigenetic and transcriptional rewiring; cell survival programs; the tumor microenvironment and immune evasion; and intratumoural heterogeneity. Each mechanism was then graded along two independent axes-the strength of evidence that it confers resistance in PN or MPNST (E1-E3) and its therapeutic tractability (T1-T3)-and annotated with the entity and model constituting its evidence source.<h4>Conclusions</h4>Resistance to MEK inhibition in PN and MPNST is convergent rather than mechanism-unique. The principal limitation of the field is the near-absence of clinical resistance data from patients progressing on MEK inhibitors; prospective molecular monitoring, rational combination trials, and mechanism-stratifying biomarkers are the priorities.",
+      "affiliation": "Sklifosovsky Institute of Clinical Medicine, Sechenov First Moscow State Medical University (Sechenov University), Moscow 119991, Russia.",
+      "publicationStatus": "epublish",
+      "language": "eng",
+      "pubModel": "Electronic",
+      "pubTypeList": {
+        "pubType": [
+          "review-article",
+          "Review",
+          "Journal Article"
+        ]
+      },
+      "keywordList": {
+        "keyword": [
+          "Drug resistance",
+          "Targeted Therapy",
+          "Neurofibromatosis Type 1",
+          "Plexiform Neurofibroma",
+          "Malignant Peripheral Nerve Sheath Tumor",
+          "Mek Inhibitor",
+          "Selumetinib",
+          "Adaptive Resistance",
+          "Mirdametinib",
+          "Ras\u2013Mapk Signaling"
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.3390/cancers18182950"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC13605925"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC13605925?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 0,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "Y",
+      "hasLabsLinks": "Y",
+      "hasData": "Y",
+      "license": "cc by",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "Y",
+      "tmAccessionTypeList": {
+        "accessionType": [
+          "doi"
+        ]
+      },
+      "dateOfCompletion": "2026-09-26",
+      "dateOfCreation": "2026-09-26",
+      "dateOfRevision": "2026-09-29",
+      "electronicPublicationDate": "2026-09-11",
+      "firstPublicationDate": "2026-09-11",
+      "firstIndexDate": "2026-09-28",
+      "fullTextReceivedDate": "2026-09-25",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "41777654",
+      "source": "MED",
+      "pmid": "41777654",
+      "pmcid": "PMC12950602",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC12950602"
+        ]
+      },
+      "doi": "10.3389/fonc.2026.1720971",
+      "title": "Case Report: pembrolizumab monotherapy achieves durable disease control in a patient with &lt;i&gt;BRAF&lt;/i&gt; V600E-mutant advanced lung adenocarcinoma and high PD-L1 expression intolerant to &lt;i&gt;BRAF&lt;/i&gt;/&lt;i&gt;MEK&lt;/i&gt; inhibition.",
+      "authorString": "Zhao W, Zhou R, Feng C.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Zhao W",
+            "lastName": "Zhao",
+            "firstName": "Wei",
+            "initials": "W",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Respiratory and Critical Care Medicine, The Third Affiliated Hospital of Soochow University, Changzhou,\u00a0China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Zhou R",
+            "lastName": "Zhou",
+            "firstName": "Rong",
+            "initials": "R",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Respiratory and Critical Care Medicine, The Third Affiliated Hospital of Soochow University, Changzhou,\u00a0China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Feng C",
+            "lastName": "Feng",
+            "firstName": "Chunlai",
+            "initials": "C",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Respiratory and Critical Care Medicine, The Third Affiliated Hospital of Soochow University, Changzhou,\u00a0China."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "altmetrics"
+        ]
+      },
+      "journalInfo": {
+        "volume": "16",
+        "journalIssueId": 4110619,
+        "dateOfPublication": "2026 ",
+        "monthOfPublication": 0,
+        "yearOfPublication": 2026,
+        "journal": {
+          "medlineAbbreviation": "Front Oncol",
+          "title": "Frontiers in oncology",
+          "essn": "2234-943X",
+          "issn": "2234-943X",
+          "nlmid": "101568867",
+          "isoabbreviation": "Front Oncol"
+        },
+        "printPublicationDate": "2026-01-01"
+      },
+      "pubYear": "2026",
+      "pageInfo": "1720971",
+      "abstractText": "<h4>Purpose</h4>To investigate the follow-up treatment options and prognosis in patient with non-small cell lung cancer (NSCLC) harboring a <i>BRAF</i> V600E mutation who is intolerant to targeted therapy.<h4>Case presentation</h4>A patient with a 30-year smoking history and well-controlled hypertension developed lung adenocarcinoma (left upper lobe; T2aN2MO, Stage IIIA; Karnofsky Performance Status: 90) after radical lung cancer surgery. The patient was later hospitalized for \"recurrent hemoptysis\" and received pemetrexed adjuvant chemotherapy combined with cisplatin. The patient, subsequently developed focal brain metastasis for which he received radiotherapy. However, the patient experienced recurrent pulmonary lesions. The genetic testing and immunohistochemistry analysis revealed the presence of a <i>BRAF</i> V600E mutation and high PD-L1 expression. Consequently, a targeted therapy regimen combining low to moderate doses of dabrafenib and trametinib was initiated. However, the patient developed severe and rare adverse reactions, prompting a switch to pembrolizumab monotherapy.<h4>Outcomes</h4>The patient exhibited significant symptomatic improvement, with a marked reduction in recurrent and metastatic lesions. Subsequent follow-up assessments indicated stable disease with no evidence of progression. Moreover, only one low-grade immune-related adverse event was observed during the course of immunotherapy.<h4>Conclusion</h4>Patients with advanced NSCLC and <i>BRAF</i> mutations who cannot tolerate targeted therapy are expected to benefit from immunotherapy.",
+      "affiliation": "Department of Respiratory and Critical Care Medicine, The Third Affiliated Hospital of Soochow University, Changzhou,\u00a0China.",
+      "publicationStatus": "epublish",
+      "language": "eng",
+      "pubModel": "Electronic-eCollection",
+      "pubTypeList": {
+        "pubType": [
+          "Journal Article",
+          "Case Reports",
+          "case-report"
+        ]
+      },
+      "keywordList": {
+        "keyword": [
+          "Non-small cell lung cancer",
+          "PD-L1",
+          "Case Report",
+          "Braf V600e Mutation",
+          "Immune Checkpoint Inhibitor"
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.3389/fonc.2026.1720971"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC12950602"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC12950602?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 0,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "N",
+      "hasLabsLinks": "Y",
+      "hasData": "N",
+      "license": "cc by",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "N",
+      "dateOfCompletion": "2026-03-04",
+      "dateOfCreation": "2026-03-04",
+      "dateOfRevision": "2026-08-13",
+      "electronicPublicationDate": "2026-02-16",
+      "firstPublicationDate": "2026-02-16",
+      "firstIndexDate": "2026-03-04",
+      "fullTextReceivedDate": "2026-03-03",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "40486486",
+      "source": "MED",
+      "pmid": "40486486",
+      "pmcid": "PMC12145753",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC12145753"
+        ]
+      },
+      "doi": "10.1016/j.jtocrr.2025.100806",
+      "title": "A Phase 1/1B Trial of Pembrolizumab and Trametinib in Advanced NSCLC Enriched for KRAS Mutations.",
+      "authorString": "Riess JW, Lara MS, Luxardi G, Lopez de Rodas M, Shimoda M, Kelly K, Lara PN, Beckett L, Monjazeb A, Schalper KA, Maverakis E, Gandara DR.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Riess JW",
+            "lastName": "Riess",
+            "firstName": "Jonathan W",
+            "initials": "JW",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "University of California Davis Comprehensive Cancer Center, Sacramento, California."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Lara MS",
+            "lastName": "Lara",
+            "firstName": "Matthew S",
+            "initials": "MS",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "University of California Davis Comprehensive Cancer Center, Sacramento, California."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Luxardi G",
+            "lastName": "Luxardi",
+            "firstName": "Guillaume",
+            "initials": "G",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "University of California Davis Comprehensive Cancer Center, Sacramento, California."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Lopez de Rodas M",
+            "lastName": "Lopez de Rodas",
+            "firstName": "Miguel",
+            "initials": "M",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Yale School of Medicine and Yale Cancer Center, New Haven, Connecticut."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Shimoda M",
+            "lastName": "Shimoda",
+            "firstName": "Michiko",
+            "initials": "M",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "University of California Davis Comprehensive Cancer Center, Sacramento, California."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Kelly K",
+            "lastName": "Kelly",
+            "firstName": "Karen",
+            "initials": "K",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "University of California Davis Comprehensive Cancer Center, Sacramento, California."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Lara PN",
+            "lastName": "Lara",
+            "firstName": "Primo N",
+            "initials": "PN",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "University of California Davis Comprehensive Cancer Center, Sacramento, California."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Beckett L",
+            "lastName": "Beckett",
+            "firstName": "Laurel",
+            "initials": "L",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "University of California Davis Comprehensive Cancer Center, Sacramento, California."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Monjazeb A",
+            "lastName": "Monjazeb",
+            "firstName": "Arta",
+            "initials": "A",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "University of California Davis Comprehensive Cancer Center, Sacramento, California."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Schalper KA",
+            "lastName": "Schalper",
+            "firstName": "Kurt A",
+            "initials": "KA",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Yale School of Medicine and Yale Cancer Center, New Haven, Connecticut."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Maverakis E",
+            "lastName": "Maverakis",
+            "firstName": "Emanual",
+            "initials": "E",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "University of California Davis Comprehensive Cancer Center, Sacramento, California."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Gandara DR",
+            "lastName": "Gandara",
+            "firstName": "David R",
+            "initials": "DR",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0003-1784-048X"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "University of California Davis Comprehensive Cancer Center, Sacramento, California."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0003-1784-048X"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "supporting_data"
+        ]
+      },
+      "journalInfo": {
+        "issue": "6",
+        "volume": "6",
+        "journalIssueId": 3939896,
+        "dateOfPublication": "2025 Jun",
+        "monthOfPublication": 6,
+        "yearOfPublication": 2025,
+        "journal": {
+          "medlineAbbreviation": "JTO Clin Res Rep",
+          "title": "JTO clinical and research reports",
+          "essn": "2666-3643",
+          "issn": "2666-3643",
+          "nlmid": "101769967",
+          "isoabbreviation": "JTO Clin Res Rep"
+        },
+        "printPublicationDate": "2025-06-01"
+      },
+      "pubYear": "2025",
+      "pageInfo": "100806",
+      "abstractText": "<h4>Introduction</h4>MEK inhibition (MEKi) combined with programmed death ligand 1 inhibition (immune checkpoint inhibitor [ICI]) modulates the tumor immune microenvironment. This phase 1 study evaluated sequencing schemes of MEKi and ICI with trametinib and pembrolizumab in NSCLC.<h4>Methods</h4>In this 3+3 dose escalation study, patients with advanced NSCLC were treated with lead-in trametinib (arm A) or lead-in pembrolizumab (arm B) for cycle 1, followed by a 1.5 to 2 mg oral daily dose of trametinib (d 1-10) with pembrolizumab 200 mg intravenously every 21 days. Eligible patients with progressive disease on or after platinum-based chemotherapy were enrolled. Prior ICI was allowed. Tumor tissue was analyzed with quantitative immunofluorescence. High-parameter flow cytometry was performed on blood. Adverse events were graded using the Common Terminology Criteria for Adverse Events version 4 and efficacy was evaluated by Response Evaluation Criteria in Solid Tumors version 1.1.<h4>Results</h4>Fifteen patients enrolled (nine arm A and six arm B) with 13 (86%) harboring <i>KRAS</i> mutations and 10 (66%) receiving prior ICI. Five patients (33%) experienced at least one grade greater than or equal to 3 treatment-related adverse event including one dose-limiting toxicity (grade 3 esophagitis). Two patients had a partial response (ORR = 14%). Trametinib lead-in was associated with decreased T-regulatory cells and myeloid-derived suppressor cells (<i>p</i> = 0.002 and <i>p</i> = 0.05, respectively).<h4>Conclusions</h4>The activity of trametinib and pembrolizumab is modest in NSCLC with increased toxicity compared with programmed death ligand 1 blockade alone. The recommended phase 2 dose for the combination is 2 mg of oral trametinib (d 1-10) and 200 mg of intravenous pembrolizumab every 21 days, with lead-in trametinib. Adverse events were comparable with other MEKi and ICI combination studies. Though limited clinical activity was observed, lead-in MEKi may induce favorable immune cell alterations.",
+      "affiliation": "University of California Davis Comprehensive Cancer Center, Sacramento, California.",
+      "publicationStatus": "epublish",
+      "language": "eng",
+      "pubModel": "Electronic-eCollection",
+      "pubTypeList": {
+        "pubType": [
+          "research-article",
+          "Journal Article"
+        ]
+      },
+      "grantsList": {
+        "grant": [
+          {
+            "agency": "NCI NIH HHS",
+            "acronym": "CA",
+            "grantId": "P30 CA093373",
+            "orderIn": 0
+          },
+          {
+            "agency": "NCI NIH HHS",
+            "acronym": "CA",
+            "grantId": "K12 CA138464",
+            "orderIn": 0
+          },
+          {
+            "agency": "NCI NIH HHS",
+            "acronym": "CA",
+            "grantId": "R01 CA240751",
+            "orderIn": 0
+          }
+        ]
+      },
+      "keywordList": {
+        "keyword": [
+          "Immunotherapy",
+          "NSCLC",
+          "Kras"
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.1016/j.jtocrr.2025.100806"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC12145753"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC12145753?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 1,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "Y",
+      "hasLabsLinks": "N",
+      "hasData": "Y",
+      "license": "cc by",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "Y",
+      "tmAccessionTypeList": {
+        "accessionType": [
+          "doi"
+        ]
+      },
+      "dateOfCreation": "2025-06-09",
+      "dateOfRevision": "2026-11-22",
+      "electronicPublicationDate": "2025-02-12",
+      "firstPublicationDate": "2025-02-12",
+      "firstIndexDate": "2025-06-11",
+      "fullTextReceivedDate": "2025-12-04",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "36674722",
+      "source": "MED",
+      "pmid": "36674722",
+      "pmcid": "PMC9864135",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC9864135"
+        ]
+      },
+      "doi": "10.3390/ijms24021195",
+      "title": "Efficacy of Dabrafenib and Trametinib in a Patient with Squamous-Cell Carcinoma, with Mutation p.D594G in <i>BRAF</i> and p.R461* in <i>NF1</i> Genes-A Case Report with Literature Review.",
+      "authorString": "Grenda A, Krawczyk P, Targowska-Duda KM, Kieszko R, Pa\u015bnik I, Milanowski J.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Grenda A",
+            "lastName": "Grenda",
+            "firstName": "Anna",
+            "initials": "A",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Pneumonology, Oncology and Allergology, Medical University in Lublin, Jaczewskiego 8, 20-090 Lublin, Poland."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Krawczyk P",
+            "lastName": "Krawczyk",
+            "firstName": "Pawel",
+            "initials": "P",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Pneumonology, Oncology and Allergology, Medical University in Lublin, Jaczewskiego 8, 20-090 Lublin, Poland."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Targowska-Duda KM",
+            "lastName": "Targowska-Duda",
+            "firstName": "Katarzyna M",
+            "initials": "KM",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0003-4871-0848"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Biopharmacy, Medical University in Lublin, Chod\u017aki 4a, 20-093 Lublin, Poland."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Kieszko R",
+            "lastName": "Kieszko",
+            "firstName": "Robert",
+            "initials": "R",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Pneumonology, Oncology and Allergology, Medical University in Lublin, Jaczewskiego 8, 20-090 Lublin, Poland."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Pa\u015bnik I",
+            "lastName": "Pa\u015bnik",
+            "firstName": "Iwona",
+            "initials": "I",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Clinical Pathomorphology, Medical University in Lublin, Jaczewskiego 8b, 20-090 Lublin, Poland."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Milanowski J",
+            "lastName": "Milanowski",
+            "firstName": "Janusz",
+            "initials": "J",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Pneumonology, Oncology and Allergology, Medical University in Lublin, Jaczewskiego 8, 20-090 Lublin, Poland."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0003-4871-0848"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "altmetrics",
+          "supporting_data"
+        ]
+      },
+      "journalInfo": {
+        "issue": "2",
+        "volume": "24",
+        "journalIssueId": 3493373,
+        "dateOfPublication": "2023 Jan",
+        "monthOfPublication": 1,
+        "yearOfPublication": 2023,
+        "journal": {
+          "medlineAbbreviation": "Int J Mol Sci",
+          "title": "International journal of molecular sciences",
+          "essn": "1422-0067",
+          "issn": "1422-0067",
+          "nlmid": "101092791",
+          "isoabbreviation": "Int J Mol Sci"
+        },
+        "printPublicationDate": "2023-01-01"
+      },
+      "pubYear": "2023",
+      "pageInfo": "1195",
+      "abstractText": "The 3rd class of BRAF (B-Raf Proto-Oncogene, Serine/Threonine Kinase) variants including G466, D594, and A581 mutations cause kinase death or impaired kinase activity. It is unlikely that RAF (Raf Proto-Oncogene, Serine/Threonine Kinase) inhibitors suppress ERK (Extracellular Signal-Regulated Kinase) signaling in class 3 mutant-driven tumors due to the fact that they preferentially inhibit activated BRAF V600 mutants. However, there are suggestions that class 3 mutations are still associated with enhanced RAS/MAPK (RAS Proto-Oncogene, GTPase/Mitogen-Activated Protein Kinase) activation, potentially due to other mechanisms such as the activation of growth factor signaling or concurrent MAPK pathway mutations, e.g., RAS or NF1 (Neurofibromin 1). A 75-year-old male patient with squamous-cell cancer (SqCC) of the lung and with metastases to the kidney and mediastinal lymph nodes received chemoimmunotherapy (expression of Programmed Cell Death 1 Ligand 1 (PD-L1) on 2% of tumor cells). The chemotherapy was limited due to the accompanying myelodysplastic syndrome (MDS), and pembrolizumab monotherapy was continued for up to seven cycles. At the time of progression, next-generation sequencing was performed and a c.1781A>G (p.Asp594Gly) mutation in the BRAF gene, a c.1381C>T (p.Arg461Ter) mutation in the NF1 gene, and a c.37C>T (p.Gln13Ter) mutation in the FANCC gene were identified. Combined therapy with BRAF (dabrafenib) and MEK (trametinib) inhibitors was used, which resulted in the achievement of partial remission of the primary lesion and lung nodules and the stabilization of metastatic lesions in the kidney and bones. The therapy was discontinued after five months due to myelosuppression associated with MDS. The molecular background was decisive for the patient\u2019s fate. NSCLC patients with non-V600 mutations in the BRAF gene rarely respond to anti-BRAF and anti-MEK therapy. The achieved effectiveness of the treatment could be related to a mutation in the NF1 tumor suppressor gene. The loss of NF1 function causes the excessive activation of KRAS and overactivity of the signaling pathway containing BRAF and MEK, which were the targets of the therapy. Moreover, the mutation in the FANCC gene was probably related to MDS development. The NGS technique was crucial for the qualification to treatment and the prediction of the NSCLC course in our patient. The mutations in two genes\u2014the BRAF oncogene and the NF1 tumor suppressor gene\u2014were the reason for the use of dabrafenib and trametinib treatment. The patients achieved short-term disease stabilization. This proved that coexisting mutations in these genes affect the disease course and treatment efficacy.",
+      "affiliation": "Department of Pneumonology, Oncology and Allergology, Medical University in Lublin, Jaczewskiego 8, 20-090 Lublin, Poland.",
+      "publicationStatus": "epublish",
+      "language": "eng",
+      "pubModel": "Electronic",
+      "pubTypeList": {
+        "pubType": [
+          "Review",
+          "Journal Article",
+          "Case Reports",
+          "case-report"
+        ]
+      },
+      "meshHeadingList": {
+        "meshHeading": [
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Humans"
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Carcinoma, Non-Small-Cell Lung",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "GE",
+                  "qualifierName": "genetics"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Carcinoma, Squamous Cell",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "GE",
+                  "qualifierName": "genetics"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Lung Neoplasms",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "DT",
+                  "qualifierName": "drug therapy"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "GE",
+                  "qualifierName": "genetics"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "PA",
+                  "qualifierName": "pathology"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Oximes"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Imidazoles"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Pyridones",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "PD",
+                  "qualifierName": "pharmacology"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Pyrimidinones",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "PD",
+                  "qualifierName": "pharmacology"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Proto-Oncogene Proteins B-raf",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "ME",
+                  "qualifierName": "metabolism"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Extracellular Signal-Regulated MAP Kinases",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "GE",
+                  "qualifierName": "genetics"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Serine",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "GE",
+                  "qualifierName": "genetics"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Protein Kinase Inhibitors",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "PD",
+                  "qualifierName": "pharmacology"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "TU",
+                  "qualifierName": "therapeutic use"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Mutation"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Genes, Neurofibromatosis 1"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Aged"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Male"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Protein Serine-Threonine Kinases",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "GE",
+                  "qualifierName": "genetics"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "keywordList": {
+        "keyword": [
+          "Squamous-cell Carcinoma",
+          "Braf Mutation",
+          "Dabrafenib",
+          "Trametinib",
+          "Nf1 Mutation",
+          "Fancc Mutation"
+        ]
+      },
+      "chemicalList": {
+        "chemical": [
+          {
+            "name": "Imidazoles",
+            "registryNumber": "0"
+          },
+          {
+            "name": "Pyrimidinones",
+            "registryNumber": "0"
+          },
+          {
+            "name": "Oximes",
+            "registryNumber": "0"
+          },
+          {
+            "name": "Protein Kinase Inhibitors",
+            "registryNumber": "0"
+          },
+          {
+            "name": "Pyridones",
+            "registryNumber": "0"
+          },
+          {
+            "name": "Extracellular Signal-Regulated MAP Kinases",
+            "registryNumber": "EC 2.7.11.24"
+          },
+          {
+            "name": "Proto-Oncogene Proteins B-raf",
+            "registryNumber": "EC 2.7.11.1"
+          },
+          {
+            "name": "BRAF protein, human",
+            "registryNumber": "EC 2.7.11.1"
+          },
+          {
+            "name": "Serine",
+            "registryNumber": "452VLY9402"
+          },
+          {
+            "name": "trametinib",
+            "registryNumber": "33E86K87QN"
+          },
+          {
+            "name": "dabrafenib",
+            "registryNumber": "QGP4HA4G1B"
+          },
+          {
+            "name": "Protein Serine-Threonine Kinases",
+            "registryNumber": "EC 2.7.11.1"
+          }
+        ]
+      },
+      "subsetList": {
+        "subset": [
+          {
+            "code": "IM",
+            "name": "Index Medicus"
+          }
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Unpaywall",
+            "url": "https://www.mdpi.com/1422-0067/24/2/1195/pdf?version=1673948645"
+          },
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.3390/ijms24021195"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC9864135"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC9864135?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 2,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "N",
+      "hasLabsLinks": "Y",
+      "hasData": "Y",
+      "license": "cc by",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "Y",
+      "tmAccessionTypeList": {
+        "accessionType": [
+          "pdb",
+          "doi"
+        ]
+      },
+      "dateOfCompletion": "2023-01-24",
+      "dateOfCreation": "2023-01-21",
+      "dateOfRevision": "2026-01-27",
+      "electronicPublicationDate": "2023-01-07",
+      "firstPublicationDate": "2023-01-07",
+      "firstIndexDate": "2023-01-23",
+      "fullTextReceivedDate": "2025-02-04",
+      "hasEvaluations": "N"
+    }
+  ]
+}

@@ -1,0 +1,246 @@
+drug,parent_key,canonical_smiles,targets,moa_broad,moa_fine,pubchem_cid
+5-Azacytidine,5-azacytidine,C1=NC(=NC(=O)N1C2C(C(C(O2)CO)O)O)N,DNMT1,inhibitor/antagonist,DNA methyltransferase inhibitor,9444.0
+5-Fluorouracil,5-fluorouracil,C1=C(C(=O)NC(=O)N1)F,TYMS,inhibitor/antagonist,DNA synthesis/repair inhibitor,3385.0
+Abemaciclib,abemaciclib,CCN1CCN(CC1)CC2=CN=C(C=C2)NC3=NC=C(C(=N3)C4=CC5=C(C(=C4)F)N=C(N5C(C)C)C)F,CDK4;CDK6,inhibitor/antagonist,CDK inhibitor,46220502.0
+Abiraterone acetate,abiraterone,CC(=O)OC1CCC2(C3CCC4(C(C3CC=C2C1)CC=C4C5=CN=CC=C5)C)C,CYP17A1,inhibitor/antagonist,unclear,9821849.0
+Acetazolamide,acetazolamide,CC(=O)NC1=NN=C(S1)S(=O)(=O)N,,inhibitor/antagonist,unclear,1986.0
+Acetohexamide,acetohexamide,CC(=O)C1=CC=C(C=C1)S(=O)(=O)NC(=O)NC2CCCCC2,,activator/agonist,unclear,1989.0
+Adagrasib,adagrasib,CN1CCCC1COC2=NC3=C(CCN(C3)C4=CC=CC5=C4C(=CC=C5)Cl)C(=N2)N6CCN(C(C6)CC#N)C(=O)C(=C)F,KRAS,inhibitor/antagonist,RAS inhibitor,138611145.0
+Adenosine,adenosine,C1=NC(=C2C(=N1)N(C=N2)C3C(C(C(O3)CO)O)O)N,ADORA1;ADORA2A;ADORA2B;ADORA3,unclear,unclear,60961.0
+Afatinib,afatinib,CN(C)CC=CC(=O)NC1=C(C=C2C(=C1)C(=NC=N2)NC3=CC(=C(C=C3)F)Cl)OC4CCOC4,EGFR;ERBB2,inhibitor/antagonist,EGFR/ERBB inhibitor,10184653.0
+Aliskiren,aliskiren,CC(C)C(CC1=CC(=C(C=C1)OC)OCCCOC)CC(C(CC(C(C)C)C(=O)NCC(C)(C)C(=O)N)O)N,REN,inhibitor/antagonist,unclear,5493444.0
+Allantoin,allantoin,C1(C(=O)NC(=O)N1)NC(=O)N,,unclear,unclear,204.0
+Allopurinol,allopurinol,C1=NNC2=C1C(=O)NC=N2,XDH,inhibitor/antagonist,unclear,135401907.0
+Almonertinib (mesylate),almonertinib,CN(C)CCN(C)C1=CC(=C(C=C1NC(=O)C=C)NC2=NC=CC(=N2)C3=CN(C4=CC=CC=C43)C5CC5)OC.CS(=O)(=O)O,EGFR,inhibitor/antagonist,EGFR/ERBB inhibitor,137319707.0
+Alpelisib,alpelisib,CC1=C(SC(=N1)NC(=O)N2CCCC2C(=O)N)C3=CC(=NC=C3)C(C)(C)C(F)(F)F,PIK3CA,inhibitor/antagonist,PI3K/AKT inhibitor,56649450.0
+Altretamine,altretamine,CN(C)C1=NC(=NC(=N1)N(C)C)N(C)C,,unclear,DNA synthesis/repair inhibitor,2123.0
+Amsacrine,amsacrine,COC1=C(C=CC(=C1)NS(=O)(=O)C)NC2=C3C=CC=CC3=NC4=CC=CC=C42,TOP2A,inhibitor/antagonist,DNA synthesis/repair inhibitor,2179.0
+Anastrozole,anastrozole,CC(C)(C#N)C1=CC(=CC(=C1)CN2C=NC=N2)C(C)(C)C#N,CYP19A1,inhibitor/antagonist,unclear,2187.0
+Apalutamide,apalutamide,CNC(=O)C1=C(C=C(C=C1)N2C(=S)N(C(=O)C23CCC3)C4=CC(=C(N=C4)C#N)C(F)(F)F)F,AR,inhibitor/antagonist,Androgen receptor antagonist,24872560.0
+Aprepitant,aprepitant,CC(C1=CC(=CC(=C1)C(F)(F)F)C(F)(F)F)OC2C(N(CCO2)CC3=NNC(=O)N3)C4=CC=C(C=C4)F,TACR1,inhibitor/antagonist,unclear,135413536.0
+Artemether,artemether,CC1CCC2C(C(OC3C24C1CCC(O3)(OO4)C)OC)C,,unclear,unclear,68911.0
+Artesunate,artesunate,CC1CCC2C(C(OC3C24C1CCC(O3)(OO4)C)OC(=O)CCC(=O)O)C,,inhibitor/antagonist,JAK/STAT inhibitor,6917864.0
+Asciminib,asciminib,C1CN(CC1O)C2=C(C=C(C=N2)C(=O)NC3=CC=C(C=C3)OC(F)(F)Cl)C4=CC=NN4,ABL1,inhibitor/antagonist,Other TK inhibitor,72165228.0
+Aspirin,aspirin,CC(=O)OC1=CC=CC=C1C(=O)O,PTGS1;PTGS2,inhibitor/antagonist,Cyclooxygenase inhibitor,2244.0
+Ataluren,ataluren,C1=CC=C(C(=C1)C2=NC(=NO2)C3=CC(=CC=C3)C(=O)O)F,CFTR,inhibitor/antagonist,unclear,11219835.0
+Atazanavir (sulfate),atazanavir,CC(C)(C)C(C(=O)NC(CC1=CC=CC=C1)C(CN(CC2=CC=C(C=C2)C3=CC=CC=N3)NC(=O)C(C(C)(C)C)NC(=O)OC)O)NC(=O)OC.OS(=O)(=O)O,CYP3A4,inhibitor/antagonist,unclear,158550.0
+Auranofin,auranofin,CCP(CC)CC.CC(=O)OCC1C(C(C(C(O1)[S-])OC(=O)C)OC(=O)C)OC(=O)C.[Au+],TXNRD1;TXNRD2,inhibitor/antagonist,unclear,24199313.0
+Azithromycin (hydrate),azithromycin,CCC1C(C(C(N(CC(CC(C(C(C(C(C(=O)O1)C)OC2CC(C(C(O2)C)O)(C)OC)C)OC3C(C(CC(O3)C)N(C)C)O)(C)O)C)C)C)O)(C)O.O.O,,unclear,unclear,3033819.0
+Balsalazide (sodium hydrate),balsalazide,C1=CC(=CC=C1C(=O)NCCC(=O)[O-])N=NC2=CC(=C(C=C2)[O-])C(=O)O.O.O.[Na+].[Na+],IL6;STAT3,unclear,JAK/STAT inhibitor,92044433.0
+Belinostat,belinostat,C1=CC=C(C=C1)NS(=O)(=O)C2=CC=CC(=C2)C=CC(=O)NO,HDAC6,inhibitor/antagonist,HDAC inhibitor,6918638.0
+Belumosudil,belumosudil,CC(C)NC(=O)COC1=CC=CC(=C1)C2=NC3=CC=CC=C3C(=N2)NC4=CC5=C(C=C4)NN=C5,ROCK1;ROCK2,inhibitor/antagonist,unclear,11950170.0
+Belzutifan,belzutifan,CS(=O)(=O)C1=C2C(C(C(C2=C(C=C1)OC3=CC(=CC(=C3)C#N)F)F)F)O,EPAS1,inhibitor/antagonist,unclear,117947097.0
+Bendamustine,bendamustine,CN1C2=C(C=C(C=C2)N(CCCl)CCCl)N=C1CCCC(=O)O,,unclear,DNA synthesis/repair inhibitor,65628.0
+Benproperine (phosphate),benproperine,CC(COC1=CC=CC=C1CC2=CC=CC=C2)N3CCCCC3.OP(=O)(O)O,ARPC2,inhibitor/antagonist,unclear,167811.0
+Benztropine (mesylate),benztropine,CN1C2CCC1CC(C2)OC(C3=CC=CC=C3)C4=CC=CC=C4.CS(=O)(=O)O,,inhibitor/antagonist,unclear,238053.0
+Betamethasone dipropionate,betamethasone,CCC(=O)OCC(=O)C1(C(CC2C1(CC(C3(C2CCC4=CC(=O)C=CC43C)F)O)C)C)OC(=O)CC,NR3C1,activator/agonist,Glucocorticoid receptor agonist,21800.0
+Bexarotene,bexarotene,CC1=CC2=C(C=C1C(=C)C3=CC=C(C=C3)C(=O)O)C(CCC2(C)C)(C)C,RXRA;RXRB;RXRG,activator/agonist,Retinoic receptor agonist,82146.0
+Bicalutamide,bicalutamide,CC(CS(=O)(=O)C1=CC=C(C=C1)F)(C(=O)NC2=CC(=C(C=C2)C#N)C(F)(F)F)O,AR,inhibitor/antagonist,Androgen receptor antagonist,2375.0
+Bimatoprost,bimatoprost,CCNC(=O)CCCC=CCC1C(CC(C1C=CC(CCC2=CC=CC=C2)O)O)O,,unclear,unclear,5311027.0
+Bisoprolol (hemifumarate),bisoprolol,C.CC(C)NCC(COC1=CC=C(C=C1)COCCOC(C)C)O.C(=CC(=O)O)C(=O)O,ADRB1,inhibitor/antagonist,Adrenoceptor agonist,168312271.0
+Bortezomib,bortezomib,B(C(CC(C)C)NC(=O)C(CC1=CC=CC=C1)NC(=O)C2=NC=CN=C2)(O)O,PSMB5,inhibitor/antagonist,Proteasome inhibitor,387447.0
+Bosentan (hydrate),bosentan,CC(C)(C)C1=CC=C(C=C1)S(=O)(=O)NC2=C(C(=NC(=N2)C3=NC=CC=N3)OCCO)OC4=CC=CC=C4OC.O,EDNRA;EDNRB,inhibitor/antagonist,unclear,185462.0
+Brimonidine,brimonidine,C1CN=C(N1)NC2=C(C3=NC=CN=C3C=C2)Br,ADRA2A;ADRA2B;ADRA2C,activator/agonist,Adrenoceptor agonist,2435.0
+Brivudine,brivudine,C1C(C(OC1N2C=C(C(=O)NC2=O)C=CBr)CO)O,,unclear,unclear,446727.0
+Budesonide,budesonide,CCCC1OC2CC3C4CCC5=CC(=O)C=CC5(C4C(CC3(C2(O1)C(=O)CO)C)O)C,NR3C1,activator/agonist,Glucocorticoid receptor agonist,5281004.0
+Busulfan,busulfan,CS(=O)(=O)OCCCCOS(=O)(=O)C,,unclear,DNA synthesis/repair inhibitor,2478.0
+Cabozantinib (S-malate),cabozantinib,COC1=CC2=C(C=CN=C2C=C1OC)OC3=CC=C(C=C3)NC(=O)C4(CC4)C(=O)NC5=CC=C(C=C5)F.C(C(C(=O)O)O)C(=O)O,AXL;KDR;MET,inhibitor/antagonist,Multi-TK inhibitor,25102846.0
+Canagliflozin,canagliflozin,CC1=C(C=C(C=C1)C2C(C(C(C(O2)CO)O)O)O)CC3=CC=C(S3)C4=CC=C(C=C4)F,SLC5A2,inhibitor/antagonist,Glucose transporter inhibitor,24812758.0
+Capmatinib,capmatinib,CNC(=O)C1=C(C=C(C=C1)C2=NN3C(=CN=C3N=C2)CC4=CC5=C(C=C4)N=CC=C5)F,MET,inhibitor/antagonist,EGFR/ERBB inhibitor,25145656.0
+Captopril,captopril,CC(CS)C(=O)N1CCCC1C(=O)O,ACE,inhibitor/antagonist,unclear,44093.0
+Carbamazepine,carbamazepine,C1=CC=C2C(=C1)C=CC3=CC=CC=C3N2C(=O)N,,inhibitor/antagonist,HDAC inhibitor,2554.0
+Carbidopa (monohydrate),carbidopa,CC(CC1=CC(=C(C=C1)O)O)(C(=O)O)NN,AHR,inhibitor/antagonist,unclear,2563.0
+Celecoxib,celecoxib,CC1=CC=C(C=C1)C2=CC(=NN2C3=CC=C(C=C3)S(=O)(=O)N)C(F)(F)F,PTGS2,inhibitor/antagonist,Cyclooxygenase inhibitor,2662.0
+Chlorhexidine (diacetate),chlorhexidine,CC(=O)O.CC(=O)O.C1=CC(=CC=C1NC(=NC(=NCCCCCCN=C(N)N=C(N)NC2=CC=C(C=C2)Cl)N)N)Cl,,unclear,unclear,9562059.0
+Ciclopirox,ciclopirox,CC1=CC(=O)N(C(=C1)C2CCCCC2)O,,unclear,unclear,2749.0
+Cilostazol,cilostazol,C1CCC(CC1)N2C(=NN=N2)CCCCOC3=CC4=C(C=C3)NC(=O)CC4,PDE3A,inhibitor/antagonist,unclear,2754.0
+Cinacalcet,cinacalcet,CC(C1=CC=CC2=CC=CC=C21)NCCCC3=CC(=CC=C3)C(F)(F)F,CASR,activator/agonist,unclear,156419.0
+Citalopram (hydrobromide),citalopram,CN(C)CCCC1(C2=C(CO1)C=C(C=C2)C#N)C3=CC=C(C=C3)F.Br,SLC6A4,inhibitor/antagonist,unclear,77995.0
+Clobetasol propionate,clobetasol,CCC(=O)OC1(C(CC2C1(CC(C3(C2CCC4=CC(=O)C=CC43C)F)O)C)C)C(=O)CCl,CYP3A4;CYP3A5,inhibitor/antagonist,unclear,32798.0
+Clofarabine,clofarabine,C1=NC2=C(N=C(N=C2N1C3C(C(C(O3)CO)O)F)Cl)N,,inhibitor/antagonist,DNA synthesis/repair inhibitor,119182.0
+Clonidine (hydrochloride),clonidine,C1CN=C(N1)NC2=C(C=CC=C2Cl)Cl.Cl,ADRA2A;ADRA2B;ADRA2C,activator/agonist,Adrenoceptor agonist,20179.0
+Clopidogrel,clopidogrel,COC(=O)C(C1=CC=CC=C1Cl)N2CCC3=C(C2)C=CS3,P2RY12,inhibitor/antagonist,unclear,60606.0
+Clotrimazole,clotrimazole,C1=CC=C(C=C1)C(C2=CC=CC=C2)(C3=CC=CC=C3Cl)N4C=CN=C4,CYP2A6;CYP51A1,inhibitor/antagonist,unclear,2812.0
+Cloxacillin (sodium),cloxacillin,CC1=C(C(=NO1)C2=CC=CC=C2Cl)C(=O)NC3C4N(C3=O)C(C(S4)(C)C)C(=O)[O-].[Na+],,inhibitor/antagonist,unclear,23675320.0
+Cobimetinib,cobimetinib,C1CCNC(C1)C2(CN(C2)C(=O)C3=C(C(=C(C=C3)F)F)NC4=C(C=C(C=C4)I)F)O,MAP2K1,inhibitor/antagonist,MEK inhibitor,16222096.0
+crizotinib,crizotinib,CC(C1=C(C=CC(=C1Cl)F)Cl)OC2=C(N=CC(=C2)C3=CN(N=C3)C4CCNCC4)N,ALK;MET;ROS1,inhibitor/antagonist,Multi-TK inhibitor,11626560.0
+Cyclosporin A,cyclosporin a,CCC1C(=O)N(CC(=O)N(C(C(=O)NC(C(=O)N(C(C(=O)NC(C(=O)NC(C(=O)N(C(C(=O)N(C(C(=O)N(C(C(=O)N(C(C(=O)N1)C(C(C)CC=CC)O)C)C(C)C)C)CC(C)C)C)CC(C)C)C)C)C)CC(C)C)C)C(C)C)CC(C)C)C)C,PPP3CA;PPP3CB;PPP3CC,inhibitor/antagonist,unclear,5284373.0
+Cysteamine (hydrochloride),cysteamine,C(CS)N.Cl,,unclear,unclear,9082.0
+Cytarabine,cytarabine,C1=CN(C(=O)N=C1N)C2C(C(C(O2)CO)O)O,,inhibitor/antagonist,DNA synthesis/repair inhibitor,6253.0
+Dabrafenib,dabrafenib,CC(C)(C)C1=NC(=C(S1)C2=NC(=NC=C2)N)C3=C(C(=CC=C3)NS(=O)(=O)C4=C(C=CC=C4F)F)F,BRAF;RAF1,inhibitor/antagonist,RAF inhibitor,44462760.0
+Dapagliflozin,dapagliflozin,CCOC1=CC=C(C=C1)CC2=C(C=CC(=C2)C3C(C(C(C(O3)CO)O)O)O)Cl,SLC5A2,inhibitor/antagonist,Glucose transporter inhibitor,9887712.0
+"Dapagliflozin ((2S)-1,2-propanediol, hydrate)","dapagliflozin ((2s)-1,2-propanediol, hydrate)",CCOC1=CC=C(C=C1)CC2=C(C=CC(=C2)C3C(C(C(C(O3)CO)O)O)O)Cl.CC(CO)O.O,SLC5A2,inhibitor/antagonist,Glucose transporter inhibitor,24906252.0
+Daptomycin,daptomycin,CCCCCCCCCC(=O)NC(CC1=CNC2=CC=CC=C21)C(=O)NC(CC(=O)N)C(=O)NC(CC(=O)O)C(=O)NC3C(OC(=O)C(NC(=O)C(NC(=O)C(NC(=O)CNC(=O)C(NC(=O)C(NC(=O)C(NC(=O)C(NC(=O)CNC3=O)CCCN)CC(=O)O)C)CC(=O)O)CO)C(C)CC(=O)O)CC(=O)C4=CC=CC=C4N)C,,unclear,unclear,21585658.0
+Darolutamide,darolutamide,CC(CN1C=CC(=N1)C2=CC(=C(C=C2)C#N)Cl)NC(=O)C3=NNC(=C3)C(C)O,AR,inhibitor/antagonist,Androgen receptor antagonist,67171867.0
+Decitabine,decitabine,C1C(C(OC1N2C=NC(=NC2=O)N)CO)O,DNMT1;DNMT3A;DNMT3B,inhibitor/antagonist,DNA methyltransferase inhibitor,451668.0
+Delamanid,delamanid,CC1(CN2C=C(N=C2O1)[N+](=O)[O-])COC3=CC=C(C=C3)N4CCC(CC4)OC5=CC=C(C=C5)OC(F)(F)F,,inhibitor/antagonist,unclear,6480466.0
+Demeclocycline,demeclocycline,CN(C)C1C2CC3C(C4=C(C=CC(=C4C(=C3C(=O)C2(C(=C(C1=O)C(=O)N)O)O)O)O)Cl)O,,inhibitor/antagonist,unclear,54680690.0
+Dexamethasone,dexamethasone,CC1CC2C3CCC4=CC(=O)C=CC4(C3(C(CC2(C1(C(=O)CO)O)C)O)F)C,NR3C1,activator/agonist,Glucocorticoid receptor agonist,5743.0
+Dexmedetomidine,dexmedetomidine,CC1=C(C(=CC=C1)C(C)C2=CN=CN2)C,ADRA2A;ADRA2B;ADRA2C,activator/agonist,Adrenoceptor agonist,5311068.0
+Dihydroartemisinin,dihydroartemisinin,CC1CCC2C(C(OC3C24C1CCC(O3)(OO4)C)O)C,,unclear,unclear,3000518.0
+Dimethyl fumarate,dimethyl,COC(=O)C=CC(=O)OC,NFE2L2,activator/agonist,unclear,637568.0
+Diphenhydramine,diphenhydramine,CN(C)CCOC(C1=CC=CC=C1)C2=CC=CC=C2,HRH1,inhibitor/antagonist,unclear,3100.0
+Docetaxel,docetaxel,CC1=C2C(C(=O)C3(C(CC4C(C3C(C(C2(C)C)(CC1OC(=O)C(C(C5=CC=CC=C5)NC(=O)OC(C)(C)C)O)O)OC(=O)C6=CC=CC=C6)(CO4)OC(=O)C)O)C)O,TUBB1;TUBB2A;TUBB2B;TUBB3;TUBB4A;TUBB4B,inhibitor/antagonist,Microtubule inhibitor,148124.0
+Dorzolamide (hydrochloride),dorzolamide,CCNC1CC(S(=O)(=O)C2=C1C=C(S2)S(=O)(=O)N)C.Cl,CA2,inhibitor/antagonist,unclear,6918132.0
+Doxorubicin (hydrochloride),doxorubicin,CC1C(C(CC(O1)OC2CC(CC3=C2C(=C4C(=C3O)C(=O)C5=C(C4=O)C(=CC=C5)OC)O)(C(=O)CO)O)N)O.Cl,TOP1;TOP2A;TOP2B,inhibitor/antagonist,DNA synthesis/repair inhibitor,443939.0
+Doxycycline (monohydrate),doxycycline,CC1C2C(C3C(C(=O)C(=C(C3(C(=O)C2=C(C4=C1C=CC=C4O)O)O)O)C(=O)N)N(C)C)O.O,MMP13;MMP14;MMP7;MMP8;MMP9,inhibitor/antagonist,unclear,54684461.0
+Drospirenone,drospirenone,CC12CCC(=O)C=C1C3CC3C4C2CCC5(C4C6CC6C57CCC(=O)O7)C,,unclear,unclear,68873.0
+Econazole,econazole,C1=CC(=CC=C1COC(CN2C=CN=C2)C3=C(C=C(C=C3)Cl)Cl)Cl,,unclear,unclear,3198.0
+Edoxaban (tosylate monohydrate),edoxaban,CC1=CC=C(C=C1)S(=O)(=O)O.CN1CCC2=C(C1)SC(=N2)C(=O)NC3CC(CCC3NC(=O)C(=O)NC4=NC=C(C=C4)Cl)C(=O)N(C)C.O,F10,inhibitor/antagonist,unclear,25022378.0
+Elagolix sodium,elagolix,CC1=C(C(=O)N(C(=O)N1CC2=C(C=CC=C2F)C(F)(F)F)CC(C3=CC=CC=C3)NCCCC(=O)[O-])C4=C(C(=CC=C4)OC)F.[Na+],GNRHR,inhibitor/antagonist,unclear,24785956.0
+Encorafenib,encorafenib,CC(C)N1C=C(C(=N1)C2=C(C(=CC(=C2)Cl)NS(=O)(=O)C)F)C3=NC(=NC=C3)NCC(C)NC(=O)OC,BRAF,inhibitor/antagonist,RAF inhibitor,50922675.0
+Entecavir (monohydrate),entecavir,C=C1C(CC(C1CO)O)N2C=NC3=C2N=C(NC3=O)N.O,,unclear,unclear,135526609.0
+Entrectinib,entrectinib,CN1CCN(CC1)C2=CC(=C(C=C2)C(=O)NC3=NNC4=C3C=C(C=C4)CC5=CC(=CC(=C5)F)F)NC6CCOCC6,ALK;NTRK1;NTRK2;NTRK3;ROS1,inhibitor/antagonist,Other TK inhibitor,25141092.0
+Epirubicin (hydrochloride),epirubicin,CC1C(C(CC(O1)OC2CC(CC3=C2C(=C4C(=C3O)C(=O)C5=C(C4=O)C(=CC=C5)OC)O)(C(=O)CO)O)N)O.Cl,TOP2A,inhibitor/antagonist,DNA synthesis/repair inhibitor,65348.0
+Eplerenone,eplerenone,CC12CCC(=O)C=C1CC(C3C24C(O4)CC5(C3CCC56CCC(=O)O6)C)C(=O)OC,NR3C2,inhibitor/antagonist,unclear,443872.0
+Erdafitinib,erdafitinib,CC(C)NCCN(C1=CC2=NC(=CN=C2C=C1)C3=CN(N=C3)C)C4=CC(=CC(=C4)OC)OC,FGFR1;FGFR2;FGFR3;FGFR4,inhibitor/antagonist,Other TK inhibitor,67462786.0
+Erlotinib,erlotinib,COCCOC1=C(C=C2C(=C1)C(=NC=N2)NC3=CC=CC(=C3)C#C)OCCOC,EGFR,inhibitor/antagonist,EGFR/ERBB inhibitor,176870.0
+Erythromycin,erythromycin,CCC1C(C(C(C(=O)C(CC(C(C(C(C(C(=O)O1)C)OC2CC(C(C(O2)C)O)(C)OC)C)OC3C(C(CC(O3)C)N(C)C)O)(C)O)C)C)O)(C)O,,inhibitor/antagonist,unclear,12560.0
+Esmolol (hydrochloride),esmolol,CC(C)NCC(COC1=CC=C(C=C1)CCC(=O)OC)O.Cl,ADRB1,inhibitor/antagonist,unclear,104769.0
+Everolimus,everolimus,CC1CCC2CC(C(=CC=CC=CC(CC(C(=O)C(C(C(=CC(C(=O)CC(OC(=O)C3CCCCN3C(=O)C(=O)C1(O2)O)C(C)CC4CCC(C(C4)OC)OCCO)C)C)O)OC)C)C)C)OC,FKBP1A;MTOR,inhibitor/antagonist,MTOR inhibitor,6442177.0
+Fedratinib (hydrochloride hydrate),fedratinib,CC1=CN=C(N=C1NC2=CC(=CC=C2)S(=O)(=O)NC(C)(C)C)NC3=CC=C(C=C3)OCCN4CCCC4.O.Cl.Cl,FLT3;JAK2;RET,inhibitor/antagonist,JAK/STAT inhibitor,67517580.0
+Fenofibrate,fenofibrate,CC(C)OC(=O)C(C)(C)OC1=CC=C(C=C1)C(=O)C2=CC=C(C=C2)Cl,CYP2B6;CYP2C19;CYP2C8;CYP2C9;CYP3A4;PPARA,unclear,unclear,3339.0
+Filgotinib,filgotinib,C1CC1C(=O)NC2=NN3C(=N2)C=CC=C3C4=CC=C(C=C4)CN5CCS(=O)(=O)CC5,JAK1;JAK2;JAK3;TYK2,inhibitor/antagonist,JAK/STAT inhibitor,49831257.0
+Finasteride,finasteride,CC12CCC3C(C1CCC2C(=O)NC(C)(C)C)CCC4C3(C=CC(=O)N4)C,SRD5A2,inhibitor/antagonist,unclear,57363.0
+Fingolimod (hydrochloride),fingolimod,CCCCCCCCC1=CC=C(C=C1)CCC(CO)(CO)N.Cl,PAK1,unclear,unclear,107969.0
+Flutamide,flutamide,CC(C)C(=O)NC1=CC(=C(C=C1)[N+](=O)[O-])C(F)(F)F,AR,inhibitor/antagonist,Androgen receptor antagonist,3397.0
+Fluvoxamine,fluvoxamine,COCCCCC(=NOCCN)C1=CC=C(C=C1)C(F)(F)F,SLC6A4,unclear,unclear,5324346.0
+Folic acid,folic acid,C1=CC(=CC=C1C(=O)NC(CCC(=O)O)C(=O)O)NCC2=CN=C3C(=N2)C(=O)NC(=N3)N,,unclear,unclear,135398658.0
+Fostamatinib (disodium hexahydrate),fostamatinib,CC1(C(=O)N(C2=C(O1)C=CC(=N2)NC3=NC(=NC=C3F)NC4=CC(=C(C(=C4)OC)OC)OC)COP(=O)([O-])[O-])C.O.O.O.O.O.O.[Na+].[Na+],FLT3;LCK;LYN;SYK,inhibitor/antagonist,Other TK inhibitor,146673142.0
+Fulvestrant,fulvestrant,CC12CCC3C(C1CCC2O)C(CC4=C3C=CC(=C4)O)CCCCCCCCCS(=O)CCCC(C(F)(F)F)(F)F,ESR1,inhibitor/antagonist,unclear,104741.0
+Fumaric acid,fumaric acid,C(=CC(=O)O)C(=O)O,,inhibitor/antagonist,unclear,444972.0
+Furosemide,furosemide,C1=COC(=C1)CNC2=CC(=C(C=C2C(=O)O)S(=O)(=O)N)Cl,SLC12A1;SLC12A2,inhibitor/antagonist,unclear,3440.0
+Fusidic acid,fusidic acid,CC1C2CCC3(C(C2(CCC1O)C)C(CC4C3(CC(C4=C(CCC=C(C)C)C(=O)O)OC(=O)C)C)O)C,,inhibitor/antagonist,unclear,3000226.0
+Futibatinib,futibatinib,COC1=CC(=CC(=C1)C#CC2=NN(C3=NC=NC(=C23)N)C4CCN(C4)C(=O)C=C)OC,FGFR1;FGFR2;FGFR3;FGFR4,inhibitor/antagonist,Other TK inhibitor,71621331.0
+Gefitinib,gefitinib,COC1=C(C=C2C(=C1)N=CN=C2NC3=CC(=C(C=C3)F)Cl)OCCCN4CCOCC4,EGFR,inhibitor/antagonist,EGFR/ERBB inhibitor,123631.0
+Gemcitabine,gemcitabine,C1=CN(C(=O)N=C1N)C2C(C(C(O2)CO)O)(F)F,,inhibitor/antagonist,DNA synthesis/repair inhibitor,60750.0
+Gemfibrozil,gemfibrozil,CC1=CC(=C(C=C1)C)OCCCC(C)(C)C(=O)O,CYP1A2;CYP2C19;CYP2C8;CYP2C9;PPARA,unclear,unclear,3463.0
+Glasdegib,glasdegib,CN1CCC(CC1C2=NC3=CC=CC=C3N2)NC(=O)NC4=CC=C(C=C4)C#N,SMO,inhibitor/antagonist,Sonic inhibitor,25166913.0
+Goserelin (acetate),goserelin,CC(C)CC(C(=O)NC(CCCN=C(N)N)C(=O)N1CCCC1C(=O)NNC(=O)N)NC(=O)C(COC(C)(C)C)NC(=O)C(CC2=CC=C(C=C2)O)NC(=O)C(CO)NC(=O)C(CC3=CNC4=CC=CC=C43)NC(=O)C(CC5=CN=CN5)NC(=O)C6CCC(=O)N6.CC(=O)O,GNRHR,activator/agonist,unclear,16052011.0
+Hexylresorcinol,hexylresorcinol,CCCCCCC1=C(C=C(C=C1)O)O,,inhibitor/antagonist,unclear,3610.0
+Homoharringtonine,homoharringtonine,CC(C)(CCCC(CC(=O)OC)(C(=O)OC1C2C3=CC4=C(C=C3CCN5C2(CCC5)C=C1OC)OCO4)O)O,,inhibitor/antagonist,Protein synthesis inhibitor,285033.0
+Hydroxyurea,hydroxyurea,C(=O)(N)NO,RRM1;RRM2,inhibitor/antagonist,DNA synthesis/repair inhibitor,3657.0
+Idarubicin (hydrochloride),idarubicin,CC1C(C(CC(O1)OC2CC(CC3=C2C(=C4C(=C3O)C(=O)C5=CC=CC=C5C4=O)O)(C(=O)C)O)N)O.Cl,TOP2A,inhibitor/antagonist,DNA synthesis/repair inhibitor,636362.0
+Idoxuridine,idoxuridine,C1C(C(OC1N2C=C(C(=O)NC2=O)I)CO)O,,unclear,DNA synthesis/repair inhibitor,5905.0
+Imiquimod (maleate),imiquimod,CC(C)CN1C=NC2=C1C3=CC=CC=C3N=C2N.C(=CC(=O)O)C(=O)O,TLR7,activator/agonist,unclear,11595577.0
+Indacaterol (maleate),indacaterol,CCC1=C(C=C2CC(CC2=C1)NCC(C3=C4C=CC(=O)NC4=C(C=C3)O)O)CC.C(=CC(=O)O)C(=O)O,ADRB2,activator/agonist,Adrenoceptor agonist,9827599.0
+Infigratinib,infigratinib,CCN1CCN(CC1)C2=CC=C(C=C2)NC3=CC(=NC=N3)N(C)C(=O)NC4=C(C(=CC(=C4Cl)OC)OC)Cl,FGFR1;FGFR2;FGFR3;FGFR4,inhibitor/antagonist,Other TK inhibitor,53235510.0
+Irinotecan,irinotecan,CCC1=C2CN3C(=CC4=C(C3=O)COC(=O)C4(CC)O)C2=NC5=C1C=C(C=C5)OC(=O)N6CCC(CC6)N7CCCCC7,TOP1,inhibitor/antagonist,DNA synthesis/repair inhibitor,60838.0
+Ivabradine (hydrochloride),ivabradine,CN(CCCN1CCC2=CC(=C(C=C2CC1=O)OC)OC)CC3CC4=CC(=C(C=C34)OC)OC.Cl,HCN4,inhibitor/antagonist,unclear,3045381.0
+Ivermectin,ivermectin,CCC(C)C1C(CCC2(O1)CC3CC(O2)CC=C(C(C(C=CC=C4COC5C4(C(C=C(C5O)C)C(=O)O3)O)C)OC6CC(C(C(O6)C)OC7CC(C(C(O7)C)O)OC)OC)C)C,,unclear,unclear,6321424.0
+Ixazomib,ixazomib,B(C(CC(C)C)NC(=O)CNC(=O)C1=C(C=CC(=C1)Cl)Cl)(O)O,PSMB1;PSMB2;PSMB5,inhibitor/antagonist,Proteasome inhibitor,25183872.0
+L-Eflornithine (monohydrochloride),l-eflornithine,C(CC(C(F)F)(C(=O)O)N)CN.Cl,ODC1,inhibitor/antagonist,unclear,16048568.0
+L-Thyroxine (sodium salt pentahydrate),l-thyroxine,C1=C(C=C(C(=C1I)OC2=CC(=C(C(=C2)I)O)I)I)CC(C(=O)[O-])N.O.O.O.O.O.[Na+],,unclear,unclear,23665037.0
+Lactate (calcium),lactate,C.CC(C(=O)[O-])O.[Ca+2],,unclear,unclear,168311648.0
+Lapatinib ditosylate,lapatinib,CC1=CC=C(C=C1)S(=O)(=O)O.CC1=CC=C(C=C1)S(=O)(=O)O.CS(=O)(=O)CCNCC1=CC=C(O1)C2=CC3=C(C=C2)N=CN=C3NC4=CC(=C(C=C4)OCC5=CC(=CC=C5)F)Cl.O,EGFR;ERBB2,inhibitor/antagonist,EGFR/ERBB inhibitor,11557040.0
+Larotrectinib,larotrectinib,C1CC(N(C1)C2=NC3=C(C=NN3C=C2)NC(=O)N4CCC(C4)O)C5=C(C=CC(=C5)F)F,NTRK1;NTRK2;NTRK3,inhibitor/antagonist,Other TK inhibitor,46188928.0
+Lenalidomide (hemihydrate),lenalidomide,C1CC(=O)NC(=O)C1N2CC3=C(C2=O)C=CC=C3N.C1CC(=O)NC(=O)C1N2CC3=C(C2=O)C=CC=C3N.O,CRBN;IKZF1;IKZF3,inhibitor/antagonist,unclear,46220375.0
+Levobupivacaine (hydrochloride),levobupivacaine,CCCCN1CCCCC1C(=O)NC2=C(C=CC=C2C)C.Cl,SCN5A,inhibitor/antagonist,unclear,117965.0
+Lidocaine (hydrochloride),lidocaine,CCN(CC)CC(=O)NC1=C(C=CC=C1C)C.Cl,MAP2K1;MAPK1;NFKB1,unclear,unclear,6314.0
+Lipoic acid,lipoic acid,C1CSSC1CCCCC(=O)O,,unclear,unclear,6112.0
+Lonafarnib,lonafarnib,C1CN(CCC1CC(=O)N2CCC(CC2)C3C4=C(CCC5=C3N=CC(=C5)Br)C=C(C=C4Br)Cl)C(=O)N,HRAS;KRAS;NRAS,inhibitor/antagonist,RAS inhibitor,148195.0
+Loperamide (hydrochloride),loperamide,CN(C)C(=O)C(CCN1CCC(CC1)(C2=CC=C(C=C2)Cl)O)(C3=CC=CC=C3)C4=CC=CC=C4.Cl,,unclear,unclear,71420.0
+Lopinavir,lopinavir,CC1=C(C(=CC=C1)C)OCC(=O)NC(CC2=CC=CC=C2)C(CC(CC3=CC=CC=C3)NC(=O)C(C(C)C)N4CCCNC4=O)O,,inhibitor/antagonist,unclear,92727.0
+Lumateperone (tosylate),lumateperone,CC1=CC=C(C=C1)S(=O)(=O)O.CN1CCN2C3CCN(CC3C4=C2C1=CC=C4)CCCC(=O)C5=CC=C(C=C5)F,DRD2;HTR2A,unclear,unclear,44241743.0
+Macitentan,macitentan,CCCNS(=O)(=O)NC1=C(C(=NC=N1)OCCOC2=NC=C(C=N2)Br)C3=CC=C(C=C3)Br,EDNRA;EDNRB,inhibitor/antagonist,unclear,16004692.0
+Mebendazole,mebendazole,COC(=O)NC1=NC2=C(N1)C=C(C=C2)C(=O)C3=CC=CC=C3,TUBA1A;TUBA1B;TUBA1C;TUBB;TUBB1;TUBB2A;TUBB3;TUBB4A;TUBB4B;TUBB6,inhibitor/antagonist,Microtubule inhibitor,4030.0
+Medroxyprogesterone acetate,medroxyprogesterone,CC1CC2C(CCC3(C2CCC3(C(=O)C)OC(=O)C)C)C4(C1=CC(=O)CC4)C,PGR,unclear,unclear,6279.0
+Megestrol,megestrol,CC1=CC2C(CCC3(C2CCC3(C(=O)C)O)C)C4(C1=CC(=O)CC4)C,,unclear,unclear,19090.0
+Meloxicam,meloxicam,CC1=CN=C(S1)NC(=O)C2=C(C3=CC=CC=C3S(=O)(=O)N2C)O,PTGS1;PTGS2,inhibitor/antagonist,Cyclooxygenase inhibitor,54677470.0
+Methotrexate,methotrexate,CN(CC1=CN=C2C(=N1)C(=NC(=N2)N)N)C3=CC=C(C=C3)C(=O)NC(CCC(=O)O)C(=O)O,DHFR,inhibitor/antagonist,DNA synthesis/repair inhibitor,126941.0
+Methyl aminolevulinate (hydrochloride),methyl aminolevulinate,COC(=O)CCC(=O)CN.Cl,,unclear,unclear,157921.0
+Methylprednisolone succinate,methylprednisolone,CC1CC2C3CCC(C3(CC(C2C4(C1=CC(=O)C=C4)C)O)C)(C(=O)COC(=O)CCC(=O)O)O,NR3C1,unclear,Glucocorticoid receptor agonist,16923.0
+Mifepristone,mifepristone,CC#CC1(CCC2C1(CC(C3=C4CCC(=O)C=C4CCC23)C5=CC=C(C=C5)N(C)C)C)O,NR3C1;PGR,inhibitor/antagonist,unclear,55245.0
+Mitoxantrone (dihydrochloride),mitoxantrone,C1=CC(=C2C(=C1NCCNCCO)C(=O)C3=C(C=CC(=C3C2=O)O)O)NCCNCCO.Cl.Cl,PRKCA;TOP2A;TOP2B,inhibitor/antagonist,DNA synthesis/repair inhibitor,51082.0
+Nafamostat (mesylate),nafamostat,CS(=O)(=O)O.CS(=O)(=O)O.C1=CC(=CC=C1C(=O)OC2=CC3=C(C=C2)C=C(C=C3)C(=N)N)N=C(N)N,,inhibitor/antagonist,unclear,5311180.0
+Naproxen,naproxen,CC(C1=CC2=C(C=C1)C=C(C=C2)OC)C(=O)O,PTGS1;PTGS2,inhibitor/antagonist,Cyclooxygenase inhibitor,156391.0
+Neratinib,neratinib,CCOC1=C(C=C2C(=C1)N=CC(=C2NC3=CC(=C(C=C3)OCC4=CC=CC=N4)Cl)C#N)NC(=O)C=CCN(C)C,EGFR;ERBB2,inhibitor/antagonist,EGFR/ERBB inhibitor,9915743.0
+Nevirapine,nevirapine,CC1=C2C(=NC=C1)N(C3=C(C=CC=N3)C(=O)N2)C4CC4,,inhibitor/antagonist,unclear,4463.0
+Niclosamide (olamine),niclosamide,C1=CC(=C(C=C1[N+](=O)[O-])Cl)NC(=O)C2=C(C=CC(=C2)Cl)O.C(CO)N,STAT3,inhibitor/antagonist,unclear,14992.0
+Norepinephrine (hydrochloride),norepinephrine,C1=CC(=C(C=C1C(CN)O)O)O.Cl,ADRA1A;ADRA1B;ADRA1D;ADRA2A;ADRA2B;ADRA2C;ADRB1,activator/agonist,Adrenoceptor agonist,11672905.0
+Olanzapine,olanzapine,CC1=CC2=C(S1)NC3=CC=CC=C3N=C2N4CCN(CC4)C,ADRA1A;ADRA1B;ADRA1D;CHRM1;CHRM2;CHRM3;CHRM4;CHRM5;DRD2;DRD4;HTR2A;HTR2C;HTR6,inhibitor/antagonist,unclear,135398745.0
+olaparib,olaparib,C1CC1C(=O)N2CCN(CC2)C(=O)C3=C(C=CC(=C3)CC4=NNC(=O)C5=CC=CC=C54)F,PARP1;PARP2,unclear,DNA synthesis/repair inhibitor,23725625.0
+Oleic acid,oleic acid,CCCCCCCCC=CCCCCCCCC(=O)O,,activator/agonist,unclear,445639.0
+Omeprazole,omeprazole,CC1=CN=C(C(=C1OC)C)CS(=O)C2=NC3=C(N2)C=C(C=C3)OC,,inhibitor/antagonist,unclear,12108541.0
+Orlistat,orlistat,CCCCCCCCCCCC(CC1C(C(=O)O1)CCCCCC)OC(=O)C(CC(C)C)NC=O,,inhibitor/antagonist,unclear,3034010.0
+Ornidazole,ornidazole,CC1=NC=C(N1CC(CCl)O)[N+](=O)[O-],,unclear,unclear,28061.0
+Osimertinib (mesylate),osimertinib,CN1C=C(C2=CC=CC=C21)C3=NC(=NC=C3)NC4=C(C=C(C(=C4)NC(=O)C=C)N(C)CCN(C)C)OC.CS(=O)(=O)O,EGFR,inhibitor/antagonist,EGFR/ERBB inhibitor,78357807.0
+Oxaliplatin,oxaliplatin,C1CCC(C(C1)[NH-])[NH-].C(=O)(C(=O)O)O.[Pt+2],,inhibitor/antagonist,DNA synthesis/repair inhibitor,9887053.0
+Oxaprozin,oxaprozin,C1=CC=C(C=C1)C2=C(OC(=N2)CCC(=O)O)C3=CC=CC=C3,NFKB1;PTGS1;PTGS2,inhibitor/antagonist,Cyclooxygenase inhibitor,4614.0
+Paclitaxel,paclitaxel,CC1=C2C(C(=O)C3(C(CC4C(C3C(C(C2(C)C)(CC1OC(=O)C(C(C5=CC=CC=C5)NC(=O)C6=CC=CC=C6)O)O)OC(=O)C7=CC=CC=C7)(CO4)OC(=O)C)O)C)OC(=O)C,,unclear,Microtubule inhibitor,36314.0
+palbociclib,palbociclib,CC1=C(C(=O)N(C2=NC(=NC=C12)NC3=NC=C(C=C3)N4CCNCC4)C5CCCC5)C(=O)C,CDK4;CDK6,inhibitor/antagonist,CDK inhibitor,5330286.0
+Panobinostat,panobinostat,CC1=C(C2=CC=CC=C2N1)CCNCC3=CC=C(C=C3)C=CC(=O)NO,HDAC1;HDAC10;HDAC11;HDAC2;HDAC3;HDAC6;HDAC8,inhibitor/antagonist,HDAC inhibitor,6918837.0
+Pasireotide (acetate),pasireotide,CC(=O)O.C1C(CN2C1C(=O)NC(C(=O)NC(C(=O)NC(C(=O)NC(C(=O)NC(C2=O)CC3=CC=CC=C3)CC4=CC=C(C=C4)OCC5=CC=CC=C5)CCCCN)CC6=CNC7=CC=CC=C76)C8=CC=CC=C8)OC(=O)NCCN,SSTR1;SSTR2;SSTR3;SSTR5,activator/agonist,unclear,72205932.0
+Pemetrexed,pemetrexed,C1=CC(=CC=C1CCC2=CNC3=C2C(=O)NC(=N3)N)C(=O)NC(CCC(=O)O)C(=O)O,DHFR;GART;TYMS,inhibitor/antagonist,DNA synthesis/repair inhibitor,135410875.0
+Pemigatinib,pemigatinib,CCN1C2=C3C=C(NC3=NC=C2CN(C1=O)C4=C(C(=CC(=C4F)OC)OC)F)CN5CCOCC5,FGFR1;FGFR2;FGFR3;FGFR4,inhibitor/antagonist,Other TK inhibitor,86705695.0
+Penfluridol,penfluridol,C1CN(CCC1(C2=CC(=C(C=C2)Cl)C(F)(F)F)O)CCCC(C3=CC=C(C=C3)F)C4=CC=C(C=C4)F,DRD2,inhibitor/antagonist,unclear,33630.0
+Pentagastrin,pentagastrin,CC(C)(C)OC(=O)NCCC(=O)NC(CC1=CNC2=CC=CC=C21)C(=O)NC(CCSC)C(=O)NC(CC(=O)O)C(=O)NC(CC3=CC=CC=C3)C(=O)N,CCKBR,inhibitor/antagonist,unclear,9853654.0
+Pentamidine (isethionate),pentamidine,C1=CC(=CC=C1C(=N)N)OCCCCCOC2=CC=C(C=C2)C(=N)N.C(CS(=O)(=O)O)O.C(CS(=O)(=O)O)O,PRLR,inhibitor/antagonist,unclear,8813.0
+Pentoxifylline,pentoxifylline,CC(=O)CCCCN1C(=O)C2=C(N=CN2C)N(C1=O)C,,inhibitor/antagonist,unclear,4740.0
+Perindopril (erbumine),perindopril,CCCC(C(=O)OCC)NC(C)C(=O)N1C2CCCCC2CC1C(=O)O.CC(C)(C)N,ACE;STAT3,inhibitor/antagonist,unclear,441313.0
+Pexidartinib (hydrochloride),pexidartinib,C1=CC(=NC=C1CC2=CNC3=C2C=C(C=N3)Cl)NCC4=CN=C(C=C4)C(F)(F)F.Cl,CSF1R;FLT3;KIT,inhibitor/antagonist,Multi-TK inhibitor,73053710.0
+Phenylephrine (hydrochloride),phenylephrine,CNCC(C1=CC(=CC=C1)O)O.Cl,ADRA1A;ADRA1B;ADRA1D,activator/agonist,Adrenoceptor agonist,5284443.0
+Phenytoin (sodium),phenytoin,C1=CC=C(C=C1)C2(C(=O)NC(=N2)[O-])C3=CC=CC=C3.[Na+],,inhibitor/antagonist,unclear,23679632.0
+Pimozide,pimozide,C1CN(CCC1N2C3=CC=CC=C3NC2=O)CCCC(C4=CC=C(C=C4)F)C5=CC=C(C=C5)F,DRD2;DRD3,inhibitor/antagonist,unclear,16362.0
+Pioglitazone,pioglitazone,CCC1=CN=C(C=C1)CCOC2=CC=C(C=C2)CC3C(=O)NC(=O)S3,PPARG,activator/agonist,unclear,4829.0
+Piroxicam,piroxicam,CN1C(=C(C2=CC=CC=C2S1(=O)=O)O)C(=O)NC3=CC=CC=N3,PTGS1;PTGS2,inhibitor/antagonist,Cyclooxygenase inhibitor,54676228.0
+Pitavastatin (Calcium),pitavastatin,C1C(C1)C2=NC3=CC=CC=C3C(=C2/C=C/[C@@H](O)C[C@@H](O)CC(=O)[O-])C4=CC=C(C=C4)F.C1C(C1)C2=NC3=CC=CC=C3C(=C2/C=C/[C@@H](O)C[C@@H](O)CC(=O)[O-])C4=CC=C(C=C4)F.[Ca+2],HMGCR,inhibitor/antagonist,unclear,5282451.0
+Plicamycin,plicamycin,CC1C(C(CC(O1)OC2CC(OC(C2O)C)OC3=CC4=CC5=C(C(=O)C(C(C5)C(C(=O)C(C(C)O)O)OC)OC6CC(C(C(O6)C)O)OC7CC(C(C(O7)C)O)OC8CC(C(C(O8)C)O)(C)O)C(=C4C(=C3C)O)O)O)O,GSTM2;SP1,inhibitor/antagonist,unclear,163659.0
+Ponatinib,ponatinib,CC1=C(C=C(C=C1)C(=O)NC2=CC(=C(C=C2)CN3CCN(CC3)C)C(F)(F)F)C#CC4=CN=C5N4N=CC=C5,ABL1;FGFR1;KDR;KIT;PDGFRA;SRC,inhibitor/antagonist,Multi-TK inhibitor,24826799.0
+Posaconazole,posaconazole,CCC(C(C)O)N1C(=O)N(C=N1)C2=CC=C(C=C2)N3CCN(CC3)C4=CC=C(C=C4)OCC5CC(OC5)(CN6C=NC=N6)C7=C(C=C(C=C7)F)F,,unclear,unclear,468595.0
+Pralsetinib,pralsetinib,CC1=CC(=NN1)NC2=NC(=NC(=C2)C)C3CCC(CC3)(C(=O)NC(C)C4=CN=C(C=C4)N5C=C(C=N5)F)OC,RET,inhibitor/antagonist,Other TK inhibitor,129073603.0
+Pravastatin (sodium),pravastatin,CCC(C)C(=O)OC1CC(C=C2C1C(C(C=C2)C)CCC(CC(CC(=O)[O-])O)O)O.[Na+],HMGCR,inhibitor/antagonist,unclear,16759173.0
+Procainamide (hydrochloride),procainamide,CCN(CC)CCNC(=O)C1=CC=C(C=C1)N.Cl,DNMT1,inhibitor/antagonist,DNA methyltransferase inhibitor,66068.0
+Pyridoxine,pyridoxine,CC1=NC=C(C(=C1O)CO)CO,,unclear,unclear,1054.0
+Quinestrol,quinestrol,CC12CCC3C(C1CCC2(C#C)O)CCC4=C3C=CC(=C4)OC5CCCC5,,unclear,unclear,9046.0
+Quinidine (15% dihydroquinidine),quinidine,COC1=CC2=C(C=CN=C2C=C1)[C@@H]([C@H]3C[C@@H]4CCN3C[C@@H]4C=C)O,KCNH2,inhibitor/antagonist,unclear,441074.0
+Raltitrexed,raltitrexed,CC1=NC2=C(C=C(C=C2)CN(C)C3=CC=C(S3)C(=O)NC(CCC(=O)O)C(=O)O)C(=O)N1,TYMS,inhibitor/antagonist,DNA synthesis/repair inhibitor,135400182.0
+Ranolazine,ranolazine,CC1=C(C(=CC=C1)C)NC(=O)CN2CCN(CC2)CC(COC3=CC=CC=C3OC)O,,inhibitor/antagonist,unclear,56959.0
+Rapamycin,rapamycin,CC1CCC2CC(C(=CC=CC=CC(CC(C(=O)C(C(C(=CC(C(=O)CC(OC(=O)C3CCCCN3C(=O)C(=O)C1(O2)O)C(C)CC4CCC(C(C4)OC)O)C)C)O)OC)C)C)C)OC,FKBP1A;MTOR,inhibitor/antagonist,MTOR inhibitor,5284616.0
+Regorafenib,regorafenib,CNC(=O)C1=NC=CC(=C1)OC2=CC(=C(C=C2)NC(=O)NC3=CC(=C(C=C3)Cl)C(F)(F)F)F,BRAF;FLT1;FLT4;KDR;KIT;PDGFRB;RAF1;RET;TEK,inhibitor/antagonist,Multi-TK inhibitor,11167602.0
+Relugolix,relugolix,CN(C)CC1=C(SC2=C1C(=O)N(C(=O)N2CC3=C(C=CC=C3F)F)C4=NN=C(C=C4)OC)C5=CC=C(C=C5)NC(=O)NOC,GNRHR,inhibitor/antagonist,unclear,10348973.0
+Retinoic acid,retinoic acid,CC1=C(C(CCC1)(C)C)C=CC(=CC=CC(=CC(=O)O)C)C,PPARD;RARA;RARB;RARG,activator/agonist,Retinoic receptor agonist,444795.0
+Ribociclib,ribociclib,CN(C)C(=O)C1=CC2=CN=C(N=C2N1C3CCCC3)NC4=NC=C(C=C4)N5CCNCC5,CDK4;CDK6,inhibitor/antagonist,CDK inhibitor,44631912.0
+Rifaximin,rifaximin,CC1C=CC=C(C(=O)NC2=C(C3=C(C4=C(C(=C3O)C)OC(C4=O)(OC=CC(C(C(C(C(C(C1O)C)O)C)OC(=O)C)C)OC)C)C5=C2N6C=CC(=CC6=N5)C)O)C,,unclear,unclear,6436173.0
+Riluzole hydrochloride,riluzole,C1=CC2=C(C=C1OC(F)(F)F)SC(=N2)N.Cl,,inhibitor/antagonist,unclear,6419992.0
+Ritonavir,ritonavir,CC(C)C1=NC(=CS1)CN(C)C(=O)NC(C(C)C)C(=O)NC(CC2=CC=CC=C2)CC(C(CC3=CC=CC=C3)NC(=O)OCC4=CN=CS4)O,,inhibitor/antagonist,unclear,392622.0
+Ropivacaine (hydrochloride monohydrate),ropivacaine,CCCN1CCCCC1C(=O)NC2=C(C=CC=C2C)C.O.Cl,,inhibitor/antagonist,unclear,6918111.0
+Rosiglitazone,rosiglitazone,CN(CCOC1=CC=C(C=C1)CC2C(=O)NC(=O)S2)C3=CC=CC=N3,PPARG;TRPC5;TRPM3,unclear,unclear,77999.0
+Roxadustat,roxadustat,CC1=C2C=C(C=CC2=C(C(=N1)C(=O)NCC(=O)O)O)OC3=CC=CC=C3,,inhibitor/antagonist,unclear,11256664.0
+Rucaparib (phosphate),rucaparib,CNCC1=CC=C(C=C1)C2=C3CCNC(=O)C4=C3C(=CC(=C4)F)N2.OP(=O)(O)O,PARP1;PARP2;PARP3,inhibitor/antagonist,DNA synthesis/repair inhibitor,9931953.0
+S-Adenosyl-L-methionine (disulfate tosylate),s-adenosyl-l-methionine,CC1=CC=C(C=C1)S(=O)(=O)O.C[S+](CCC(C(=O)O)N)CC1C(C(C(O1)N2C=NC3=C(N=CN=C32)N)O)O.OS(=O)(=O)O.OS(=O)(=O)[O-],,unclear,unclear,9875462.0
+Salicylic acid,salicylic acid,C1=CC=C(C(=C1)C(=O)O)O,,inhibitor/antagonist,Cyclooxygenase inhibitor,338.0
+Saquinavir,saquinavir,CC(C)(C)NC(=O)C1CC2CCCCC2CN1CC(C(CC3=CC=CC=C3)NC(=O)C(CC(=O)N)NC(=O)C4=NC5=CC=CC=C5C=C4)O,,inhibitor/antagonist,unclear,441243.0
+Selinexor,selinexor,C1=CN=C(C=N1)NNC(=O)C=CN2C=NC(=N2)C3=CC(=CC(=C3)C(F)(F)F)C(F)(F)F,XPO1,inhibitor/antagonist,unclear,71481097.0
+Sildenafil,sildenafil,CCCC1=NN(C2=C1N=C(NC2=O)C3=C(C=CC(=C3)S(=O)(=O)N4CCN(CC4)C)OCC)C,PDE5A,inhibitor/antagonist,unclear,135398744.0
+Silodosin,silodosin,CC(CC1=CC2=C(C(=C1)C(=O)N)N(CC2)CCCO)NCCOC3=CC=CC=C3OCC(F)(F)F,ADRA1A;ADRA1B;ADRA1D,inhibitor/antagonist,unclear,5312125.0
+Sonidegib,sonidegib,CC1CN(CC(O1)C)C2=NC=C(C=C2)NC(=O)C3=CC=CC(=C3C)C4=CC=C(C=C4)OC(F)(F)F,SMO,inhibitor/antagonist,Sonic inhibitor,24775005.0
+Sulfisoxazole,sulfisoxazole,CC1=C(ON=C1C)NS(=O)(=O)C2=CC=C(C=C2)N,EDNRA;EDNRB,inhibitor/antagonist,unclear,5344.0
+Sunitinib,sunitinib,CCN(CC)CCNC(=O)C1=C(NC(=C1C)C=C2C3=C(C=CC(=C3)F)NC2=O)C,KDR;PDGFRB,inhibitor/antagonist,Multi-TK inhibitor,5329102.0
+Tadalafil,tadalafil,CN1CC(=O)N2C(C1=O)CC3=C(C2C4=CC5=C(C=C4)OCO5)NC6=CC=CC=C36,PDE5A,inhibitor/antagonist,unclear,110635.0
+Talc,talc,[OH-].[OH-].[O-][Si]12O[Si]3(O[Si](O1)(O[Si](O2)(O3)[O-])[O-])[O-].[Mg+2].[Mg+2].[Mg+2],,unclear,unclear,165411828.0
+Tazarotene,tazarotene,CCOC(=O)C1=CN=C(C=C1)C#CC2=CC3=C(C=C2)SCCC3(C)C,RARA;RARB;RARG,activator/agonist,Retinoic receptor agonist,5381.0
+Temsirolimus,temsirolimus,CC1CCC2CC(C(=CC=CC=CC(CC(C(=O)C(C(C(=CC(C(=O)CC(OC(=O)C3CCCCN3C(=O)C(=O)C1(O2)O)C(C)CC4CCC(C(C4)OC)OC(=O)C(C)(CO)CO)C)C)O)OC)C)C)C)OC,MTOR,inhibitor/antagonist,MTOR inhibitor,6918289.0
+Tetracycline (hydrochloride),tetracycline,CC1(C2CC3C(C(=O)C(=C(C3(C(=O)C2=C(C4=C1C=CC=C4O)O)O)O)C(=O)N)N(C)C)O.Cl,,unclear,unclear,54704426.0
+Tofacitinib,tofacitinib,CC1CCN(CC1N(C)C2=NC=NC3=C2C=CN3)C(=O)CC#N,JAK1;JAK2;JAK3,inhibitor/antagonist,JAK/STAT inhibitor,9926791.0
+Tolcapone,tolcapone,CC1=CC=C(C=C1)C(=O)C2=CC(=C(C(=C2)O)O)[N+](=O)[O-],COMT,inhibitor/antagonist,unclear,4659569.0
+Tolmetin,tolmetin,CC1=CC=C(C=C1)C(=O)C2=CC=C(N2C)CC(=O)O,PTGS1;PTGS2,inhibitor/antagonist,Cyclooxygenase inhibitor,5509.0
+Topotecan (hydrochloride),topotecan,CCC1(C2=C(COC1=O)C(=O)N3CC4=CC5=C(C=CC(=C5CN(C)C)O)N=C4C3=C2)O.Cl,TOP1,inhibitor/antagonist,DNA synthesis/repair inhibitor,60699.0
+Trametinib,trametinib,CC1=C2C(=C(N(C1=O)C)NC3=C(C=C(C=C3)I)F)C(=O)N(C(=O)N2C4=CC=CC(=C4)NC(=O)C)C5CC5,MAP2K1;MAP2K2,inhibitor/antagonist,MEK inhibitor,11707110.0
+Tranilast,tranilast,COC1=C(C=C(C=C1)C=CC(=O)NC2=CC=CC=C2C(=O)O)OC,EGR1;PLA2G2A,inhibitor/antagonist,unclear,5282230.0
+Triamcinolone,triamcinolone,CC12CC(C3(C(C1CC(C2(C(=O)CO)O)O)CCC4=CC(=O)C=CC43C)F)O,NR3C1,unclear,Glucocorticoid receptor agonist,31307.0
+Trifluridine,trifluridine,C1C(C(OC1N2C=C(C(=O)NC2=O)C(F)(F)F)CO)O,,inhibitor/antagonist,DNA synthesis/repair inhibitor,6256.0
+Trimetrexate,trimetrexate,CC1=C(C=CC2=C1C(=NC(=N2)N)N)CNC3=CC(=C(C(=C3)OC)OC)OC,DHFR,inhibitor/antagonist,DNA synthesis/repair inhibitor,5583.0
+Tucatinib,tucatinib,CC1=C(C=CC(=C1)NC2=NC=NC3=C2C=C(C=C3)NC4=NC(CO4)(C)C)OC5=CC6=NC=NN6C=C5,ERBB2,inhibitor/antagonist,EGFR/ERBB inhibitor,51039094.0
+Tucidinostat,tucidinostat,C1=CC(=CN=C1)C=CC(=O)NCC2=CC=C(C=C2)C(=O)NC3=C(C=C(C=C3)F)N,HDAC1;HDAC10;HDAC11;HDAC2;HDAC3;HDAC8,inhibitor/antagonist,HDAC inhibitor,12136798.0
+Vandetanib,vandetanib,CN1CCC(CC1)COC2=C(C=C3C(=C2)N=CN=C3NC4=C(C=C(C=C4)Br)F)OC,EGFR;KDR,inhibitor/antagonist,Multi-TK inhibitor,3081361.0
+Vemurafenib,vemurafenib,CCCS(=O)(=O)NC1=C(C(=C(C=C1)F)C(=O)C2=CNC3=C2C=C(C=N3)C4=CC=C(C=C4)Cl)F,BRAF,inhibitor/antagonist,RAF inhibitor,42611257.0
+venetoclax,venetoclax,CC1(CCC(=C(C1)C2=CC=C(C=C2)Cl)CN3CCN(CC3)C4=CC(=C(C=C4)C(=O)NS(=O)(=O)C5=CC(=C(C=C5)NCC6CCOCC6)[N+](=O)[O-])OC7=CN=C8C(=C7)C=CN8)C,BCL2,inhibitor/antagonist,unclear,49846579.0
+Verapamil,verapamil,CC(C)C(CCCN(C)CCC1=CC(=C(C=C1)OC)OC)(C#N)C2=CC(=C(C=C2)OC)OC,ABCB1;CYP3A4,inhibitor/antagonist,unclear,2520.0
+Vilanterol,vilanterol,C1=CC(=C(C(=C1)Cl)COCCOCCCCCCNCC(C2=CC(=C(C=C2)O)CO)O)Cl,ADRB2,activator/agonist,Adrenoceptor agonist,10184665.0
+Vinblastine (sulfate),vinblastine,CCC1(CC2CC(C3=C(CCN(C2)C1)C4=CC=CC=C4N3)(C5=C(C=C6C(=C5)C78CCN9C7C(C=CC9)(C(C(C8N6C)(C(=O)OC)O)OC(=O)C)CC)OC)C(=O)OC)O.OS(=O)(=O)O,,inhibitor/antagonist,Microtubule inhibitor,5388983.0
+vincristine,vincristine,CCC1(CC2CC(C3=C(CCN(C2)C1)C4=CC=CC=C4N3)(C5=C(C=C6C(=C5)C78CCN9C7C(C=CC9)(C(C(C8N6C=O)(C(=O)OC)O)OC(=O)C)CC)OC)C(=O)OC)O.OS(=O)(=O)O,,inhibitor/antagonist,Microtubule inhibitor,249332.0
+Vismodegib,vismodegib,CS(=O)(=O)C1=CC(=C(C=C1)C(=O)NC2=CC(=C(C=C2)Cl)C3=CC=CC=N3)Cl,ABCB1;ABCG2;SMO,inhibitor/antagonist,Sonic inhibitor,24776445.0
+Voriconazole,voriconazole,CC(C1=NC=NC=C1F)C(CN2C=NC=N2)(C3=C(C=C(C=C3)F)F)O,,inhibitor/antagonist,unclear,71616.0
+Vortioxetine,vortioxetine,CC1=CC(=C(C=C1)SC2=CC=CC=C2N3CCNCC3)C,HTR3A;HTR7;SLC6A4,unclear,unclear,9966051.0
+Zileuton,zileuton,CC(C1=CC2=CC=CC=C2S1)N(C(=O)N)O,ALOX5,inhibitor/antagonist,unclear,60490.0

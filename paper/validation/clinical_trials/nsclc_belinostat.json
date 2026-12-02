@@ -1,0 +1,228 @@
+{
+  "totalCount": 5,
+  "studies": [
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT01090830",
+          "briefTitle": "Safety and Efficacy of Belinostat When Used With Standard of Care Chemotherapy for Untreated Non-small Cell Lung Cancer"
+        },
+        "statusModule": {
+          "overallStatus": "TERMINATED"
+        },
+        "designModule": {
+          "phases": [
+            "PHASE1",
+            "PHASE2"
+          ]
+        },
+        "armsInterventionsModule": {
+          "armGroups": [
+            {
+              "label": "Belinostat",
+              "type": "EXPERIMENTAL",
+              "description": "This is a one arm, open label study of the investigational medication Belinostat.",
+              "interventionNames": [
+                "Drug: Belinostat, carboplatin, paclitaxel and bevacizumab"
+              ]
+            }
+          ],
+          "interventions": [
+            {
+              "type": "DRUG",
+              "name": "Belinostat, carboplatin, paclitaxel and bevacizumab",
+              "description": "Induction therapy will include 6 cycles of 5-days of medication administration followed by a 16 day rest period. Belinostat will be given once a day for 5 days total. Three dose levels will be evaluated (600mg/kg, 800 mg/kg, and 1000 mg/kg). In addition, participants will receive fixed doses of intravenous carboplatin (AUC 6), Paclitaxel (200 mg/m2), and bevacizumab (15 mg/kg) once on day 3 of each cycle. Serial disease status evaluations will be done throughout the study.\n\nIn the absence of significant toxicity or disease progression, participants may continue with a maintenance regimen of bevacizumab and Belinostat for an additional 6 cycles. The dose of Belinostat received during maintenance will be that tolerated in the initial 6 cycles.",
+              "armGroupLabels": [
+                "Belinostat"
+              ],
+              "otherNames": [
+                "Belionostat",
+                "PDX101",
+                "Bevacizumab",
+                "Carboplatin",
+                "Paraplatin",
+                "Paclitaxel",
+                "Taxol"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT01188707",
+          "briefTitle": "A Trial of Belinostat in Combination With Erlotinib in Patients With Non-small Cell Lung Cancer"
+        },
+        "statusModule": {
+          "overallStatus": "TERMINATED"
+        },
+        "designModule": {
+          "phases": [
+            "PHASE1",
+            "PHASE2"
+          ]
+        },
+        "armsInterventionsModule": {
+          "armGroups": [
+            {
+              "label": "Belinostat, Erlotinib, NSCLC",
+              "type": "EXPERIMENTAL",
+              "interventionNames": [
+                "Drug: Belinostat and Erlotinib"
+              ]
+            }
+          ],
+          "interventions": [
+            {
+              "type": "DRUG",
+              "name": "Belinostat and Erlotinib",
+              "description": "The design of the first phase is a 3 +3 phase I trial. The Belinostat dose will start at 500 mg and will be increased with 250 mg until a maximum dose of 1500 mg, administered daily in 2/3 weeks. Each patient will at the same time receive 150 mg of Erlotinib daily continously.\n\nWhen the patient is enrolled at one dose level, there will be no further dose escalation for that individual patient.\n\n3 patients will be treated at each dose level.",
+              "armGroupLabels": [
+                "Belinostat, Erlotinib, NSCLC"
+              ],
+              "otherNames": [
+                "Tarceva"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT00413322",
+          "briefTitle": "Study of PXD101 Alone and in Combination With 5-Fluorouracil (5-FU) in Patients With Advanced Solid Tumors"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED"
+        },
+        "designModule": {
+          "phases": [
+            "PHASE1"
+          ]
+        },
+        "armsInterventionsModule": {
+          "armGroups": [
+            {
+              "label": "Single-arm dose escalation",
+              "type": "EXPERIMENTAL",
+              "interventionNames": [
+                "Drug: belinostat",
+                "Drug: 5-Fluorouracil (5-FU)"
+              ]
+            }
+          ],
+          "interventions": [
+            {
+              "type": "DRUG",
+              "name": "belinostat",
+              "description": "300, 600, or 1000 mg/m2 belinostat IV for 5 days every 21 days starting with cycle 1",
+              "armGroupLabels": [
+                "Single-arm dose escalation"
+              ],
+              "otherNames": [
+                "PXD101"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "5-Fluorouracil (5-FU)",
+              "description": "250, 500, 750, or 1000 mg/m2/d of 5-FU starting with cycle 2 onwards in combination with belinostat. Starting on day 2, 5-FU is administered as a continuous 96 hour infusion.",
+              "armGroupLabels": [
+                "Single-arm dose escalation"
+              ],
+              "otherNames": [
+                "5-FU"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT01310244",
+          "briefTitle": "MTD Study PXD-101 in Combination With Paclitaxel + Carboplatin in Chemotherapy-Naive Patients With Stage IV NSCLC"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED"
+        },
+        "designModule": {
+          "phases": [
+            "PHASE1",
+            "PHASE2"
+          ]
+        },
+        "armsInterventionsModule": {
+          "armGroups": [
+            {
+              "label": "Single arm, open label",
+              "type": "EXPERIMENTAL",
+              "description": "At the study entry each patient will receive a dose level assignment which will include a specific dose level and the dose of IV belinostat in mg/m2 to be administered during the study treatment.\n\nBelinostat will be infused over 30 minutes once daily on Days 1-5 of each 21-day cycle. On Day 3, the infusion of belinostat must be completed at least 1 hour prior to the start of the paclitaxel infusion. Dose of belinostat will be assigned at study entry. The same dose and level will remain throughout the entire study for each patient and no dose adjustment will be allowed, except due to toxicity.",
+              "interventionNames": [
+                "Drug: Belinostat, Carboplatin, Paclitaxel"
+              ]
+            }
+          ],
+          "interventions": [
+            {
+              "type": "DRUG",
+              "name": "Belinostat, Carboplatin, Paclitaxel",
+              "description": "Up to 6 cycles of combination therapy of belinostat plus carboplatin (AUC 6) and paclitaxel 200 mg/m2. Initial dose of belinostat will be 1000mg/m2 for MTD dose escalation evaluation.",
+              "armGroupLabels": [
+                "Single arm, open label"
+              ],
+              "otherNames": [
+                "PXD-101"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT00413075",
+          "briefTitle": "Study of Oral PXD101 in Patients With Advanced Solid Tumors or Lymphoma"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED"
+        },
+        "designModule": {
+          "phases": [
+            "PHASE1"
+          ]
+        },
+        "armsInterventionsModule": {
+          "armGroups": [
+            {
+              "label": "oral belinostat",
+              "type": "EXPERIMENTAL",
+              "interventionNames": [
+                "Drug: oral belinostat"
+              ]
+            }
+          ],
+          "interventions": [
+            {
+              "type": "DRUG",
+              "name": "oral belinostat",
+              "description": "oral belinostat dosed once or twice daily at continuous and discontinuous dosing schedules.",
+              "armGroupLabels": [
+                "oral belinostat"
+              ],
+              "otherNames": [
+                "PXD101"
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this audit, linear cross-modal subspace adapter, or 665-simulation dataset, please cite it as below."
+title: "Modality Siloing, Linear Subspace Rescue, and Multi-Cell Immuno-Sensitizing Drug Repurposing in CellGemma"
+version: 1.0.0
+date-released: 2026-12-02
+license: Apache-2.0
+repository-code: "https://github.com/pranay7863/cellgemma-audit"
+url: "https://stylomo.com"
+authors:
+  - family-names: "Mane"
+    given-names: "Pranay Nitin"
+    affiliation: "Stylomo AI Technologies Private Limited, Dhule, Maharashtra, India"
+    email: "hello@stylomo.com"
+keywords:
+  - CellGemma
+  - single-cell transcriptomics
+  - perturbation prediction
+  - foundation models
+  - drug repurposing
+  - immuno-oncology
+  - STK11-null NSCLC
+  - cross-modal alignment

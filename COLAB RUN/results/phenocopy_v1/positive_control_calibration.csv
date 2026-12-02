@@ -1,0 +1,17 @@
+target,category,n_expected,auroc_rank,auroc_res,auroc_zspec,best_expected_rank,median_expected_rank,top5_predicted_drugs
+KD_MAP2K1,positive_inhibitor,3,0.241,0.2066,0.3678,104,178.0,Trifluridine; Ataluren; Carbamazepine; Osimertinib (mesylate); Oxaprozin
+KD_EGFR,positive_inhibitor,8,0.5153,0.4868,0.5585,15,103.0,Ciclopirox; Captopril; Acetohexamide; Pralsetinib; Riluzole hydrochloride
+KD_HDAC1,positive_inhibitor,2,0.216,0.2778,0.2202,163,191.0,Benproperine (phosphate); Pentoxifylline; Vandetanib; Indacaterol (maleate); Dorzolamide (hydrochloride)
+KD_HDAC2,positive_inhibitor,2,0.356,0.2922,0.1708,169,203.0,Furosemide; Pentoxifylline; Esmolol (hydrochloride); Benproperine (phosphate); Belzutifan
+KD_HDAC6,positive_inhibitor,2,0.2593,0.321,0.3128,151,168.5,Pyridoxine; Folic acid; Dabrafenib; Oleic acid; Lapatinib ditosylate
+KD_DNMT1,positive_inhibitor,3,0.6736,0.5978,0.6543,24,114.0,Trametinib; Clobetasol propionate; 5-Fluorouracil; Nevirapine; Demeclocycline
+KD_PSMB5,positive_inhibitor,2,0.7778,0.7469,0.5679,49,106.5,Plicamycin; Dabrafenib; Bosentan (hydrate); Brivudine; Lumateperone (tosylate)
+KD_CDK4,positive_inhibitor,3,0.7548,0.6667,0.5978,77,87.0,Quinestrol; Belumosudil; Ivermectin; Paclitaxel; Vinblastine (sulfate)
+KD_CDK6,positive_inhibitor,3,0.624,0.4421,0.3581,96,153.0,Tetracycline (hydrochloride); Mitoxantrone (dihydrochloride); Riluzole hydrochloride; Vinblastine (sulfate); Homoharringtonine
+KD_MTOR,positive_inhibitor,3,0.0964,0.2052,0.4656,114,127.0,Acetazolamide; Decitabine; Citalopram (hydrobromide); Dimethyl fumarate; Ixazomib
+KD_TOP2A,positive_inhibitor,5,0.5858,0.6183,0.4983,33,97.0,Edoxaban (tosylate monohydrate); palbociclib; Lumateperone (tosylate); Filgotinib; Goserelin (acetate)
+KD_TOP1,positive_inhibitor,3,0.4862,0.5675,0.3361,129,137.0,Entecavir (monohydrate); Amsacrine; Drospirenone; Alpelisib; Cabozantinib (S-malate)
+KD_XPO1,positive_inhibitor,1,0.959,0.9795,0.9713,8,8.0,Darolutamide; Omeprazole; Oxaliplatin; Meloxicam; Voriconazole
+KD_TYMS,positive_inhibitor,3,0.6171,0.6267,0.6501,1,108.0,5-Fluorouracil; Acetohexamide; Adagrasib; Oleic acid; Azithromycin (hydrate)
+KD_PARP1,positive_inhibitor,2,0.5988,0.6667,0.5864,88,102.0,Sonidegib; Lipoic acid; Pentagastrin; Cytarabine; Amsacrine
+KD_NR3C1,sign_flip_control,6,0.7001,0.6548,0.6639,11,85.0,Posaconazole; Tucatinib; Homoharringtonine; vincristine; Nevirapine

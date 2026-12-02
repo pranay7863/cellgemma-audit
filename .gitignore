@@ -1,0 +1,15 @@
+# Upstream Hugging Face assets (auto-downloaded by Colab notebooks from google/cellgemma-e4b)
+data/
+CELLGEMMA_README.md
+reference_engine.py
+
+# Local license-notification markers & caches
+.licenses/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+
+# Redundant zip bundle (generated locally for Zenodo/Overleaf upload)
+paper/cellgemma_audit_latex_bundle_v1.0.zip

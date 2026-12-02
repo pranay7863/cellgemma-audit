@@ -1,0 +1,2540 @@
+{
+  "hitCount": 1363,
+  "nextCursorMark": "AoJYNig0Mzc2NjkwMw==",
+  "results": [
+    {
+      "id": "34054126",
+      "source": "MED",
+      "pmid": "34054126",
+      "pmcid": "PMC8165101",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC8165101"
+        ]
+      },
+      "doi": "10.1038/s41392-021-00572-w",
+      "title": "Small molecules in targeted cancer therapy: advances, challenges, and future perspectives.",
+      "authorString": "Zhong L, Li Y, Xiong L, Wang W, Wu M, Yuan T, Yang W, Tian C, Miao Z, Wang T, Yang S.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Zhong L",
+            "lastName": "Zhong",
+            "firstName": "Lei",
+            "initials": "L",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "State Key Laboratory of Biotherapy and Cancer Center, West China Hospital, Sichuan University, Chengdu, Sichuan, People's Republic of China."
+                },
+                {
+                  "affiliation": "Personalized Drug Therapy Key Laboratory of Sichuan Province, Department of Pharmacy, Sichuan Provincial People's Hospital, School of Medicine, University of Electronic Science and Technology of China, Chengdu, Sichuan, People's Republic of China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Li Y",
+            "lastName": "Li",
+            "firstName": "Yueshan",
+            "initials": "Y",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0003-2343-1252"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "State Key Laboratory of Biotherapy and Cancer Center, West China Hospital, Sichuan University, Chengdu, Sichuan, People's Republic of China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Xiong L",
+            "lastName": "Xiong",
+            "firstName": "Liang",
+            "initials": "L",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0003-1174-5609"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "State Key Laboratory of Biotherapy and Cancer Center, West China Hospital, Sichuan University, Chengdu, Sichuan, People's Republic of China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Wang W",
+            "lastName": "Wang",
+            "firstName": "Wenjing",
+            "initials": "W",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "State Key Laboratory of Biotherapy and Cancer Center, West China Hospital, Sichuan University, Chengdu, Sichuan, People's Republic of China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Wu M",
+            "lastName": "Wu",
+            "firstName": "Ming",
+            "initials": "M",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "State Key Laboratory of Biotherapy and Cancer Center, West China Hospital, Sichuan University, Chengdu, Sichuan, People's Republic of China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Yuan T",
+            "lastName": "Yuan",
+            "firstName": "Ting",
+            "initials": "T",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Personalized Drug Therapy Key Laboratory of Sichuan Province, Department of Pharmacy, Sichuan Provincial People's Hospital, School of Medicine, University of Electronic Science and Technology of China, Chengdu, Sichuan, People's Republic of China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Yang W",
+            "lastName": "Yang",
+            "firstName": "Wei",
+            "initials": "W",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "State Key Laboratory of Biotherapy and Cancer Center, West China Hospital, Sichuan University, Chengdu, Sichuan, People's Republic of China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Tian C",
+            "lastName": "Tian",
+            "firstName": "Chenyu",
+            "initials": "C",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "State Key Laboratory of Biotherapy and Cancer Center, West China Hospital, Sichuan University, Chengdu, Sichuan, People's Republic of China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Miao Z",
+            "lastName": "Miao",
+            "firstName": "Zhuang",
+            "initials": "Z",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "State Key Laboratory of Biotherapy and Cancer Center, West China Hospital, Sichuan University, Chengdu, Sichuan, People's Republic of China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Wang T",
+            "lastName": "Wang",
+            "firstName": "Tianqi",
+            "initials": "T",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "State Key Laboratory of Biotherapy and Cancer Center, West China Hospital, Sichuan University, Chengdu, Sichuan, People's Republic of China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Yang S",
+            "lastName": "Yang",
+            "firstName": "Shengyong",
+            "initials": "S",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "State Key Laboratory of Biotherapy and Cancer Center, West China Hospital, Sichuan University, Chengdu, Sichuan, People's Republic of China. yangsy@scu.edu.cn."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0003-1174-5609"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0003-2343-1252"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "altmetrics",
+          "supporting_data"
+        ]
+      },
+      "journalInfo": {
+        "issue": "1",
+        "volume": "6",
+        "journalIssueId": 3164093,
+        "dateOfPublication": "2021 May",
+        "monthOfPublication": 5,
+        "yearOfPublication": 2021,
+        "journal": {
+          "medlineAbbreviation": "Signal Transduct Target Ther",
+          "title": "Signal transduction and targeted therapy",
+          "essn": "2059-3635",
+          "issn": "2095-9907",
+          "nlmid": "101676423",
+          "isoabbreviation": "Signal Transduct Target Ther"
+        },
+        "printPublicationDate": "2021-05-01"
+      },
+      "pubYear": "2021",
+      "pageInfo": "201",
+      "abstractText": "Due to the advantages in efficacy and safety compared with traditional chemotherapy drugs, targeted therapeutic drugs have become mainstream cancer treatments. Since the first tyrosine kinase inhibitor imatinib was approved to enter the market by the US Food and Drug Administration (FDA) in 2001, an increasing number of small-molecule targeted drugs have been developed for the treatment of malignancies. By December 2020, 89 small-molecule targeted antitumor drugs have been approved by the US FDA and the National Medical Products Administration (NMPA) of China. Despite great progress, small-molecule targeted anti-cancer drugs still face many challenges, such as a low response rate and drug resistance. To better promote the development of targeted anti-cancer drugs, we conducted a comprehensive review of small-molecule targeted anti-cancer drugs according to the target classification. We present all the approved drugs as well as important drug candidates in clinical trials for each target, discuss the current challenges, and provide insights and perspectives for the research and development of anti-cancer drugs.",
+      "affiliation": "State Key Laboratory of Biotherapy and Cancer Center, West China Hospital, Sichuan University, Chengdu, Sichuan, People's Republic of China.",
+      "publicationStatus": "epublish",
+      "language": "eng",
+      "pubModel": "Electronic",
+      "pubTypeList": {
+        "pubType": [
+          "Research Support, Non-U.S. Gov't",
+          "review-article",
+          "Review",
+          "Journal Article"
+        ]
+      },
+      "grantsList": {
+        "grant": [
+          {
+            "agency": "National Natural Science Foundation of China",
+            "grantId": "81930125, 81702286, 81773633, and 21772130",
+            "orderIn": 0
+          }
+        ]
+      },
+      "meshHeadingList": {
+        "meshHeading": [
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Humans"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Neoplasms",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "Y",
+                  "abbreviation": "DT",
+                  "qualifierName": "drug therapy"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "GE",
+                  "qualifierName": "genetics"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Antineoplastic Agents",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "TU",
+                  "qualifierName": "therapeutic use"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Protein Kinase Inhibitors",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "Y",
+                  "abbreviation": "TU",
+                  "qualifierName": "therapeutic use"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Drug Delivery Systems"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Drug Approval"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "United States Food and Drug Administration"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "United States"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Small Molecule Libraries",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "Y",
+                  "abbreviation": "TU",
+                  "qualifierName": "therapeutic use"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Molecular Targeted Therapy"
+          }
+        ]
+      },
+      "chemicalList": {
+        "chemical": [
+          {
+            "name": "Antineoplastic Agents",
+            "registryNumber": "0"
+          },
+          {
+            "name": "Protein Kinase Inhibitors",
+            "registryNumber": "0"
+          },
+          {
+            "name": "Small Molecule Libraries",
+            "registryNumber": "0"
+          }
+        ]
+      },
+      "subsetList": {
+        "subset": [
+          {
+            "code": "IM",
+            "name": "Index Medicus"
+          }
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Unpaywall",
+            "url": "https://www.nature.com/articles/s41392-021-00572-w.pdf"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Unpaywall",
+            "url": "https://www.nature.com/articles/s41392-021-00572-w.pdf"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Unpaywall",
+            "url": "https://www.nature.com/articles/s41392-021-00572-w.pdf"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Unpaywall",
+            "url": "https://www.nature.com/articles/s41392-021-00572-w.pdf"
+          },
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.1038/s41392-021-00572-w"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC8165101"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC8165101?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 1254,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "Y",
+      "hasLabsLinks": "Y",
+      "hasData": "Y",
+      "license": "cc by",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "Y",
+      "tmAccessionTypeList": {
+        "accessionType": [
+          "gen",
+          "nct",
+          "doi"
+        ]
+      },
+      "dateOfCompletion": "2022-03-07",
+      "dateOfCreation": "2021-05-31",
+      "dateOfRevision": "2023-11-11",
+      "electronicPublicationDate": "2021-05-31",
+      "firstPublicationDate": "2021-05-31",
+      "firstIndexDate": "2021-05-31",
+      "fullTextReceivedDate": "2025-02-04",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "32979513",
+      "source": "MED",
+      "pmid": "32979513",
+      "pmcid": "PMC7510449",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC7510449"
+        ]
+      },
+      "doi": "10.1016/j.annonc.2020.09.010",
+      "title": "5th ESO-ESMO international consensus guidelines for advanced breast\u00a0cancer (ABC 5).",
+      "authorString": "Cardoso F, Paluch-Shimon S, Senkus E, Curigliano G, Aapro MS, Andr\u00e9 F, Barrios CH, Bergh J, Bhattacharyya GS, Biganzoli L, Boyle F, Cardoso MJ, Carey LA, Cort\u00e9s J, El Saghir NS, Elzayat M, Eniu A, Fallowfield L, Francis PA, Gelmon K, Gligorov J, Haidinger R, Harbeck N, Hu X, Kaufman B, Kaur R, Kiely BE, Kim SB, Lin NU, Mertz SA, Neciosup S, Offersen BV, Ohno S, Pagani O, Prat A, Penault-Llorca F, Rugo HS, Sledge GW, Thomssen C, Vorobiof DA, Wiseman T, Xu B, Norton L, Costa A, Winer EP.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Cardoso F",
+            "lastName": "Cardoso",
+            "firstName": "F",
+            "initials": "F",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Breast Unit, Champalimaud Clinical Centre/Champalimaud Foundation, Lisbon, Portugal. Electronic address: fatimacardoso@fundacaochampalimaud.pt."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Paluch-Shimon S",
+            "lastName": "Paluch-Shimon",
+            "firstName": "S",
+            "initials": "S",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Sharett Division of Oncology, Hadassah University Hospital, Jerusalem, Israel."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Senkus E",
+            "lastName": "Senkus",
+            "firstName": "E",
+            "initials": "E",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Oncology and Radiotherapy, Medical University of Gdansk, Gdansk, Poland."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Curigliano G",
+            "lastName": "Curigliano",
+            "firstName": "G",
+            "initials": "G",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0003-1781-2518"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Oncology and Hemato-Oncology, European Institute of Oncology, IRCCS, Division of Early Drug Development, University of Milan, Milan, Italy."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Aapro MS",
+            "lastName": "Aapro",
+            "firstName": "M S",
+            "initials": "MS",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Breast Center, Clinique de Genolier, Genolier, Switzerland."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Andr\u00e9 F",
+            "lastName": "Andr\u00e9",
+            "firstName": "F",
+            "initials": "F",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0001-5795-8357"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Medical Oncology, Institut Gustave Roussy, Villejuif, France."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Barrios CH",
+            "lastName": "Barrios",
+            "firstName": "C H",
+            "initials": "CH",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Latin American Cooperative Oncology Group (LACOG), Grupo Oncocl\u00ednicas, Porto Alegre, Brazil."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Bergh J",
+            "lastName": "Bergh",
+            "firstName": "J",
+            "initials": "J",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0001-5526-1847"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Oncology-Pathology, Karolinska Institute & University Hospital, Stockholm, Sweden."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Bhattacharyya GS",
+            "lastName": "Bhattacharyya",
+            "firstName": "G S",
+            "initials": "GS",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Medical Oncology, Salt Lake City Medical Centre, Kolkata, India."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Biganzoli L",
+            "lastName": "Biganzoli",
+            "firstName": "L",
+            "initials": "L",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0001-7989-8658"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Medical Oncology, Nuovo Ospedale di Prato - Istituto Toscano Tumori, Prato, Italy."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Boyle F",
+            "lastName": "Boyle",
+            "firstName": "F",
+            "initials": "F",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "The Pam McLean Centre, Royal North Shore Hospital, St Leonards, Australia."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Cardoso MJ",
+            "lastName": "Cardoso",
+            "firstName": "M-J",
+            "initials": "MJ",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Breast Unit, Champalimaud Clinical Centre/Champalimaud Foundation, Lisbon, Portugal; Nova Medical School, Lisbon, Portugal."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Carey LA",
+            "lastName": "Carey",
+            "firstName": "L A",
+            "initials": "LA",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Hematology and Oncology, UNC Lineberger Comprehensive Cancer Center, Chapel Hill, USA."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Cort\u00e9s J",
+            "lastName": "Cort\u00e9s",
+            "firstName": "J",
+            "initials": "J",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "IOB Institute of Oncology, Quiron Group, Madrid & Barcelona, Spain; Department of Oncology, Vall d'Hebron Institute of Oncology, Barcelona, Spain."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "El Saghir NS",
+            "lastName": "El Saghir",
+            "firstName": "N S",
+            "initials": "NS",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Division of Hematology Oncology, Department of Internal Medicine, American University of Beirut Medical Center, Beirut, Lebanon."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Elzayat M",
+            "lastName": "Elzayat",
+            "firstName": "M",
+            "initials": "M",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Europa Donna, The European Breast Cancer Coalition, Milan, Italy."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Eniu A",
+            "lastName": "Eniu",
+            "firstName": "A",
+            "initials": "A",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Interdisciplinary Oncology Service (SIC), Riviera-Chablais Hospital, Rennaz, Switzerland."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Fallowfield L",
+            "lastName": "Fallowfield",
+            "firstName": "L",
+            "initials": "L",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0003-0577-4518"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "SHORE-C, Brighton & Sussex Medical School, University of Sussex, Brighton, UK."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Francis PA",
+            "lastName": "Francis",
+            "firstName": "P A",
+            "initials": "PA",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-7207-9286"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Medical Oncology, Peter MacCallum Cancer Centre, Melbourne, Australia."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Gelmon K",
+            "lastName": "Gelmon",
+            "firstName": "K",
+            "initials": "K",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Medical Oncology Department, BC Cancer Agency, Vancouver, Canada."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Gligorov J",
+            "lastName": "Gligorov",
+            "firstName": "J",
+            "initials": "J",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Breast Cancer Expert Center, University Cancer Institute APHP, Sorbonne University, Paris, France."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Haidinger R",
+            "lastName": "Haidinger",
+            "firstName": "R",
+            "initials": "R",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Brustkrebs Deutschland e.V., Munich, Germany."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Harbeck N",
+            "lastName": "Harbeck",
+            "firstName": "N",
+            "initials": "N",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Breast Centre, Department of Obstetrics and Gynaecology, University of Munich (LMU), Munich, Germany."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Hu X",
+            "lastName": "Hu",
+            "firstName": "X",
+            "initials": "X",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Medical Oncology, Fudan University Shanghai Cancer Center, Shanghai, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Kaufman B",
+            "lastName": "Kaufman",
+            "firstName": "B",
+            "initials": "B",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Oncology, Sheba Medical Center, Ramat Gan, Israel."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Kaur R",
+            "lastName": "Kaur",
+            "firstName": "R",
+            "initials": "R",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Breast Cancer Welfare Association Malaysia, Petaling Jaya, Malaysia."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Kiely BE",
+            "lastName": "Kiely",
+            "firstName": "B E",
+            "initials": "BE",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "NHMRC Clinical Trials Centre, Sydney Medical School, Sydney, Australia."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Kim SB",
+            "lastName": "Kim",
+            "firstName": "S-B",
+            "initials": "SB",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Oncology, Asan Medical Centre, University of Ulsan College of Medicine, Seoul, South Korea."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Lin NU",
+            "lastName": "Lin",
+            "firstName": "N U",
+            "initials": "NU",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Susan Smith Center for Women's Cancers - Breast Oncology Center, Dana-Farber Cancer Institute, Boston, USA."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Mertz SA",
+            "lastName": "Mertz",
+            "firstName": "S A",
+            "initials": "SA",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Metastatic Breast Cancer Network, Inverness, USA."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Neciosup S",
+            "lastName": "Neciosup",
+            "firstName": "S",
+            "initials": "S",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Medical Oncology, National Institute of Neoplastic Diseases, Lima, Peru."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Offersen BV",
+            "lastName": "Offersen",
+            "firstName": "B V",
+            "initials": "BV",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Oncology, Aarhus University Hospital, Aarhus, Denmark."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Ohno S",
+            "lastName": "Ohno",
+            "firstName": "S",
+            "initials": "S",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Breast Oncology Centre, Cancer Institute Hospital, Tokyo, Japan."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Pagani O",
+            "lastName": "Pagani",
+            "firstName": "O",
+            "initials": "O",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Medical School, Geneva University Hospital, Geneva, Switzerland."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Prat A",
+            "lastName": "Prat",
+            "firstName": "A",
+            "initials": "A",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0003-2377-540X"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Medical Oncology, Hospital Clinic of Barcelona, Barcelona, Spain; Translational Genomics and Targeted Therapies in Solid Tumors, IDIBAPS, Barcelona; Department of Medicine, University of Barcelona, Barcelona."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Penault-Llorca F",
+            "lastName": "Penault-Llorca",
+            "firstName": "F",
+            "initials": "F",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Biopathology, Centre Jean Perrin, Clermont-Ferrand, France; University Clermont Auvergne/INSERM U1240, Clermont-Ferrand, France."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Rugo HS",
+            "lastName": "Rugo",
+            "firstName": "H S",
+            "initials": "HS",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Breast Oncology Clinical Trials Education, UCSF Helen Diller Family Comprehensive Cancer Center, San Francisco, USA."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Sledge GW",
+            "lastName": "Sledge",
+            "firstName": "G W",
+            "initials": "GW",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Division of Oncology, Stanford School of Medicine, Stanford, USA."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Thomssen C",
+            "lastName": "Thomssen",
+            "firstName": "C",
+            "initials": "C",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Gynaecology, Martin Luther University Halle-Wittenburg, Halle, Germany."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Vorobiof DA",
+            "lastName": "Vorobiof",
+            "firstName": "D A",
+            "initials": "DA",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Oncology Research Unit, Belong.Life, Tel Aviv, Israel."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Wiseman T",
+            "lastName": "Wiseman",
+            "firstName": "T",
+            "initials": "T",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Applied Health Research in Cancer Care, The Royal Marsden Hospital NHS Foundation Trust, London, UK."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Xu B",
+            "lastName": "Xu",
+            "firstName": "B",
+            "initials": "B",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Medical Oncology, Cancer Hospital Chinese Academy of Medical Sciences, Beijing, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Norton L",
+            "lastName": "Norton",
+            "firstName": "L",
+            "initials": "L",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Breast Cancer Medicine Service, Memorial Sloan-Kettering Cancer Center, New York, USA."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Costa A",
+            "lastName": "Costa",
+            "firstName": "A",
+            "initials": "A",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "European School of Oncology, Milan, Italy; European School of Oncology, Bellinzona, Switzerland."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Winer EP",
+            "lastName": "Winer",
+            "firstName": "E P",
+            "initials": "EP",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Susan Smith Center for Women's Cancers - Breast Oncology Center, Dana-Farber Cancer Institute, Boston, USA."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0001-5526-1847"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0001-5795-8357"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0001-7989-8658"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-6692-2249"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-7207-9286"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-8137-3700"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0003-0577-4518"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0003-1781-2518"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0003-2377-540X"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "altmetrics",
+          "supporting_data"
+        ]
+      },
+      "journalInfo": {
+        "issue": "12",
+        "volume": "31",
+        "journalIssueId": 3055817,
+        "dateOfPublication": "2020 Dec",
+        "monthOfPublication": 12,
+        "yearOfPublication": 2020,
+        "journal": {
+          "medlineAbbreviation": "Ann Oncol",
+          "title": "Annals of oncology : official journal of the European Society for Medical Oncology",
+          "essn": "1569-8041",
+          "issn": "0923-7534",
+          "nlmid": "9007735",
+          "isoabbreviation": "Ann Oncol"
+        },
+        "printPublicationDate": "2020-12-01"
+      },
+      "pubYear": "2020",
+      "pageInfo": "1623-1649",
+      "affiliation": "Breast Unit, Champalimaud Clinical Centre/Champalimaud Foundation, Lisbon, Portugal. Electronic address: fatimacardoso@fundacaochampalimaud.pt.",
+      "publicationStatus": "ppublish",
+      "language": "eng",
+      "pubModel": "Print-Electronic",
+      "pubTypeList": {
+        "pubType": [
+          "other",
+          "Practice Guideline",
+          "Journal Article"
+        ]
+      },
+      "grantsList": {
+        "grant": [
+          {
+            "agency": "Novo Nordisk Fonden",
+            "grantId": "NNF19OC0056870",
+            "orderIn": 0
+          },
+          {
+            "agency": "ESMO",
+            "orderIn": 0
+          }
+        ]
+      },
+      "meshHeadingList": {
+        "meshHeading": [
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Humans"
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Breast Neoplasms",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "DT",
+                  "qualifierName": "drug therapy"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Consensus"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Societies, Medical"
+          }
+        ]
+      },
+      "keywordList": {
+        "keyword": [
+          "Breast cancer",
+          "ABC",
+          "Guidelines",
+          "Metastatic",
+          "Advanced",
+          "Eso-esmo"
+        ]
+      },
+      "subsetList": {
+        "subset": [
+          {
+            "code": "IM",
+            "name": "Index Medicus"
+          }
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Unpaywall",
+            "url": "http://repositorio.inen.pe:8080/handle/INEN/184"
+          },
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.1016/j.annonc.2020.09.010"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC7510449"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC7510449?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 1036,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "Y",
+      "hasLabsLinks": "Y",
+      "hasData": "Y",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "Y",
+      "tmAccessionTypeList": {
+        "accessionType": [
+          "doi"
+        ]
+      },
+      "dateOfCompletion": "2021-01-06",
+      "dateOfCreation": "2020-09-26",
+      "dateOfRevision": "2023-11-29",
+      "electronicPublicationDate": "2020-09-23",
+      "firstPublicationDate": "2020-09-23",
+      "firstIndexDate": "2020-09-27",
+      "fullTextReceivedDate": "2025-02-03",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "36344672",
+      "source": "MED",
+      "pmid": "36344672",
+      "pmcid": "PMC9640784",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC9640784"
+        ]
+      },
+      "doi": "10.1038/s41573-022-00579-0",
+      "title": "Targeting HER2-positive breast cancer: advances and future directions.",
+      "authorString": "Swain SM, Shastry M, Hamilton E.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Swain SM",
+            "lastName": "Swain",
+            "firstName": "Sandra M",
+            "initials": "SM",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-1320-3830"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Medicine, Georgetown Lombardi Comprehensive Cancer Center and MedStar Health, Washington, DC, USA. sandra.swain@georgetown.edu."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Shastry M",
+            "lastName": "Shastry",
+            "firstName": "Mythili",
+            "initials": "M",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0003-2445-8094"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Sarah Cannon Research Institute, Nashville, TN, USA."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Hamilton E",
+            "lastName": "Hamilton",
+            "firstName": "Erika",
+            "initials": "E",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-1911-0336"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Sarah Cannon Research Institute, Nashville, TN, USA."
+                },
+                {
+                  "affiliation": "Tennessee Oncology, Nashville, TN, USA."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0002-1320-3830"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-1911-0336"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0003-2445-8094"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "altmetrics",
+          "supporting_data"
+        ]
+      },
+      "journalInfo": {
+        "issue": "2",
+        "volume": "22",
+        "journalIssueId": 3501541,
+        "dateOfPublication": "2023 Feb",
+        "monthOfPublication": 2,
+        "yearOfPublication": 2023,
+        "journal": {
+          "medlineAbbreviation": "Nat Rev Drug Discov",
+          "title": "Nature reviews. Drug discovery",
+          "essn": "1474-1784",
+          "issn": "1474-1776",
+          "nlmid": "101124171",
+          "isoabbreviation": "Nat Rev Drug Discov"
+        },
+        "printPublicationDate": "2023-02-01"
+      },
+      "pubYear": "2023",
+      "pageInfo": "101-126",
+      "abstractText": "The long-sought discovery of HER2 as an actionable and highly sensitive therapeutic target was a major breakthrough for the treatment of highly aggressive HER2-positive breast cancer, leading to approval of the first HER2-targeted drug - the monoclonal antibody trastuzumab - almost 25 years ago. Since then, progress has been swift and the impressive clinical activity across multiple trials with monoclonal antibodies, tyrosine kinase inhibitors and antibody-drug conjugates that target HER2 has spawned extensive efforts to develop newer platforms and more targeted therapies. This Review discusses the current standards of care for HER2-positive breast cancer, mechanisms of resistance to HER2-targeted therapy and new therapeutic approaches and agents, including strategies to harness the immune system.",
+      "affiliation": "Department of Medicine, Georgetown Lombardi Comprehensive Cancer Center and MedStar Health, Washington, DC, USA. sandra.swain@georgetown.edu.",
+      "publicationStatus": "ppublish",
+      "language": "eng",
+      "pubModel": "Print-Electronic",
+      "pubTypeList": {
+        "pubType": [
+          "Research Support, Non-U.S. Gov't",
+          "review-article",
+          "Review",
+          "Journal Article"
+        ]
+      },
+      "meshHeadingList": {
+        "meshHeading": [
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Humans"
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Breast Neoplasms",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "DT",
+                  "qualifierName": "drug therapy"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Antineoplastic Agents",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "PD",
+                  "qualifierName": "pharmacology"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "TU",
+                  "qualifierName": "therapeutic use"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Antibodies, Monoclonal",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "PD",
+                  "qualifierName": "pharmacology"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "TU",
+                  "qualifierName": "therapeutic use"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Female"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Trastuzumab",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "PD",
+                  "qualifierName": "pharmacology"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "TU",
+                  "qualifierName": "therapeutic use"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Erb-b2 Receptor Tyrosine Kinases"
+          }
+        ]
+      },
+      "chemicalList": {
+        "chemical": [
+          {
+            "name": "Antineoplastic Agents",
+            "registryNumber": "0"
+          },
+          {
+            "name": "Antibodies, Monoclonal",
+            "registryNumber": "0"
+          },
+          {
+            "name": "trastuzumab",
+            "registryNumber": "P188ANX8CK"
+          },
+          {
+            "name": "Erb-b2 Receptor Tyrosine Kinases",
+            "registryNumber": "EC 2.7.10.1"
+          }
+        ]
+      },
+      "subsetList": {
+        "subset": [
+          {
+            "code": "IM",
+            "name": "Index Medicus"
+          }
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Free",
+            "availabilityCode": "F",
+            "documentStyle": "pdf",
+            "site": "Unpaywall",
+            "url": "https://www.nature.com/articles/s41573-022-00579-0.pdf"
+          },
+          {
+            "availability": "Free",
+            "availabilityCode": "F",
+            "documentStyle": "pdf",
+            "site": "Unpaywall",
+            "url": "https://www.nature.com/articles/s41573-022-00579-0.pdf"
+          },
+          {
+            "availability": "Free",
+            "availabilityCode": "F",
+            "documentStyle": "pdf",
+            "site": "Unpaywall",
+            "url": "https://www.nature.com/articles/s41573-022-00579-0.pdf"
+          },
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.1038/s41573-022-00579-0"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC9640784"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC9640784?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 962,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "Y",
+      "hasLabsLinks": "Y",
+      "hasData": "Y",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "Y",
+      "tmAccessionTypeList": {
+        "accessionType": [
+          "eudract",
+          "nct",
+          "doi"
+        ]
+      },
+      "dateOfCompletion": "2023-02-07",
+      "dateOfCreation": "2022-11-07",
+      "dateOfRevision": "2026-01-27",
+      "electronicPublicationDate": "2022-11-07",
+      "firstPublicationDate": "2022-11-07",
+      "firstIndexDate": "2022-11-09",
+      "fullTextReceivedDate": "2022-11-18",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "37870536",
+      "source": "MED",
+      "pmid": "37870536",
+      "pmcid": "PMC10730032",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC10730032"
+        ]
+      },
+      "doi": "10.1200/jco.23.02005",
+      "title": "Efficacy and Safety of Trastuzumab Deruxtecan in Patients With HER2-Expressing Solid Tumors: Primary Results From the DESTINY-PanTumor02 Phase II Trial.",
+      "authorString": "Meric-Bernstam F, Makker V, Oaknin A, Oh DY, Banerjee S, Gonz\u00e1lez-Mart\u00edn A, Jung KH, \u0141ugowska I, Manso L, Manzano A, Melichar B, Siena S, Stroyakovskiy D, Fielding A, Ma Y, Puvvada S, Shire N, Lee JY.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Meric-Bernstam F",
+            "lastName": "Meric-Bernstam",
+            "firstName": "Funda",
+            "initials": "F",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0001-6816-6072"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Investigational Cancer Therapeutics, University of Texas MD Anderson Cancer Center, Houston, TX."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Makker V",
+            "lastName": "Makker",
+            "firstName": "Vicky",
+            "initials": "V",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0001-9793-7614"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Gynecologic Medical Oncology Service, Memorial Sloan Kettering Cancer Center, New York, NY."
+                },
+                {
+                  "affiliation": "Department of Medicine, Weill Cornell Medical College, New York, NY."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Oaknin A",
+            "lastName": "Oaknin",
+            "firstName": "Ana",
+            "initials": "A",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-3592-7194"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Gynaecologic Cancer Programme, Vall d'Hebron Institute of Oncology (VHIO), Hospital Universitari Vall d'Hebron, Vall d'Hebron Barcelona Hospital Campus, Barcelona, Spain."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Oh DY",
+            "lastName": "Oh",
+            "firstName": "Do-Youn",
+            "initials": "DY",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0003-1663-9901"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Seoul National University Hospital; Cancer Research Institute, Seoul National University College of Medicine; Integrated Major in Innovative Medical Science, Seoul National University Graduate School, Seoul, South Korea."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Banerjee S",
+            "lastName": "Banerjee",
+            "firstName": "Susana",
+            "initials": "S",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-8840-7934"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Gynaecology Unit, The Royal Marsden NHS Foundation Trust and Institute of Cancer Research, London, United Kingdom."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Gonz\u00e1lez-Mart\u00edn A",
+            "lastName": "Gonz\u00e1lez-Mart\u00edn",
+            "firstName": "Antonio",
+            "initials": "A",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0001-8376-9576"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Medical Oncology Department and Programme in Solid Tumours-CIMA, Cancer Center Cl\u00ednica Universidad de Navarra, Madrid, Spain."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Jung KH",
+            "lastName": "Jung",
+            "firstName": "Kyung Hae",
+            "initials": "KH",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-1580-7224"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Oncology, Asan Medical Center, University of Ulsan College of Medicine, Seoul, South Korea."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "\u0141ugowska I",
+            "lastName": "\u0141ugowska",
+            "firstName": "Iwona",
+            "initials": "I",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Early Phase Clinical Trials Unit and Department of Soft Tissue/Bone Sarcoma and Melanoma, Maria Sk\u0142odowska-Curie National Research Institute of Oncology, Warsaw, Poland."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Manso L",
+            "lastName": "Manso",
+            "firstName": "Luis",
+            "initials": "L",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-1683-550X"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Medical Oncology, Hospital Universitario 12 de Octubre, Madrid, Spain."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Manzano A",
+            "lastName": "Manzano",
+            "firstName": "Ar\u00e1nzazu",
+            "initials": "A",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0001-5694-1801"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Experimental Therapeutics in Cancer (UTEC), Department of Medical Oncology, Hospital Cl\u00ednico San Carlos, Madrid, Spain."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Melichar B",
+            "lastName": "Melichar",
+            "firstName": "Bohuslav",
+            "initials": "B",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-5474-6866"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Oncology, Palack\u00fd University Medical School and University Hospital, Olomouc, Czech Republic."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Siena S",
+            "lastName": "Siena",
+            "firstName": "Salvatore",
+            "initials": "S",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-2681-2846"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Niguarda Cancer Center, Grande Ospedale Metropolitano Niguarda and the Department of Oncology and Hemato-Oncology, Universit\u00e0 degli Studi di Milano, Piazza dell'Ospedale Maggiore, Milan, Italy."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Stroyakovskiy D",
+            "lastName": "Stroyakovskiy",
+            "firstName": "Daniil",
+            "initials": "D",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0003-1973-1092"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Healthcare Department, Moscow City Oncology Hospital No. 62, Moscow, Russia."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Fielding A",
+            "lastName": "Fielding",
+            "firstName": "Anitra",
+            "initials": "A",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Oncology R&D, AstraZeneca, Gaithersburg, MD."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Ma Y",
+            "lastName": "Ma",
+            "firstName": "Yan",
+            "initials": "Y",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Oncology R&D, AstraZeneca, Cambridge, United Kingdom."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Puvvada S",
+            "lastName": "Puvvada",
+            "firstName": "Soham",
+            "initials": "S",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Oncology R&D, AstraZeneca, Gaithersburg, MD."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Shire N",
+            "lastName": "Shire",
+            "firstName": "Norah",
+            "initials": "N",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Oncology R&D, AstraZeneca, Gaithersburg, MD."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Lee JY",
+            "lastName": "Lee",
+            "firstName": "Jung-Yun",
+            "initials": "JY",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0001-7948-1350"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Obstetrics and Gynecology, Yonsei University College of Medicine, Seoul, South Korea."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0001-5694-1801"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0001-6816-6072"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0001-7948-1350"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0001-8376-9576"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0001-9793-7614"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-1580-7224"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-1683-550X"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-2681-2846"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-3592-7194"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-5474-6866"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-8840-7934"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0003-1663-9901"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0003-1973-1092"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "altmetrics",
+          "supporting_data"
+        ]
+      },
+      "journalInfo": {
+        "issue": "1",
+        "volume": "42",
+        "journalIssueId": 3684993,
+        "dateOfPublication": "2024 Jan",
+        "monthOfPublication": 1,
+        "yearOfPublication": 2024,
+        "journal": {
+          "medlineAbbreviation": "J Clin Oncol",
+          "title": "Journal of clinical oncology : official journal of the American Society of Clinical Oncology",
+          "essn": "1527-7755",
+          "issn": "0732-183X",
+          "nlmid": "8309333",
+          "isoabbreviation": "J Clin Oncol"
+        },
+        "printPublicationDate": "2024-01-01"
+      },
+      "pubYear": "2024",
+      "pageInfo": "47-58",
+      "abstractText": "<h4>Purpose</h4>Trastuzumab deruxtecan (T-DXd) is a human epidermal growth factor 2 (HER2)-directed antibody-drug conjugate approved in HER2-expressing breast and gastric cancers and HER2-mutant non-small-cell lung cancer. Treatments are limited for other HER2-expressing solid tumors.<h4>Methods</h4>This open-label phase II study evaluated T-DXd (5.4 mg/kg once every 3 weeks) for HER2-expressing (immunohistochemistry [IHC] 3+/2+ by local or central testing) locally advanced or metastatic disease after \u22651 systemic treatment or without alternative treatments. The primary end point was investigator-assessed confirmed objective response rate (ORR). Secondary end points included safety, duration of response, progression-free survival (PFS), and overall survival (OS).<h4>Results</h4>At primary analysis, 267 patients received treatment across seven tumor cohorts: endometrial, cervical, ovarian, bladder, biliary tract, pancreatic, and other. The median follow-up was 12.75 months. In all patients, the ORR was 37.1% (n = 99; [95% CI, 31.3 to 43.2]), with responses in all cohorts; the median DOR was 11.3 months (95% CI, 9.6 to 17.8); the median PFS was 6.9 months (95% CI, 5.6 to 8.0); and the median OS was 13.4 months (95% CI, 11.9 to 15.5). In patients with central HER2 IHC 3+ expression (n = 75), the ORR was 61.3% (95% CI, 49.4 to 72.4), the median DOR was 22.1 months (95% CI, 9.6 to not reached), the median PFS was 11.9 months (95% CI, 8.2 to 13.0), and the median OS was 21.1 months (95% CI, 15.3 to 29.6). Grade \u22653 drug-related adverse events were observed in 40.8% of patients; 10.5% experienced adjudicated drug-related interstitial lung disease (ILD), with three deaths.<h4>Conclusion</h4>Our study demonstrates durable clinical benefit, meaningful survival outcomes, and safety consistent with the known profile (including ILD) in pretreated patients with HER2-expressing tumors receiving T-DXd. Greatest benefit was observed for the IHC 3+ population. These data support the potential role of T-DXd as a tumor-agnostic therapy for patients with HER2-expressing solid tumors.",
+      "affiliation": "Department of Investigational Cancer Therapeutics, University of Texas MD Anderson Cancer Center, Houston, TX.",
+      "publicationStatus": "ppublish",
+      "language": "eng",
+      "pubModel": "Print-Electronic",
+      "pubTypeList": {
+        "pubType": [
+          "Clinical Trial, Phase II",
+          "Research Support, Non-U.S. Gov't",
+          "research-article",
+          "Journal Article",
+          "Research Support, N.I.H., Extramural"
+        ]
+      },
+      "grantsList": {
+        "grant": [
+          {
+            "agency": "NCI NIH HHS",
+            "acronym": "CA",
+            "grantId": "P30 CA008748",
+            "orderIn": 0
+          }
+        ]
+      },
+      "meshHeadingList": {
+        "meshHeading": [
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Humans"
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Carcinoma, Non-Small-Cell Lung",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "DT",
+                  "qualifierName": "drug therapy"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Breast Neoplasms",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "DT",
+                  "qualifierName": "drug therapy"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Lung Neoplasms",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "DT",
+                  "qualifierName": "drug therapy"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Lung Diseases, Interstitial",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "CI",
+                  "qualifierName": "chemically induced"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "DT",
+                  "qualifierName": "drug therapy"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Camptothecin",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "AA",
+                  "qualifierName": "analogs & derivatives"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Immunoconjugates",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "AE",
+                  "qualifierName": "adverse effects"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Female"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Antibodies, Monoclonal, Humanized",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "AE",
+                  "qualifierName": "adverse effects"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Trastuzumab",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "AE",
+                  "qualifierName": "adverse effects"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Erb-b2 Receptor Tyrosine Kinases",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "ME",
+                  "qualifierName": "metabolism"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "chemicalList": {
+        "chemical": [
+          {
+            "name": "Immunoconjugates",
+            "registryNumber": "0"
+          },
+          {
+            "name": "Antibodies, Monoclonal, Humanized",
+            "registryNumber": "0"
+          },
+          {
+            "name": "trastuzumab",
+            "registryNumber": "P188ANX8CK"
+          },
+          {
+            "name": "Camptothecin",
+            "registryNumber": "XT3Z54Z28A"
+          },
+          {
+            "name": "trastuzumab deruxtecan",
+            "registryNumber": "5384HK7574"
+          },
+          {
+            "name": "Erb-b2 Receptor Tyrosine Kinases",
+            "registryNumber": "EC 2.7.10.1"
+          }
+        ]
+      },
+      "subsetList": {
+        "subset": [
+          {
+            "code": "IM",
+            "name": "Index Medicus"
+          }
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "doi",
+            "site": "Unpaywall",
+            "url": "https://doi.org/10.1200/jco.23.02005"
+          },
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.1200/JCO.23.02005"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC10730032"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC10730032?pdf=render"
+          }
+        ]
+      },
+      "commentCorrectionList": {
+        "commentCorrection": [
+          {
+            "source": "MED",
+            "id": "37888905",
+            "reference": "Cancer Discov. 2023 Dec 12;13(12):OF10. doi: 10.1158/2159-8290.CD-ND2023-0013.",
+            "type": "Comment in",
+            "orderIn": 1
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 906,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "N",
+      "hasLabsLinks": "Y",
+      "hasData": "Y",
+      "license": "cc by-nc-nd",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "Y",
+      "tmAccessionTypeList": {
+        "accessionType": [
+          "nct"
+        ]
+      },
+      "dateOfCompletion": "2023-12-25",
+      "dateOfCreation": "2023-10-23",
+      "dateOfRevision": "2026-05-28",
+      "electronicPublicationDate": "2023-10-23",
+      "firstPublicationDate": "2023-10-23",
+      "firstIndexDate": "2023-10-24",
+      "fullTextReceivedDate": "2025-02-05",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "34002056",
+      "source": "MED",
+      "pmid": "34002056",
+      "pmcid": "PMC8127496",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC8127496"
+        ]
+      },
+      "doi": "10.1038/s41573-021-00195-4",
+      "title": "Kinase drug discovery 20 years after imatinib: progress and future directions.",
+      "authorString": "Cohen P, Cross D, J\u00e4nne PA.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Cohen P",
+            "lastName": "Cohen",
+            "firstName": "Philip",
+            "initials": "P",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0001-7632-9492"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "MRC Protein Phosphorylation and Ubiquitylation Unit, School of Life Sciences, University of Dundee, Dundee, UK. p.cohen@dundee.ac.uk."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Cross D",
+            "lastName": "Cross",
+            "firstName": "Darren",
+            "initials": "D",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-5227-2871"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "AstraZeneca, Cambridge, UK. Darren.Cross@astrazeneca.com."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "J\u00e4nne PA",
+            "lastName": "J\u00e4nne",
+            "firstName": "Pasi A",
+            "initials": "PA",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-7821-4928"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Lowe Center for Thoracic Oncology, Dana Farber Cancer Institute, Harvard University, Boston, MA, USA. pjanne@partners.org."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0001-7632-9492"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-5227-2871"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-7821-4928"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "altmetrics",
+          "supporting_data"
+        ]
+      },
+      "journalInfo": {
+        "issue": "7",
+        "volume": "20",
+        "journalIssueId": 3196295,
+        "dateOfPublication": "2021 Jul",
+        "monthOfPublication": 7,
+        "yearOfPublication": 2021,
+        "journal": {
+          "medlineAbbreviation": "Nat Rev Drug Discov",
+          "title": "Nature reviews. Drug discovery",
+          "essn": "1474-1784",
+          "issn": "1474-1776",
+          "nlmid": "101124171",
+          "isoabbreviation": "Nat Rev Drug Discov"
+        },
+        "printPublicationDate": "2021-07-01"
+      },
+      "pubYear": "2021",
+      "pageInfo": "551-569",
+      "abstractText": "Protein kinases regulate nearly all aspects of cell life, and alterations in their expression, or mutations in their genes, cause cancer and other diseases. Here, we review the remarkable progress made over the past 20 years in improving the potency and specificity of small-molecule inhibitors of protein and lipid kinases, resulting in the approval of more than 70 new drugs since imatinib was approved in 2001. These compounds have had a significant impact on the way in which we now treat cancers and non-cancerous conditions. We discuss how the challenge of drug resistance to kinase inhibitors is being met and the future of kinase drug discovery.",
+      "affiliation": "MRC Protein Phosphorylation and Ubiquitylation Unit, School of Life Sciences, University of Dundee, Dundee, UK. p.cohen@dundee.ac.uk.",
+      "publicationStatus": "ppublish",
+      "language": "eng",
+      "pubModel": "Print-Electronic",
+      "pubTypeList": {
+        "pubType": [
+          "review-article",
+          "Review",
+          "Journal Article"
+        ]
+      },
+      "grantsList": {
+        "grant": [
+          {
+            "agency": "Wellcome Trust",
+            "acronym": "WT_",
+            "grantId": "209380/Z/17/Z",
+            "orderIn": 0
+          },
+          {
+            "agency": "Medical Research Council",
+            "acronym": "MRC_",
+            "grantId": "MR/R021406/1",
+            "orderIn": 0
+          }
+        ]
+      },
+      "meshHeadingList": {
+        "meshHeading": [
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Animals"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Humans"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Antineoplastic Agents",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "PD",
+                  "qualifierName": "pharmacology"
+                },
+                {
+                  "majorTopic_YN": "Y",
+                  "abbreviation": "TU",
+                  "qualifierName": "therapeutic use"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Protein Kinase Inhibitors",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "PD",
+                  "qualifierName": "pharmacology"
+                },
+                {
+                  "majorTopic_YN": "Y",
+                  "abbreviation": "TU",
+                  "qualifierName": "therapeutic use"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Drug Delivery Systems"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Drug Resistance, Neoplasm"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Drug Discovery",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "Y",
+                  "abbreviation": "TD",
+                  "qualifierName": "trends"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Imatinib Mesylate",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "PD",
+                  "qualifierName": "pharmacology"
+                },
+                {
+                  "majorTopic_YN": "Y",
+                  "abbreviation": "TU",
+                  "qualifierName": "therapeutic use"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "chemicalList": {
+        "chemical": [
+          {
+            "name": "Antineoplastic Agents",
+            "registryNumber": "0"
+          },
+          {
+            "name": "Protein Kinase Inhibitors",
+            "registryNumber": "0"
+          },
+          {
+            "name": "Imatinib Mesylate",
+            "registryNumber": "8A1O1M485B"
+          }
+        ]
+      },
+      "subsetList": {
+        "subset": [
+          {
+            "code": "IM",
+            "name": "Index Medicus"
+          }
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Free",
+            "availabilityCode": "F",
+            "documentStyle": "pdf",
+            "site": "Unpaywall",
+            "url": "https://www.nature.com/articles/s41573-021-00195-4.pdf"
+          },
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.1038/s41573-021-00195-4"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC8127496"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC8127496?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 872,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "Y",
+      "hasLabsLinks": "Y",
+      "hasData": "Y",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "Y",
+      "tmAccessionTypeList": {
+        "accessionType": [
+          "nct",
+          "pdb",
+          "doi"
+        ]
+      },
+      "dateOfCompletion": "2021-08-16",
+      "dateOfCreation": "2021-05-18",
+      "dateOfRevision": "2025-05-30",
+      "electronicPublicationDate": "2021-05-17",
+      "firstPublicationDate": "2021-05-17",
+      "firstIndexDate": "2021-05-19",
+      "fullTextReceivedDate": "2025-02-04",
+      "hasEvaluations": "N"
+    }
+  ]
+}

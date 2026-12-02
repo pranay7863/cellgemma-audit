@@ -1,0 +1,169 @@
+{
+  "totalCount": 16,
+  "studies": [
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT01239368",
+          "briefTitle": "Th1/Tc1 Immunotherapy Following Stem Cell Transplantation in Multiple Myeloma"
+        },
+        "statusModule": {
+          "overallStatus": "TERMINATED"
+        },
+        "designModule": {
+          "phases": [
+            "PHASE1",
+            "PHASE2"
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT06301386",
+          "briefTitle": "Everolimus Combined With PD-1 in Advanced Colorectal Cancer Patients"
+        },
+        "statusModule": {
+          "overallStatus": "NOT_YET_RECRUITING"
+        },
+        "designModule": {
+          "phases": [
+            "PHASE2"
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT01522820",
+          "briefTitle": "Vaccine Therapy With or Without Sirolimus in Treating Patients With NY-ESO-1 Expressing Solid Tumors"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED"
+        },
+        "designModule": {
+          "phases": [
+            "PHASE1"
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT04348292",
+          "briefTitle": "Sirolimus and Durvalumab for the Treatment of Stage I-IIIA Non-small Cell Lung Cancer"
+        },
+        "statusModule": {
+          "overallStatus": "TERMINATED"
+        },
+        "designModule": {
+          "phases": [
+            "PHASE1"
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT03297606",
+          "briefTitle": "Canadian Profiling and Targeted Agent Utilization Trial"
+        },
+        "statusModule": {
+          "overallStatus": "RECRUITING"
+        },
+        "designModule": {
+          "phases": [
+            "PHASE2"
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT05627960",
+          "briefTitle": "First in Human Phase 1 Study of AG01 Anti-Progranulin/GP88 Antibody in Advanced Solid Tumor Malignancies"
+        },
+        "statusModule": {
+          "overallStatus": "UNKNOWN"
+        },
+        "designModule": {
+          "phases": [
+            "PHASE1"
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT03657420",
+          "briefTitle": "Safety and Efficacy of ABI-009 (Nab-rapamycin) in Combination With Pomalidomide and Dexamethasone for Relapsed and Refractory Multiple Myeloma"
+        },
+        "statusModule": {
+          "overallStatus": "WITHDRAWN"
+        },
+        "designModule": {
+          "phases": [
+            "PHASE1"
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT02423954",
+          "briefTitle": "Study of Nivolumab Plus Chemotherapy in Patients With Advanced Cancer (NivoPlus)"
+        },
+        "statusModule": {
+          "overallStatus": "TERMINATED"
+        },
+        "designModule": {
+          "phases": [
+            "PHASE1",
+            "PHASE2"
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT03158389",
+          "briefTitle": "NCT Neuro Master Match - N\u00b2M\u00b2 (NOA-20)"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED"
+        },
+        "designModule": {
+          "phases": [
+            "PHASE1",
+            "PHASE2"
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT04185831",
+          "briefTitle": "A MolEcularly Guided Anti-Cancer Drug Off-Label Trial"
+        },
+        "statusModule": {
+          "overallStatus": "UNKNOWN"
+        },
+        "designModule": {
+          "phases": [
+            "PHASE2"
+          ]
+        }
+      }
+    }
+  ],
+  "nextPageToken": "ZVNj7o2Elu8o3lp9CNCxqbWtmpOQJJxsYfWt1PcckA"
+}

@@ -1,0 +1,1466 @@
+{
+  "hitCount": 177,
+  "nextCursorMark": "AoJfBSg1MjEwNTA3Mw==",
+  "results": [
+    {
+      "id": "36105219",
+      "source": "MED",
+      "pmid": "36105219",
+      "pmcid": "PMC9465090",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC9465090"
+        ]
+      },
+      "doi": "10.3389/fphar.2022.910292",
+      "title": "System X<sub>c</sub> <sup>-</sup>/GSH/GPX4 <i>axis</i>: An important antioxidant system for the ferroptosis in drug-resistant solid tumor therapy.",
+      "authorString": "Li FJ, Long HZ, Zhou ZW, Luo HY, Xu SG, Gao LC.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Li FJ",
+            "lastName": "Li",
+            "firstName": "Feng-Jiao",
+            "initials": "FJ",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0009-0007-2917-912X"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "School of Pharmacy, University of South China, Phase I Clinical Trial Centre, The Affiliated Changsha Central Hospital, Hengyang Medical School, University of South China, Changsha, China."
+                },
+                {
+                  "affiliation": "Hunan Provincial Key Laboratory of Tumor Microenvironment Responsive Drug Research, Hengyang, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Long HZ",
+            "lastName": "Long",
+            "firstName": "Hui-Zhi",
+            "initials": "HZ",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "School of Pharmacy, University of South China, Phase I Clinical Trial Centre, The Affiliated Changsha Central Hospital, Hengyang Medical School, University of South China, Changsha, China."
+                },
+                {
+                  "affiliation": "Hunan Provincial Key Laboratory of Tumor Microenvironment Responsive Drug Research, Hengyang, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Zhou ZW",
+            "lastName": "Zhou",
+            "firstName": "Zi-Wei",
+            "initials": "ZW",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "School of Pharmacy, University of South China, Phase I Clinical Trial Centre, The Affiliated Changsha Central Hospital, Hengyang Medical School, University of South China, Changsha, China."
+                },
+                {
+                  "affiliation": "Hunan Provincial Key Laboratory of Tumor Microenvironment Responsive Drug Research, Hengyang, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Luo HY",
+            "lastName": "Luo",
+            "firstName": "Hong-Yu",
+            "initials": "HY",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "School of Pharmacy, University of South China, Phase I Clinical Trial Centre, The Affiliated Changsha Central Hospital, Hengyang Medical School, University of South China, Changsha, China."
+                },
+                {
+                  "affiliation": "Hunan Provincial Key Laboratory of Tumor Microenvironment Responsive Drug Research, Hengyang, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Xu SG",
+            "lastName": "Xu",
+            "firstName": "Shuo-Guo",
+            "initials": "SG",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "School of Pharmacy, University of South China, Phase I Clinical Trial Centre, The Affiliated Changsha Central Hospital, Hengyang Medical School, University of South China, Changsha, China."
+                },
+                {
+                  "affiliation": "Hunan Provincial Key Laboratory of Tumor Microenvironment Responsive Drug Research, Hengyang, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Gao LC",
+            "lastName": "Gao",
+            "firstName": "Li-Chen",
+            "initials": "LC",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "School of Pharmacy, University of South China, Phase I Clinical Trial Centre, The Affiliated Changsha Central Hospital, Hengyang Medical School, University of South China, Changsha, China."
+                },
+                {
+                  "affiliation": "Hunan Provincial Key Laboratory of Tumor Microenvironment Responsive Drug Research, Hengyang, China."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0009-0007-2917-912X"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "altmetrics",
+          "supporting_data"
+        ]
+      },
+      "journalInfo": {
+        "volume": "13",
+        "journalIssueId": 3306972,
+        "dateOfPublication": "2022 ",
+        "monthOfPublication": 0,
+        "yearOfPublication": 2022,
+        "journal": {
+          "medlineAbbreviation": "Front Pharmacol",
+          "title": "Frontiers in pharmacology",
+          "essn": "1663-9812",
+          "issn": "1663-9812",
+          "nlmid": "101548923",
+          "isoabbreviation": "Front Pharmacol"
+        },
+        "printPublicationDate": "2022-01-01"
+      },
+      "pubYear": "2022",
+      "pageInfo": "910292",
+      "abstractText": "The activation of ferroptosis is a new effective way to treat drug-resistant solid tumors. Ferroptosis is an iron-mediated form of cell death caused by the accumulation of lipid peroxides. The intracellular imbalance between oxidant and antioxidant due to the abnormal expression of multiple redox active enzymes will promote the produce of reactive oxygen species (ROS). So far, a few pathways and regulators have been discovered to regulate ferroptosis. In particular, the cystine/glutamate antiporter (System X<sub>c</sub> <sup>-</sup>), glutathione peroxidase 4 (GPX4) and glutathione (GSH) (System X<sub>c</sub> <sup>-</sup>/GSH/GPX4 axis) plays a key role in preventing lipid peroxidation-mediated ferroptosis, because of which could be inhibited by blocking System X<sub>c</sub> <sup>-</sup>/GSH/GPX4 axis. This review aims to present the current understanding of the mechanism of ferroptosis based on the System X<sub>c</sub> <sup>-</sup>/GSH/GPX4 axis in the treatment of drug-resistant solid tumors.",
+      "affiliation": "School of Pharmacy, University of South China, Phase I Clinical Trial Centre, The Affiliated Changsha Central Hospital, Hengyang Medical School, University of South China, Changsha, China.",
+      "publicationStatus": "epublish",
+      "language": "eng",
+      "pubModel": "Electronic-eCollection",
+      "pubTypeList": {
+        "pubType": [
+          "review-article",
+          "Review",
+          "Journal Article"
+        ]
+      },
+      "keywordList": {
+        "keyword": [
+          "Drug resistance",
+          "Therapy",
+          "Solid tumor",
+          "Ferroptosis",
+          "System Xc -/Gsh/gpx4 Axis"
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "doi",
+            "site": "Unpaywall",
+            "url": "https://doi.org/10.3389/fphar.2022.910292"
+          },
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.3389/fphar.2022.910292"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC9465090"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC9465090?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 376,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "N",
+      "hasLabsLinks": "Y",
+      "hasData": "Y",
+      "license": "cc by",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "Y",
+      "tmAccessionTypeList": {
+        "accessionType": [
+          "doi"
+        ]
+      },
+      "dateOfCreation": "2022-09-15",
+      "dateOfRevision": "2022-09-17",
+      "electronicPublicationDate": "2022-08-29",
+      "firstPublicationDate": "2022-08-29",
+      "firstIndexDate": "2022-09-16",
+      "fullTextReceivedDate": "2025-02-04",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "29347949",
+      "source": "MED",
+      "pmid": "29347949",
+      "pmcid": "PMC5774104",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC5774104"
+        ]
+      },
+      "doi": "10.1186/s12967-018-1389-7",
+      "title": "Effects of surgery and anesthetic choice on immunosuppression and cancer recurrence.",
+      "authorString": "Kim R.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Kim R",
+            "lastName": "Kim",
+            "firstName": "Ryungsa",
+            "initials": "R",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Breast Surgery, Hiroshima Mark Clinic, 1-4-3F, 2-chome, Ohte-machi, Naka-ku, Hiroshima, Japan. ryu@hbc-center.com."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "altmetrics"
+        ]
+      },
+      "journalInfo": {
+        "issue": "1",
+        "volume": "16",
+        "journalIssueId": 2638619,
+        "dateOfPublication": "2018 Jan",
+        "monthOfPublication": 1,
+        "yearOfPublication": 2018,
+        "journal": {
+          "medlineAbbreviation": "J Transl Med",
+          "title": "Journal of translational medicine",
+          "essn": "1479-5876",
+          "issn": "1479-5876",
+          "nlmid": "101190741",
+          "isoabbreviation": "J Transl Med"
+        },
+        "printPublicationDate": "2018-01-01"
+      },
+      "pubYear": "2018",
+      "pageInfo": "8",
+      "abstractText": "<h4>Background</h4>The relationship between surgery and anesthetic-induced immunosuppression and cancer recurrence remains unresolved. Surgery and anesthesia stimulate the hypothalamic-pituitary-adrenal (HPA) axis and sympathetic nervous system (SNS) to cause immunosuppression through several tumor-derived soluble factors. The potential impact of surgery and anesthesia on cancer recurrence was reviewed to provide guidance for cancer surgical treatment.<h4>Methods</h4>PubMed was searched up to December 31, 2016 using search terms such as, \"anesthetic technique and cancer recurrence,\" \"regional anesthesia and cancer recurrence,\" \"local anesthesia and cancer recurrence,\" \"anesthetic technique and immunosuppression,\" and \"anesthetic technique and oncologic surgery.\"<h4>Results</h4>Surgery-induced stress responses and surgical manipulation enhance tumor metastasis via release of angiogenic factors and suppression of natural killer (NK) cells and cell-mediated immunity. Intravenous agents such as ketamine and thiopental suppress NK cell activity, whereas propofol does not. Ketamine induces T-lymphocyte apoptosis but midazolam does not affect cytotoxic T-lymphocytes. Volatile anesthetics suppress NK cell activity, induce T-lymphocyte apoptosis, and enhance angiogenesis through hypoxia inducible factor-1\u03b1 (HIF-1\u03b1) activity. Opioids suppress NK cell activity and increase regulatory T cells.<h4>Conclusion</h4>Local anesthetics such as lidocaine increase NK cell activity. Anesthetics such as propofol and locoregional anesthesia, which decrease surgery-induced neuroendocrine responses through HPA-axis and SNS suppression, may cause less immunosuppression and recurrence of certain types of cancer compared to volatile anesthetics and opioids.",
+      "affiliation": "Breast Surgery, Hiroshima Mark Clinic, 1-4-3F, 2-chome, Ohte-machi, Naka-ku, Hiroshima, Japan. ryu@hbc-center.com.",
+      "publicationStatus": "epublish",
+      "language": "eng",
+      "pubModel": "Electronic",
+      "pubTypeList": {
+        "pubType": [
+          "review-article",
+          "Review",
+          "Journal Article"
+        ]
+      },
+      "meshHeadingList": {
+        "meshHeading": [
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Humans"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Neoplasms",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "Y",
+                  "abbreviation": "IM",
+                  "qualifierName": "immunology"
+                },
+                {
+                  "majorTopic_YN": "Y",
+                  "abbreviation": "SU",
+                  "qualifierName": "surgery"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Neoplasm Recurrence, Local",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "Y",
+                  "abbreviation": "PA",
+                  "qualifierName": "pathology"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Anesthetics",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "Y",
+                  "abbreviation": "PD",
+                  "qualifierName": "pharmacology"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Models, Biological"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Carcinogenesis",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "PA",
+                  "qualifierName": "pathology"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Immunosuppression Therapy"
+          }
+        ]
+      },
+      "keywordList": {
+        "keyword": [
+          "immunosuppression",
+          "Anesthetic Technique",
+          "Cancer Recurrence",
+          "Cancer Surgery",
+          "Anesthetic Agent"
+        ]
+      },
+      "chemicalList": {
+        "chemical": [
+          {
+            "name": "Anesthetics",
+            "registryNumber": "0"
+          }
+        ]
+      },
+      "subsetList": {
+        "subset": [
+          {
+            "code": "IM",
+            "name": "Index Medicus"
+          }
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Unpaywall",
+            "url": "https://translational-medicine.biomedcentral.com/track/pdf/10.1186/s12967-018-1389-7"
+          },
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.1186/s12967-018-1389-7"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC5774104"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC5774104?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 228,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "N",
+      "hasLabsLinks": "Y",
+      "hasData": "N",
+      "license": "cc by",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "N",
+      "dateOfCompletion": "2019-06-12",
+      "dateOfCreation": "2018-01-20",
+      "dateOfRevision": "2022-03-30",
+      "electronicPublicationDate": "2018-01-18",
+      "firstPublicationDate": "2018-01-18",
+      "firstIndexDate": "2018-01-20",
+      "fullTextReceivedDate": "2025-02-03",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "36635761",
+      "source": "MED",
+      "pmid": "36635761",
+      "pmcid": "PMC9835394",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC9835394"
+        ]
+      },
+      "doi": "10.1186/s12943-022-01708-4",
+      "title": "Advancements in nanoparticle-based treatment approaches for skin cancer therapy.",
+      "authorString": "Zeng L, Gowda BHJ, Ahmed MG, Abourehab MAS, Chen ZS, Zhang C, Li J, Kesharwani P.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Zeng L",
+            "lastName": "Zeng",
+            "firstName": "Leli",
+            "initials": "L",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Guangdong Provincial Key Laboratory of Digestive Cancer Research, Digestive Diseases Center, The Seventh Affiliated Hospital of Sun Yat-Sen University, Shenzhen, Guangdong, 518107, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Gowda BHJ",
+            "lastName": "Gowda",
+            "firstName": "B H Jaswanth",
+            "initials": "BHJ",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Pharmaceutics, Yenepoya Pharmacy College & Research Centre, Yenepoya (Deemed to Be University), Mangalore, 575018, Karnataka, India."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Ahmed MG",
+            "lastName": "Ahmed",
+            "firstName": "Mohammed Gulzar",
+            "initials": "MG",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Pharmaceutics, Yenepoya Pharmacy College & Research Centre, Yenepoya (Deemed to Be University), Mangalore, 575018, Karnataka, India."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Abourehab MAS",
+            "lastName": "Abourehab",
+            "firstName": "Mohammed A S",
+            "initials": "MAS",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0003-1348-6567"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Pharmaceutics, College of Pharmacy, Umm Al-Qura University, Makkah, 21955, Saudi Arabia."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Chen ZS",
+            "lastName": "Chen",
+            "firstName": "Zhe-Sheng",
+            "initials": "ZS",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Pharmaceutical Sciences, College of Pharmacy and Health Sciences, Jamaica, NY, 11439, USA."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Zhang C",
+            "lastName": "Zhang",
+            "firstName": "Changhua",
+            "initials": "C",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Guangdong Provincial Key Laboratory of Digestive Cancer Research, Digestive Diseases Center, The Seventh Affiliated Hospital of Sun Yat-Sen University, Shenzhen, Guangdong, 518107, China. zhchangh@mail.sysu.edu.cn."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Li J",
+            "lastName": "Li",
+            "firstName": "Jia",
+            "initials": "J",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Guangdong Provincial Key Laboratory of Digestive Cancer Research, Digestive Diseases Center, The Seventh Affiliated Hospital of Sun Yat-Sen University, Shenzhen, Guangdong, 518107, China. lijia88@mail.sysu.edu.cn."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Kesharwani P",
+            "lastName": "Kesharwani",
+            "firstName": "Prashant",
+            "initials": "P",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Pharmaceutics, School of Pharmaceutical Education and Research, Jamia Hamdard, New Delhi, 110062, India. prashantdops@gmail.com."
+                },
+                {
+                  "affiliation": "Department of Pharmacology, Center for Transdisciplinary Research, Saveetha Dental College, Saveetha Institute of Medical and Technical Science, Chennai, India. prashantdops@gmail.com."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0003-1348-6567"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "altmetrics",
+          "supporting_data"
+        ]
+      },
+      "journalInfo": {
+        "issue": "1",
+        "volume": "22",
+        "journalIssueId": 3482966,
+        "dateOfPublication": "2023 Jan",
+        "monthOfPublication": 1,
+        "yearOfPublication": 2023,
+        "journal": {
+          "medlineAbbreviation": "Mol Cancer",
+          "title": "Molecular cancer",
+          "essn": "1476-4598",
+          "issn": "1476-4598",
+          "nlmid": "101147698",
+          "isoabbreviation": "Mol Cancer"
+        },
+        "printPublicationDate": "2023-01-01"
+      },
+      "pubYear": "2023",
+      "pageInfo": "10",
+      "abstractText": "Skin cancer has emerged as the fifth most commonly reported cancer in the world, causing a burden on global health and the economy. The enormously rising environmental changes, industrialization, and genetic modification have further exacerbated skin cancer statistics. Current treatment modalities such as surgery, radiotherapy, conventional chemotherapy, targeted therapy, and immunotherapy are facing several issues related to cost, toxicity, and bioavailability thereby leading to declined anti-skin cancer therapeutic efficacy and poor patient compliance. In the context of overcoming this limitation, several nanotechnological advancements have been witnessed so far. Among various nanomaterials, nanoparticles have endowed exorbitant advantages by acting as both therapeutic agents and drug carriers for the remarkable treatment of skin cancer. The small size and large surface area to volume ratio of nanoparticles escalate the skin tumor uptake through their leaky vasculature resulting in enhanced therapeutic efficacy. In this context, the present review provides up to date information about different types and pathology of skin cancer, followed by their current treatment modalities and associated drawbacks. Furthermore, it meticulously discusses the role of numerous inorganic, polymer, and lipid-based nanoparticles in skin cancer therapy with subsequent descriptions of their patents and clinical trials.",
+      "affiliation": "Guangdong Provincial Key Laboratory of Digestive Cancer Research, Digestive Diseases Center, The Seventh Affiliated Hospital of Sun Yat-Sen University, Shenzhen, Guangdong, 518107, China.",
+      "publicationStatus": "epublish",
+      "language": "eng",
+      "pubModel": "Electronic",
+      "pubTypeList": {
+        "pubType": [
+          "Research Support, Non-U.S. Gov't",
+          "review-article",
+          "Review",
+          "Journal Article"
+        ]
+      },
+      "meshHeadingList": {
+        "meshHeading": [
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Humans"
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Skin Neoplasms",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "DT",
+                  "qualifierName": "drug therapy"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Drug Carriers"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Drug Delivery Systems"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Nanotechnology"
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Nanoparticles"
+          }
+        ]
+      },
+      "keywordList": {
+        "keyword": [
+          "Melanoma",
+          "Polymer",
+          "Nanotechnology",
+          "Metal Nanoparticles",
+          "nanomaterials",
+          "Skin Carcinoma"
+        ]
+      },
+      "chemicalList": {
+        "chemical": [
+          {
+            "name": "Drug Carriers",
+            "registryNumber": "0"
+          }
+        ]
+      },
+      "subsetList": {
+        "subset": [
+          {
+            "code": "IM",
+            "name": "Index Medicus"
+          }
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.1186/s12943-022-01708-4"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC9835394"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC9835394?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 215,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "N",
+      "hasLabsLinks": "Y",
+      "hasData": "Y",
+      "license": "cc by",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "Y",
+      "tmAccessionTypeList": {
+        "accessionType": [
+          "nct",
+          "doi"
+        ]
+      },
+      "dateOfCompletion": "2023-01-16",
+      "dateOfCreation": "2023-01-12",
+      "dateOfRevision": "2024-09-28",
+      "electronicPublicationDate": "2023-01-12",
+      "firstPublicationDate": "2023-01-12",
+      "firstIndexDate": "2023-01-13",
+      "fullTextReceivedDate": "2025-02-05",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "38485938",
+      "source": "MED",
+      "pmid": "38485938",
+      "pmcid": "PMC10940682",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC10940682"
+        ]
+      },
+      "doi": "10.1038/s41392-024-01759-7",
+      "title": "Protein lipidation in health and disease: molecular basis, physiological function and pathological implication.",
+      "authorString": "Yuan Y, Li P, Li J, Zhao Q, Chang Y, He X.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Yuan Y",
+            "lastName": "Yuan",
+            "firstName": "Yuan",
+            "initials": "Y",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Gastroenterology, Tongji Hospital, Tongji Medical College, Huazhong University of Science and Technology, Wuhan, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Li P",
+            "lastName": "Li",
+            "firstName": "Peiyuan",
+            "initials": "P",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Gastroenterology, Tongji Hospital, Tongji Medical College, Huazhong University of Science and Technology, Wuhan, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Li J",
+            "lastName": "Li",
+            "firstName": "Jianghui",
+            "initials": "J",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Gastroenterology, Zhongnan Hospital of Wuhan University, Wuhan, China."
+                },
+                {
+                  "affiliation": "Hubei Clinical Center and Key Laboratory of Intestinal and Colorectal Diseases, Wuhan, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Zhao Q",
+            "lastName": "Zhao",
+            "firstName": "Qiu",
+            "initials": "Q",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-1596-5505"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Gastroenterology, Zhongnan Hospital of Wuhan University, Wuhan, China. qiuzhao@whu.edu.cn."
+                },
+                {
+                  "affiliation": "Hubei Clinical Center and Key Laboratory of Intestinal and Colorectal Diseases, Wuhan, China. qiuzhao@whu.edu.cn."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Chang Y",
+            "lastName": "Chang",
+            "firstName": "Ying",
+            "initials": "Y",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0001-8972-4109"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Gastroenterology, Zhongnan Hospital of Wuhan University, Wuhan, China. changying@whu.edu.cn."
+                },
+                {
+                  "affiliation": "Hubei Clinical Center and Key Laboratory of Intestinal and Colorectal Diseases, Wuhan, China. changying@whu.edu.cn."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "He X",
+            "lastName": "He",
+            "firstName": "Xingxing",
+            "initials": "X",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0003-0001-8473"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Gastroenterology, Tongji Hospital, Tongji Medical College, Huazhong University of Science and Technology, Wuhan, China. hexingxing@whu.edu.cn."
+                },
+                {
+                  "affiliation": "Department of Gastroenterology, Zhongnan Hospital of Wuhan University, Wuhan, China. hexingxing@whu.edu.cn."
+                },
+                {
+                  "affiliation": "Hubei Clinical Center and Key Laboratory of Intestinal and Colorectal Diseases, Wuhan, China. hexingxing@whu.edu.cn."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0001-8972-4109"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-1596-5505"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0003-0001-8473"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "altmetrics",
+          "supporting_data"
+        ]
+      },
+      "journalInfo": {
+        "issue": "1",
+        "volume": "9",
+        "journalIssueId": 3731256,
+        "dateOfPublication": "2024 Mar",
+        "monthOfPublication": 3,
+        "yearOfPublication": 2024,
+        "journal": {
+          "medlineAbbreviation": "Signal Transduct Target Ther",
+          "title": "Signal transduction and targeted therapy",
+          "essn": "2059-3635",
+          "issn": "2095-9907",
+          "nlmid": "101676423",
+          "isoabbreviation": "Signal Transduct Target Ther"
+        },
+        "printPublicationDate": "2024-03-01"
+      },
+      "pubYear": "2024",
+      "pageInfo": "60",
+      "abstractText": "Posttranslational modifications increase the complexity and functional diversity of proteins in response to complex external stimuli and internal changes. Among these, protein lipidations which refer to lipid attachment to proteins are prominent, which primarily encompassing five types including S-palmitoylation, N-myristoylation, S-prenylation, glycosylphosphatidylinositol (GPI) anchor and cholesterylation. Lipid attachment to proteins plays an essential role in the regulation of protein trafficking, localisation, stability, conformation, interactions and signal transduction by enhancing hydrophobicity. Accumulating evidence from genetic, structural, and biomedical studies has consistently shown that protein lipidation is pivotal in the regulation of broad physiological functions and is inextricably linked to a variety of diseases. Decades of dedicated research have driven the development of a wide range of drugs targeting protein lipidation, and several agents have been developed and tested in preclinical and clinical studies, some of which, such as asciminib and lonafarnib are FDA-approved for therapeutic use, indicating that targeting protein lipidations represents a promising therapeutic strategy. Here, we comprehensively review the known regulatory enzymes and catalytic mechanisms of various protein lipidation types, outline the impact of protein lipidations on physiology and disease, and highlight potential therapeutic targets and clinical research progress, aiming to provide a comprehensive reference for future protein lipidation research.",
+      "affiliation": "Department of Gastroenterology, Tongji Hospital, Tongji Medical College, Huazhong University of Science and Technology, Wuhan, China.",
+      "publicationStatus": "epublish",
+      "language": "eng",
+      "pubModel": "Electronic",
+      "pubTypeList": {
+        "pubType": [
+          "Research Support, Non-U.S. Gov't",
+          "review-article",
+          "Review",
+          "Journal Article"
+        ]
+      },
+      "grantsList": {
+        "grant": [
+          {
+            "agency": "National Natural Science Foundation of China (National Science Foundation of China)",
+            "grantId": "No.82073095",
+            "orderIn": 0
+          },
+          {
+            "agency": "National Natural Science Foundation of China",
+            "grantId": "No.82073095",
+            "orderIn": 0
+          }
+        ]
+      },
+      "meshHeadingList": {
+        "meshHeading": [
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Lipids"
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Proteins",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "CH",
+                  "qualifierName": "chemistry"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Signal Transduction"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Protein Processing, Post-Translational",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "GE",
+                  "qualifierName": "genetics"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Lipid Metabolism",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "GE",
+                  "qualifierName": "genetics"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "chemicalList": {
+        "chemical": [
+          {
+            "name": "Lipids",
+            "registryNumber": "0"
+          },
+          {
+            "name": "Proteins",
+            "registryNumber": "0"
+          }
+        ]
+      },
+      "subsetList": {
+        "subset": [
+          {
+            "code": "IM",
+            "name": "Index Medicus"
+          }
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Unpaywall",
+            "url": "https://www.nature.com/articles/s41392-024-01759-7.pdf"
+          },
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.1038/s41392-024-01759-7"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC10940682"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC10940682?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 99,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "N",
+      "hasLabsLinks": "Y",
+      "hasData": "Y",
+      "license": "cc by",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "Y",
+      "tmAccessionTypeList": {
+        "accessionType": [
+          "nct",
+          "doi"
+        ]
+      },
+      "dateOfCompletion": "2024-03-18",
+      "dateOfCreation": "2024-03-15",
+      "dateOfRevision": "2025-07-24",
+      "electronicPublicationDate": "2024-03-15",
+      "firstPublicationDate": "2024-03-15",
+      "firstIndexDate": "2024-03-15",
+      "fullTextReceivedDate": "2025-02-04",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "39715759",
+      "source": "MED",
+      "pmid": "39715759",
+      "pmcid": "PMC11666744",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC11666744"
+        ]
+      },
+      "doi": "10.1038/s41392-024-02069-8",
+      "title": "The molecular mechanisms of cardiac development and related diseases.",
+      "authorString": "Li Y, Du J, Deng S, Liu B, Jing X, Yan Y, Liu Y, Wang J, Zhou X, She Q.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Li Y",
+            "lastName": "Li",
+            "firstName": "Yingrui",
+            "initials": "Y",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-1487-0934"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Cardiology, The Second Affiliated Hospital of Chongqing Medical University, Chongqing, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Du J",
+            "lastName": "Du",
+            "firstName": "Jianlin",
+            "initials": "J",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0001-9349-2435"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Cardiology, The Second Affiliated Hospital of Chongqing Medical University, Chongqing, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Deng S",
+            "lastName": "Deng",
+            "firstName": "Songbai",
+            "initials": "S",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Cardiology, The Second Affiliated Hospital of Chongqing Medical University, Chongqing, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Liu B",
+            "lastName": "Liu",
+            "firstName": "Bin",
+            "initials": "B",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Cardiology, The Second Affiliated Hospital of Chongqing Medical University, Chongqing, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Jing X",
+            "lastName": "Jing",
+            "firstName": "Xiaodong",
+            "initials": "X",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Cardiology, The Second Affiliated Hospital of Chongqing Medical University, Chongqing, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Yan Y",
+            "lastName": "Yan",
+            "firstName": "Yuling",
+            "initials": "Y",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Cardiology, The Second Affiliated Hospital of Chongqing Medical University, Chongqing, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Liu Y",
+            "lastName": "Liu",
+            "firstName": "Yajie",
+            "initials": "Y",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Cardiology, The Second Affiliated Hospital of Chongqing Medical University, Chongqing, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Wang J",
+            "lastName": "Wang",
+            "firstName": "Jing",
+            "initials": "J",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Cardiology, The Second Affiliated Hospital of Chongqing Medical University, Chongqing, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Zhou X",
+            "lastName": "Zhou",
+            "firstName": "Xiaobo",
+            "initials": "X",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-5895-0127"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Cardiology, Angiology, Haemostaseology, and Medical Intensive Care, Medical Centre Mannheim, Medical Faculty Mannheim, Heidelberg University, Germany; DZHK (German Center for Cardiovascular Research), Partner Site, Heidelberg-Mannheim, Mannheim, Germany."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "She Q",
+            "lastName": "She",
+            "firstName": "Qiang",
+            "initials": "Q",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Cardiology, The Second Affiliated Hospital of Chongqing Medical University, Chongqing, China. qshe98@cqmu.edu.cn."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0001-9349-2435"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-1487-0934"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-5895-0127"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "altmetrics",
+          "supporting_data"
+        ]
+      },
+      "journalInfo": {
+        "issue": "1",
+        "volume": "9",
+        "journalIssueId": 3862031,
+        "dateOfPublication": "2024 Dec",
+        "monthOfPublication": 12,
+        "yearOfPublication": 2024,
+        "journal": {
+          "medlineAbbreviation": "Signal Transduct Target Ther",
+          "title": "Signal transduction and targeted therapy",
+          "essn": "2059-3635",
+          "issn": "2095-9907",
+          "nlmid": "101676423",
+          "isoabbreviation": "Signal Transduct Target Ther"
+        },
+        "printPublicationDate": "2024-12-01"
+      },
+      "pubYear": "2024",
+      "pageInfo": "368",
+      "abstractText": "Cardiac development is a complex and intricate process involving numerous molecular signals and pathways. Researchers have explored cardiac development through a long journey, starting with early studies observing morphological changes and progressing to the exploration of molecular mechanisms using various molecular biology methods. Currently, advancements in stem cell technology and sequencing technology, such as the generation of human pluripotent stem cells and cardiac organoids, multi-omics sequencing, and artificial intelligence (AI) technology, have enabled researchers to understand the molecular mechanisms of cardiac development better. Many molecular signals regulate cardiac development, including various growth and transcription factors and signaling pathways, such as WNT signaling, retinoic acid signaling, and Notch signaling pathways. In addition, cilia, the extracellular matrix, epigenetic modifications, and hypoxia conditions also play important roles in cardiac development. These factors play crucial roles at one or even multiple stages of cardiac development. Recent studies have also identified roles for autophagy, metabolic transition, and macrophages in cardiac development. Deficiencies or abnormal expression of these factors can lead to various types of cardiac development abnormalities. Nowadays, congenital heart disease (CHD) management requires lifelong care, primarily involving surgical and pharmacological treatments. Advances in surgical techniques and the development of clinical genetic testing have enabled earlier diagnosis and treatment of CHD. However, these technologies still have significant limitations. The development of new technologies, such as sequencing and AI technologies, will help us better understand the molecular mechanisms of cardiac development and promote earlier prevention and treatment of CHD in the future.",
+      "affiliation": "Department of Cardiology, The Second Affiliated Hospital of Chongqing Medical University, Chongqing, China.",
+      "publicationStatus": "epublish",
+      "language": "eng",
+      "pubModel": "Electronic",
+      "pubTypeList": {
+        "pubType": [
+          "Research Support, Non-U.S. Gov't",
+          "review-article",
+          "Review",
+          "Journal Article"
+        ]
+      },
+      "grantsList": {
+        "grant": [
+          {
+            "agency": "China Postdoctoral Science Foundation",
+            "grantId": "2023MD744155",
+            "orderIn": 0
+          },
+          {
+            "agency": "National Natural Science Foundation of China (National Science Foundation of China)",
+            "grantId": "82400365",
+            "orderIn": 0
+          }
+        ]
+      },
+      "meshHeadingList": {
+        "meshHeading": [
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Heart",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "GD",
+                  "qualifierName": "growth & development"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Pluripotent Stem Cells",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "ME",
+                  "qualifierName": "metabolism"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Animals"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Humans"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Heart Defects, Congenital",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "GE",
+                  "qualifierName": "genetics"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "ME",
+                  "qualifierName": "metabolism"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "PA",
+                  "qualifierName": "pathology"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Signal Transduction",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "GE",
+                  "qualifierName": "genetics"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "subsetList": {
+        "subset": [
+          {
+            "code": "IM",
+            "name": "Index Medicus"
+          }
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "doi",
+            "site": "Unpaywall",
+            "url": "https://doi.org/10.1038/s41392-024-02069-8"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "doi",
+            "site": "Unpaywall",
+            "url": "https://doi.org/10.1038/s41392-024-02069-8"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "doi",
+            "site": "Unpaywall",
+            "url": "https://doi.org/10.1038/s41392-024-02069-8"
+          },
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.1038/s41392-024-02069-8"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC11666744"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC11666744?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 95,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "N",
+      "hasLabsLinks": "Y",
+      "hasData": "Y",
+      "license": "cc by",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "Y",
+      "tmAccessionTypeList": {
+        "accessionType": [
+          "nct",
+          "doi"
+        ]
+      },
+      "dateOfCompletion": "2024-12-23",
+      "dateOfCreation": "2024-12-23",
+      "dateOfRevision": "2026-11-22",
+      "electronicPublicationDate": "2024-12-23",
+      "firstPublicationDate": "2024-12-23",
+      "firstIndexDate": "2024-12-24",
+      "fullTextReceivedDate": "2025-12-02",
+      "hasEvaluations": "N"
+    }
+  ]
+}

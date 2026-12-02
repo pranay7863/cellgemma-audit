@@ -1,0 +1,158 @@
+{
+  "summary": {
+    "token": "MjAyNjEyMDIwOTU2MzBfMjU2Mzk%3D",
+    "projection": false,
+    "interactors": false,
+    "type": "OVERREPRESENTATION",
+    "sampleName": "",
+    "text": true,
+    "includeDisease": true
+  },
+  "expression": {
+    "columnNames": []
+  },
+  "identifiersNotFound": 26,
+  "pathwaysFound": 1,
+  "pathways": [
+    {
+      "stId": "R-HSA-428359",
+      "dbId": 428359,
+      "name": "Insulin-like Growth Factor-2 mRNA Binding Proteins (IGF2BPs/IMPs/VICKZs) bind RNA",
+      "species": {
+        "dbId": 48887,
+        "taxId": "9606",
+        "name": "Homo sapiens"
+      },
+      "llp": true,
+      "entities": {
+        "resource": "TOTAL",
+        "total": 13,
+        "found": 5,
+        "ratio": 0.0007987711213517665,
+        "pValue": 4.560095569272615e-05,
+        "fdr": 0.03547754352894095,
+        "exp": []
+      },
+      "reactions": {
+        "resource": "TOTAL",
+        "total": 3,
+        "found": 2,
+        "ratio": 0.0001855402313068217
+      },
+      "inDisease": false
+    }
+  ],
+  "resourceSummary": [
+    {
+      "resource": "TOTAL",
+      "pathways": 2880,
+      "filtered": 2880
+    },
+    {
+      "resource": "UNIPROT",
+      "pathways": 2849,
+      "filtered": 2849
+    },
+    {
+      "resource": "ENSEMBL",
+      "pathways": 111,
+      "filtered": 111
+    }
+  ],
+  "speciesSummary": [
+    {
+      "dbId": 48887,
+      "taxId": "9606",
+      "name": "Homo sapiens",
+      "pathways": 728,
+      "filtered": 728
+    },
+    {
+      "dbId": 48895,
+      "taxId": "10116",
+      "name": "Rattus norvegicus",
+      "pathways": 325,
+      "filtered": 325
+    },
+    {
+      "dbId": 49646,
+      "taxId": "9615",
+      "name": "Canis familiaris",
+      "pathways": 313,
+      "filtered": 313
+    },
+    {
+      "dbId": 48892,
+      "taxId": "10090",
+      "name": "Mus musculus",
+      "pathways": 290,
+      "filtered": 290
+    },
+    {
+      "dbId": 48898,
+      "taxId": "9913",
+      "name": "Bos taurus",
+      "pathways": 275,
+      "filtered": 275
+    },
+    {
+      "dbId": 49633,
+      "taxId": "9823",
+      "name": "Sus scrofa",
+      "pathways": 272,
+      "filtered": 272
+    },
+    {
+      "dbId": 49591,
+      "taxId": "9031",
+      "name": "Gallus gallus",
+      "pathways": 265,
+      "filtered": 265
+    },
+    {
+      "dbId": 205621,
+      "taxId": "8364",
+      "name": "Xenopus tropicalis",
+      "pathways": 204,
+      "filtered": 204
+    },
+    {
+      "dbId": 68323,
+      "taxId": "7955",
+      "name": "Danio rerio",
+      "pathways": 126,
+      "filtered": 126
+    },
+    {
+      "dbId": 56210,
+      "taxId": "7227",
+      "name": "Drosophila melanogaster",
+      "pathways": 30,
+      "filtered": 30
+    },
+    {
+      "dbId": 68322,
+      "taxId": "4932",
+      "name": "Saccharomyces cerevisiae",
+      "pathways": 28,
+      "filtered": 28
+    },
+    {
+      "dbId": 170941,
+      "taxId": "44689",
+      "name": "Dictyostelium discoideum",
+      "pathways": 19,
+      "filtered": 19
+    },
+    {
+      "dbId": 68324,
+      "taxId": "4896",
+      "name": "Schizosaccharomyces pombe",
+      "pathways": 5,
+      "filtered": 5
+    }
+  ],
+  "warnings": [
+    "Missing header. Using a default one."
+  ]
+}

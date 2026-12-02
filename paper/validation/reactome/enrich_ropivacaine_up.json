@@ -1,0 +1,130 @@
+{
+  "summary": {
+    "token": "MjAyNjEyMDIwOTU2MDJfMjU2MzU%3D",
+    "projection": false,
+    "interactors": false,
+    "type": "OVERREPRESENTATION",
+    "sampleName": "",
+    "text": true,
+    "includeDisease": true
+  },
+  "expression": {
+    "columnNames": []
+  },
+  "identifiersNotFound": 27,
+  "pathwaysFound": 0,
+  "pathways": [],
+  "resourceSummary": [
+    {
+      "resource": "TOTAL",
+      "pathways": 2277,
+      "filtered": 2277
+    },
+    {
+      "resource": "UNIPROT",
+      "pathways": 2277,
+      "filtered": 2277
+    },
+    {
+      "resource": "ENSEMBL",
+      "pathways": 47,
+      "filtered": 47
+    }
+  ],
+  "speciesSummary": [
+    {
+      "dbId": 48887,
+      "taxId": "9606",
+      "name": "Homo sapiens",
+      "pathways": 554,
+      "filtered": 554
+    },
+    {
+      "dbId": 48892,
+      "taxId": "10090",
+      "name": "Mus musculus",
+      "pathways": 313,
+      "filtered": 313
+    },
+    {
+      "dbId": 48895,
+      "taxId": "10116",
+      "name": "Rattus norvegicus",
+      "pathways": 283,
+      "filtered": 283
+    },
+    {
+      "dbId": 49633,
+      "taxId": "9823",
+      "name": "Sus scrofa",
+      "pathways": 216,
+      "filtered": 216
+    },
+    {
+      "dbId": 49646,
+      "taxId": "9615",
+      "name": "Canis familiaris",
+      "pathways": 215,
+      "filtered": 215
+    },
+    {
+      "dbId": 48898,
+      "taxId": "9913",
+      "name": "Bos taurus",
+      "pathways": 187,
+      "filtered": 187
+    },
+    {
+      "dbId": 49591,
+      "taxId": "9031",
+      "name": "Gallus gallus",
+      "pathways": 177,
+      "filtered": 177
+    },
+    {
+      "dbId": 205621,
+      "taxId": "8364",
+      "name": "Xenopus tropicalis",
+      "pathways": 159,
+      "filtered": 159
+    },
+    {
+      "dbId": 68323,
+      "taxId": "7955",
+      "name": "Danio rerio",
+      "pathways": 95,
+      "filtered": 95
+    },
+    {
+      "dbId": 56210,
+      "taxId": "7227",
+      "name": "Drosophila melanogaster",
+      "pathways": 46,
+      "filtered": 46
+    },
+    {
+      "dbId": 170941,
+      "taxId": "44689",
+      "name": "Dictyostelium discoideum",
+      "pathways": 18,
+      "filtered": 18
+    },
+    {
+      "dbId": 68322,
+      "taxId": "4932",
+      "name": "Saccharomyces cerevisiae",
+      "pathways": 7,
+      "filtered": 7
+    },
+    {
+      "dbId": 68324,
+      "taxId": "4896",
+      "name": "Schizosaccharomyces pombe",
+      "pathways": 7,
+      "filtered": 7
+    }
+  ],
+  "warnings": [
+    "Missing header. Using a default one."
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "summary": {
+    "token": "MjAyNjEyMDIwOTU1NTJfMjU2MzQ%3D",
+    "projection": false,
+    "interactors": false,
+    "type": "OVERREPRESENTATION",
+    "sampleName": "",
+    "text": true,
+    "includeDisease": true
+  },
+  "expression": {
+    "columnNames": []
+  },
+  "identifiersNotFound": 22,
+  "pathwaysFound": 1,
+  "pathways": [
+    {
+      "stId": "R-HSA-383280",
+      "dbId": 383280,
+      "name": "Nuclear Receptor transcription pathway",
+      "species": {
+        "dbId": 48887,
+        "taxId": "9606",
+        "name": "Homo sapiens"
+      },
+      "llp": true,
+      "entities": {
+        "resource": "TOTAL",
+        "total": 86,
+        "found": 12,
+        "ratio": 0.005284178187403994,
+        "pValue": 1.2245817313294438e-05,
+        "fdr": 0.011719247168822777,
+        "exp": []
+      },
+      "reactions": {
+        "resource": "TOTAL",
+        "total": 2,
+        "found": 2,
+        "ratio": 0.00012369348753788113
+      },
+      "inDisease": false
+    }
+  ],
+  "resourceSummary": [
+    {
+      "resource": "TOTAL",
+      "pathways": 4233,
+      "filtered": 4233
+    },
+    {
+      "resource": "UNIPROT",
+      "pathways": 4206,
+      "filtered": 4206
+    },
+    {
+      "resource": "ENSEMBL",
+      "pathways": 98,
+      "filtered": 98
+    }
+  ],
+  "speciesSummary": [
+    {
+      "dbId": 48887,
+      "taxId": "9606",
+      "name": "Homo sapiens",
+      "pathways": 854,
+      "filtered": 854
+    },
+    {
+      "dbId": 48892,
+      "taxId": "10090",
+      "name": "Mus musculus",
+      "pathways": 506,
+      "filtered": 506
+    },
+    {
+      "dbId": 49633,
+      "taxId": "9823",
+      "name": "Sus scrofa",
+      "pathways": 497,
+      "filtered": 497
+    },
+    {
+      "dbId": 48898,
+      "taxId": "9913",
+      "name": "Bos taurus",
+      "pathways": 469,
+      "filtered": 469
+    },
+    {
+      "dbId": 48895,
+      "taxId": "10116",
+      "name": "Rattus norvegicus",
+      "pathways": 467,
+      "filtered": 467
+    },
+    {
+      "dbId": 205621,
+      "taxId": "8364",
+      "name": "Xenopus tropicalis",
+      "pathways": 399,
+      "filtered": 399
+    },
+    {
+      "dbId": 68323,
+      "taxId": "7955",
+      "name": "Danio rerio",
+      "pathways": 371,
+      "filtered": 371
+    },
+    {
+      "dbId": 49646,
+      "taxId": "9615",
+      "name": "Canis familiaris",
+      "pathways": 295,
+      "filtered": 295
+    },
+    {
+      "dbId": 49591,
+      "taxId": "9031",
+      "name": "Gallus gallus",
+      "pathways": 278,
+      "filtered": 278
+    },
+    {
+      "dbId": 56210,
+      "taxId": "7227",
+      "name": "Drosophila melanogaster",
+      "pathways": 55,
+      "filtered": 55
+    },
+    {
+      "dbId": 68322,
+      "taxId": "4932",
+      "name": "Saccharomyces cerevisiae",
+      "pathways": 25,
+      "filtered": 25
+    },
+    {
+      "dbId": 170941,
+      "taxId": "44689",
+      "name": "Dictyostelium discoideum",
+      "pathways": 17,
+      "filtered": 17
+    }
+  ],
+  "warnings": [
+    "Missing header. Using a default one."
+  ]
+}

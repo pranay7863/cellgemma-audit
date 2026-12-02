@@ -1,0 +1,167 @@
+{
+  "totalCount": 51,
+  "studies": [
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT07854522",
+          "briefTitle": "A Study of QL1706 Combined With OH2 Injection in Perioperative Treatment of Stage III Resectable Acral Melanoma"
+        },
+        "statusModule": {
+          "overallStatus": "NOT_YET_RECRUITING"
+        },
+        "designModule": {
+          "phases": [
+            "PHASE4"
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT03784014",
+          "briefTitle": "Molecular Profiling of Advanced Soft-tissue Sarcomas"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED"
+        },
+        "designModule": {
+          "phases": [
+            "PHASE3"
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT02704156",
+          "briefTitle": "SBRT Plus Pembrolizumab and Trametinib for Pancreatic Cancer"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED"
+        },
+        "designModule": {
+          "phases": [
+            "PHASE2"
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT05722886",
+          "briefTitle": "DETERMINE (Determining Extended Therapeutic Indications for Existing Drugs in Rare Molecularly Defined Indications Using a National Evaluation Platform Trial) - Master Screening Protocol"
+        },
+        "statusModule": {
+          "overallStatus": "RECRUITING"
+        },
+        "designModule": {
+          "phases": [
+            "PHASE2",
+            "PHASE3"
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT02925234",
+          "briefTitle": "The Drug Rediscovery Protocol (DRUP Trial)"
+        },
+        "statusModule": {
+          "overallStatus": "RECRUITING"
+        },
+        "designModule": {
+          "phases": [
+            "PHASE2"
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT04185883",
+          "briefTitle": "Sotorasib Activity in Subjects With Advanced Solid Tumors With KRAS p.G12C Mutation (CodeBreak 101)"
+        },
+        "statusModule": {
+          "overallStatus": "ACTIVE_NOT_RECRUITING"
+        },
+        "designModule": {
+          "phases": [
+            "PHASE1"
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT02357732",
+          "briefTitle": "Study of the Anti-PD-1 Antibody Nivolumab in Combination With Dabrafenib and/or Trametinib"
+        },
+        "statusModule": {
+          "overallStatus": "WITHDRAWN"
+        },
+        "designModule": {
+          "phases": [
+            "PHASE1"
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT02645149",
+          "briefTitle": "Molecular Profiling and Matched Targeted Therapy for Patients With Unresectable Advanced or Metastatic Melanoma"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED"
+        },
+        "designModule": {
+          "phases": [
+            "PHASE2"
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT07802418",
+          "briefTitle": "Molecularly Tailored Therapy in Advanced Pancreatic Cancer"
+        },
+        "statusModule": {
+          "overallStatus": "NOT_YET_RECRUITING"
+        },
+        "designModule": {
+          "phases": [
+            "PHASE2"
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT05159245",
+          "briefTitle": "The Finnish National Study to Facilitate Patient Access to Targeted Anti-cancer Drugs"
+        },
+        "statusModule": {
+          "overallStatus": "RECRUITING"
+        },
+        "designModule": {
+          "phases": [
+            "PHASE2"
+          ]
+        }
+      }
+    }
+  ],
+  "nextPageToken": "ZVNj7o2Elu8o3lp9CNCxqbWtmpOQJJxuZ_Ok2PcekA"
+}

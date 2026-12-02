@@ -1,0 +1,53 @@
+{
+  "totalCount": 3,
+  "studies": [
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT05154994",
+          "briefTitle": "Tremelimumab + Durvalumab(MEDI4736)+ Belinostat in Urothelial Carcinoma"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED"
+        },
+        "designModule": {
+          "phases": [
+            "PHASE1"
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT03432741",
+          "briefTitle": "Direct Tumor Microinjection and FDG-PET in Testing Drug Sensitivity in Patients With Relapsed or Refractory Non-Hodgkin Lymphoma, Hodgkin Lymphoma, or Stage IV Breast Cancer"
+        },
+        "statusModule": {
+          "overallStatus": "TERMINATED"
+        },
+        "designModule": {
+          "phases": [
+            "PHASE1"
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT04315155",
+          "briefTitle": "Evaluating Safety & Efficacy Belinostat Combo w Nivo Alone & w Ipi in Patients w Treated Metastatic/Advanced Carcinomas w ARID1A Lof Mutation"
+        },
+        "statusModule": {
+          "overallStatus": "WITHDRAWN"
+        },
+        "designModule": {
+          "phases": [
+            "PHASE1"
+          ]
+        }
+      }
+    }
+  ]
+}

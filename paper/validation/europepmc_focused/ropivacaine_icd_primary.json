@@ -1,0 +1,620 @@
+{
+  "hitCount": 2,
+  "nextCursorMark": "",
+  "results": [
+    {
+      "id": "37153743",
+      "source": "MED",
+      "pmid": "37153743",
+      "pmcid": "PMC10157729",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC10157729"
+        ]
+      },
+      "doi": "10.7150/thno.81325",
+      "title": "Analgesic and potentiated photothermal therapy with ropivacaine-loaded hydrogels.",
+      "authorString": "Zhang J, Zhu S, Zhao M, Zhou M, Zhu X, Qing X, Yang Z, Wei P, Zhang G, He W, Yu Y, Liu X.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Zhang J",
+            "lastName": "Zhang",
+            "firstName": "Jiqian",
+            "initials": "J",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Anesthesiology, the First Affiliated Hospital of Anhui Medical University, Key Laboratory of Anesthesia and Perioperative Medicine of Anhui Higher Education Institutes, Anhui Medical University, Hefei, 230032, China."
+                },
+                {
+                  "affiliation": "CAS Key Laboratory of Soft Matter Chemistry, Department of Polymer Science and Engineering, School of Chemistry and Materials Science, University of Science and Technology of China, Hefei, 230032, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Zhu S",
+            "lastName": "Zhu",
+            "firstName": "Shasha",
+            "initials": "S",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Reproductive Medicine Center, Department of Obstetrics and Gynecology, the First Affiliated Hospital of Anhui Medical University, Hefei, 230032, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Zhao M",
+            "lastName": "Zhao",
+            "firstName": "Mingxu",
+            "initials": "M",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Anesthesiology, the First Affiliated Hospital of Anhui Medical University, Key Laboratory of Anesthesia and Perioperative Medicine of Anhui Higher Education Institutes, Anhui Medical University, Hefei, 230032, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Zhou M",
+            "lastName": "Zhou",
+            "firstName": "Mengni",
+            "initials": "M",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Reproductive Medicine Center, Department of Obstetrics and Gynecology, the First Affiliated Hospital of Anhui Medical University, Hefei, 230032, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Zhu X",
+            "lastName": "Zhu",
+            "firstName": "Xiaoling",
+            "initials": "X",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Anesthesiology, the First Affiliated Hospital of Anhui Medical University, Key Laboratory of Anesthesia and Perioperative Medicine of Anhui Higher Education Institutes, Anhui Medical University, Hefei, 230032, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Qing X",
+            "lastName": "Qing",
+            "firstName": "Xin",
+            "initials": "X",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Anesthesiology, the First Affiliated Hospital of Anhui Medical University, Key Laboratory of Anesthesia and Perioperative Medicine of Anhui Higher Education Institutes, Anhui Medical University, Hefei, 230032, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Yang Z",
+            "lastName": "Yang",
+            "firstName": "Zhilai",
+            "initials": "Z",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Anesthesiology, the First Affiliated Hospital of Anhui Medical University, Key Laboratory of Anesthesia and Perioperative Medicine of Anhui Higher Education Institutes, Anhui Medical University, Hefei, 230032, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Wei P",
+            "lastName": "Wei",
+            "firstName": "Pengfei",
+            "initials": "P",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "School of Pharmacy, Shandong Technology Innovation Center of Molecular Targeting and Intelligent Diagnosis and Treatment, Binzhou Medical University, Yantai, 264003, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Zhang G",
+            "lastName": "Zhang",
+            "firstName": "Guoying",
+            "initials": "G",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "CAS Key Laboratory of Soft Matter Chemistry, Department of Polymer Science and Engineering, School of Chemistry and Materials Science, University of Science and Technology of China, Hefei, 230032, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "He W",
+            "lastName": "He",
+            "firstName": "Weiling",
+            "initials": "W",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0003-4061-7382"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Gastrointestinal Surgery, Xiang'an Hospital of Xiamen University, School of Medicine, Xiamen University, Xiamen, 361000, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Yu Y",
+            "lastName": "Yu",
+            "firstName": "Yongqiang",
+            "initials": "Y",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Radiology, The First Affiliated Hospital of Anhui Medical University, Hefei, 230032, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Liu X",
+            "lastName": "Liu",
+            "firstName": "Xuesheng",
+            "initials": "X",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Anesthesiology, the First Affiliated Hospital of Anhui Medical University, Key Laboratory of Anesthesia and Perioperative Medicine of Anhui Higher Education Institutes, Anhui Medical University, Hefei, 230032, China."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0001-6360-1557"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0003-4061-7382"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "supporting_data"
+        ]
+      },
+      "journalInfo": {
+        "issue": "7",
+        "volume": "13",
+        "journalIssueId": 3560926,
+        "dateOfPublication": "2023 ",
+        "monthOfPublication": 0,
+        "yearOfPublication": 2023,
+        "journal": {
+          "medlineAbbreviation": "Theranostics",
+          "title": "Theranostics",
+          "essn": "1838-7640",
+          "issn": "1838-7640",
+          "nlmid": "101552395",
+          "isoabbreviation": "Theranostics"
+        },
+        "printPublicationDate": "2023-01-01"
+      },
+      "pubYear": "2023",
+      "pageInfo": "2226-2240",
+      "abstractText": "<b>Rationale:</b> Tumor ablation can cause severe pain to patients, but there is no satisfactory means of analgesia available. In addition, recurrence of residual tumors due to incomplete ablation threatens patient safety. Photothermal therapy (PTT), a promising approach for tumor ablation, also faces the aforementioned problems. Therefore, developing novel photothermal agents that can efficiently relieve PTT-associated pain and potentiate the PTT efficacy are urgently needed. <b>Methods:</b> The Pluronic F127 hydrogel doped with indocyanine green (ICG) was served as photothermal agent for PTT. Mouse model that inoculation of tumor near the sciatic nerve was constructed to assess the PTT-evoked pain. Subcutaneous and sciatic nerve vicinal tumor-bearing mice were used to test the efficacy of PTT. <b>Results:</b> PTT-evoked pain depends on an increase in tumor temperature and is accompanied by the activation of TRPV1. A simple introduction of local anesthetic (LA) ropivacaine into ICG-loaded hydrogels relieves PTT-induced pain and exerts long-lasting analgesia compared with opioid analgesia. More interestingly, ropivacaine upregulates major histocompatibility complex class I (MHC-I) in tumor cells by impairing autophagy. Therefore, a hydrogel co-doped with ropivacaine, TLR7 agonist imiquimod and ICG was rationally designed. In the hydrogel system, imiquimod primes tumor-specific CD8<sup>+</sup> T cells through promoting DCs maturation, and ropivacaine facilitates tumor cells recognition by primed CD8<sup>+</sup> T cells through upregulating MHC-I. Consequently, the hydrogel maximumly increases CD8<sup>+</sup> T cells infiltration into tumor and potentiates PTT efficacy. <b>Conclusion:</b> This study for the first time provides an LA-dopped photothermal agents for painless PTT and innovatively proposes that a LA can be used as an immunomodulator to potentiate the PTT efficacy.",
+      "affiliation": "Department of Anesthesiology, the First Affiliated Hospital of Anhui Medical University, Key Laboratory of Anesthesia and Perioperative Medicine of Anhui Higher Education Institutes, Anhui Medical University, Hefei, 230032, China.",
+      "publicationStatus": "epublish",
+      "language": "eng",
+      "pubModel": "Electronic-eCollection",
+      "pubTypeList": {
+        "pubType": [
+          "Research Support, Non-U.S. Gov't",
+          "research-article",
+          "Journal Article"
+        ]
+      },
+      "meshHeadingList": {
+        "meshHeading": [
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "CD8-Positive T-Lymphocytes"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Animals"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Mice"
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Neoplasms",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "TH",
+                  "qualifierName": "therapy"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Pain"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Indocyanine Green",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "TU",
+                  "qualifierName": "therapeutic use"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Analgesics"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Hydrogels"
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Phototherapy"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Ropivacaine"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Imiquimod"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Photothermal Therapy"
+          }
+        ]
+      },
+      "keywordList": {
+        "keyword": [
+          "Cancer",
+          "Local Anesthetics",
+          "Photothermal Therapy",
+          "Pluronic F127",
+          "Cancer-related Pain"
+        ]
+      },
+      "chemicalList": {
+        "chemical": [
+          {
+            "name": "Analgesics",
+            "registryNumber": "0"
+          },
+          {
+            "name": "Hydrogels",
+            "registryNumber": "0"
+          },
+          {
+            "name": "ropivacaine",
+            "registryNumber": "7IO5LYA57N"
+          },
+          {
+            "name": "Indocyanine Green",
+            "registryNumber": "IX6J1063HV"
+          },
+          {
+            "name": "imiquimod",
+            "registryNumber": "P1QW714R7M"
+          }
+        ]
+      },
+      "subsetList": {
+        "subset": [
+          {
+            "code": "IM",
+            "name": "Index Medicus"
+          }
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.7150/thno.81325"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC10157729"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC10157729?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 20,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "Y",
+      "hasLabsLinks": "Y",
+      "hasData": "Y",
+      "license": "cc by",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "Y",
+      "tmAccessionTypeList": {
+        "accessionType": [
+          "gen"
+        ]
+      },
+      "dateOfCompletion": "2023-05-10",
+      "dateOfCreation": "2023-05-08",
+      "dateOfRevision": "2023-05-13",
+      "electronicPublicationDate": "2023-04-09",
+      "firstPublicationDate": "2023-04-09",
+      "firstIndexDate": "2023-05-09",
+      "fullTextReceivedDate": "2025-02-04",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "32606749",
+      "source": "MED",
+      "pmid": "32606749",
+      "pmcid": "PMC7294106",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC7294106"
+        ]
+      },
+      "doi": "10.2147/ott.s244550",
+      "title": "Ropivacaine Inhibits the Growth, Migration and Invasion of Gastric Cancer Through Attenuation of WEE1 and PI3K/AKT Signaling via miR-520a-3p.",
+      "authorString": "Zhang N, Xing X, Gu F, Zhou G, Liu X, Li B.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Zhang N",
+            "lastName": "Zhang",
+            "firstName": "Nianliang",
+            "initials": "N",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Anesthesiology, Rizhao People's Hospital, Rizhao 276826, Shandong, People's Republic of China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Xing X",
+            "lastName": "Xing",
+            "firstName": "Xiangji",
+            "initials": "X",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Anesthesiology, Rizhao Women and Children Hospital, Rizhao 276800, Shandong, People's Republic of China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Gu F",
+            "lastName": "Gu",
+            "firstName": "Fengcai",
+            "initials": "F",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Anesthesiology, Rizhao People's Hospital, Rizhao 276826, Shandong, People's Republic of China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Zhou G",
+            "lastName": "Zhou",
+            "firstName": "Gang",
+            "initials": "G",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-4798-5789"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Anesthesiology, Rizhao People's Hospital, Rizhao 276826, Shandong, People's Republic of China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Liu X",
+            "lastName": "Liu",
+            "firstName": "Xianglan",
+            "initials": "X",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "ECG Room, Rizhao People's Hospital, Rizhao 276826, Shandong, People's Republic of China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Li B",
+            "lastName": "Li",
+            "firstName": "Baoqiang",
+            "initials": "B",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Anesthesiology, Rizhao People's Hospital, Rizhao 276826, Shandong, People's Republic of China."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0002-4798-5789"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "supporting_data"
+        ]
+      },
+      "journalInfo": {
+        "volume": "13",
+        "journalIssueId": 2917113,
+        "dateOfPublication": "2020",
+        "monthOfPublication": 0,
+        "yearOfPublication": 2020,
+        "journal": {
+          "medlineAbbreviation": "Onco Targets Ther",
+          "title": "OncoTargets and therapy",
+          "essn": "1178-6930",
+          "issn": "1178-6930",
+          "nlmid": "101514322",
+          "isoabbreviation": "Onco Targets Ther"
+        },
+        "printPublicationDate": "2020-01-01"
+      },
+      "pubYear": "2020",
+      "pageInfo": "5309-5321",
+      "abstractText": "<h4>Background</h4>Metastasis remains one of the greatest challenges involved in treating gastric cancer (GC). Ropivacaine (Rop) is not only a well-documented local anesthetic medicament but also has been reported to exert an antitumor role in cancer development. This study explored the effects of ropivacaine on the growth, migration and invasion of gastric cancer and the underlying mechanisms.<h4>Methods</h4>Cell Counting Kit-8 (CCK8) assay was conducted to test the effect of Rop on the proliferation of AGS and BGC-823 GC cells. Moreover, cell apoptosis, migration and invasion were examined by flow cytometry and transwell assay, respectively. The expression of miR-520a-3p was determined by qRT-PCR. miRNA targeting sites were analyzed using bioinformatics analysis and dual-luciferase reporter assay. Protein levels of WEE1 and PI3K/AKT were detected by Western blot. Furthermore, the tumor-forming experiment of nude mice was used to detect the growth of cells in vivo.<h4>Results</h4>Rop inhibited proliferation but promoted apoptosis of GC cells. Besides, the migration and invasion of GC cells were also inhibited by Rop. Moreover, miR-520a-3p expression was enhanced by Rop, and transfection with miR-520a-3p mimic decreased cell proliferation, migration and invasion. The upregulation of miR-520a-3p was partly contributed to the inhibitory effect of ropivacaine on GC cell lines. Finally, Rop inactivated WEE1 and PI3K/AKT pathway via upregulation of miR-520a-3p.<h4>Conclusion</h4>Our results suggested that Rop decreased growth, migration and invasion of GC cells via regulating miR-520a-3p expression and further inactivated WEE1 and PI3K/AKT signaling pathways.",
+      "affiliation": "Department of Anesthesiology, Rizhao People's Hospital, Rizhao 276826, Shandong, People's Republic of China.",
+      "publicationStatus": "epublish",
+      "language": "eng",
+      "pubModel": "Electronic-eCollection",
+      "pubTypeList": {
+        "pubType": [
+          "research-article",
+          "Journal Article"
+        ]
+      },
+      "keywordList": {
+        "keyword": [
+          "Gastric cancer",
+          "Ropivacaine",
+          "Wee1",
+          "Pi3k/akt",
+          "Mir-520a-3p"
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Unpaywall",
+            "url": "https://www.dovepress.com/getfile.php?fileID=58730"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Unpaywall",
+            "url": "https://www.dovepress.com/getfile.php?fileID=58730"
+          },
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.2147/OTT.S244550"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC7294106"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC7294106?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 29,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "N",
+      "hasLabsLinks": "N",
+      "hasData": "Y",
+      "license": "cc by-nc",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "Y",
+      "tmAccessionTypeList": {
+        "accessionType": [
+          "doi"
+        ]
+      },
+      "dateOfCreation": "2020-07-02",
+      "dateOfRevision": "2023-11-11",
+      "electronicPublicationDate": "2020-06-09",
+      "firstPublicationDate": "2020-06-09",
+      "firstIndexDate": "2020-07-02",
+      "fullTextReceivedDate": "2025-02-03",
+      "hasEvaluations": "N"
+    }
+  ]
+}

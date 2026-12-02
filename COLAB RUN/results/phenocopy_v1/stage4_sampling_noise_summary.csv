@@ -1,0 +1,6 @@
+perturbation,seed_to_seed_cos_t07,t07_vs_greedy_cos
+Pitavastatin (Calcium),0.8496,0.868
+Tucatinib,0.8941,0.9056
+Panobinostat,0.874,0.8986
+KD_XPO1,0.8329,0.893
+KD_MTOR,0.6473,0.6154

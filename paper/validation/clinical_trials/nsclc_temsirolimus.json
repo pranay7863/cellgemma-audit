@@ -1,0 +1,654 @@
+{
+  "totalCount": 27,
+  "studies": [
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT02920450",
+          "briefTitle": "Study of Paclitaxel, Carboplatin, and PF-05212384 in Advanced or Metastatic NSCLC (UF-STO-LUNG-002)"
+        },
+        "statusModule": {
+          "overallStatus": "TERMINATED"
+        },
+        "designModule": {
+          "phases": [
+            "PHASE1",
+            "PHASE2"
+          ]
+        },
+        "armsInterventionsModule": {
+          "armGroups": [
+            {
+              "label": "Treatment Arm (Phase 1b; Gedatolisib Dose Level 1[110 mg])",
+              "type": "EXPERIMENTAL",
+              "interventionNames": [
+                "Drug: Gedatolisib",
+                "Drug: Paclitaxel",
+                "Drug: Carboplatin"
+              ]
+            },
+            {
+              "label": "Treatment Arm (Phase 1b; Gedatolisib Dose Level 2[150 mg])",
+              "type": "EXPERIMENTAL",
+              "interventionNames": [
+                "Drug: Gedatolisib",
+                "Drug: Paclitaxel",
+                "Drug: Carboplatin"
+              ]
+            },
+            {
+              "label": "Treatment Arm (Phase 1b; Gedatolisib Dose Level 3[180 mg])",
+              "type": "EXPERIMENTAL",
+              "interventionNames": [
+                "Drug: Gedatolisib",
+                "Drug: Paclitaxel",
+                "Drug: Carboplatin"
+              ]
+            },
+            {
+              "label": "Treatment Arm (Phase 2; MTD of Gedatolisib from Phase Ib)",
+              "type": "EXPERIMENTAL",
+              "interventionNames": [
+                "Drug: Gedatolisib",
+                "Drug: Paclitaxel",
+                "Drug: Carboplatin"
+              ]
+            }
+          ],
+          "interventions": [
+            {
+              "type": "DRUG",
+              "name": "Gedatolisib",
+              "description": "During the first phase, subjects will be sequentially enrolled to each increasing dose level, beginning with dose level 1 (110 mg) until the first dose limiting toxicity occurs, or safely accrued to dose level 3. PF-05212384 is intravenously infused over a thirty minute period. The dose given in the phase 2 portion will be the MTD determined in the phase Ib portion of the study.\n\nDose Level 1: 110 mg Dose Level 2: 150 mg Dose Level 3: 180 mg",
+              "armGroupLabels": [
+                "Treatment Arm (Phase 1b; Gedatolisib Dose Level 1[110 mg])",
+                "Treatment Arm (Phase 1b; Gedatolisib Dose Level 2[150 mg])",
+                "Treatment Arm (Phase 1b; Gedatolisib Dose Level 3[180 mg])",
+                "Treatment Arm (Phase 2; MTD of Gedatolisib from Phase Ib)"
+              ],
+              "otherNames": [
+                "PF-05212384"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Paclitaxel",
+              "description": "Given as 200 mg/m2 infusion over a three hour period at every twenty-one days; the dose will not adjust as part of the study design.",
+              "armGroupLabels": [
+                "Treatment Arm (Phase 1b; Gedatolisib Dose Level 1[110 mg])",
+                "Treatment Arm (Phase 1b; Gedatolisib Dose Level 2[150 mg])",
+                "Treatment Arm (Phase 1b; Gedatolisib Dose Level 3[180 mg])",
+                "Treatment Arm (Phase 2; MTD of Gedatolisib from Phase Ib)"
+              ],
+              "otherNames": [
+                "Taxol\u00ae",
+                "NSC-673089"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Carboplatin",
+              "description": "The carboplatin dose (mg) = AUC x (CrCl + 25) where AUC = 6 depending on the dose level. carboplatin is intravenously infused over a thirty minute period following paclitaxel administration; the dose will not adjust as part of the study design.",
+              "armGroupLabels": [
+                "Treatment Arm (Phase 1b; Gedatolisib Dose Level 1[110 mg])",
+                "Treatment Arm (Phase 1b; Gedatolisib Dose Level 2[150 mg])",
+                "Treatment Arm (Phase 1b; Gedatolisib Dose Level 3[180 mg])",
+                "Treatment Arm (Phase 2; MTD of Gedatolisib from Phase Ib)"
+              ],
+              "otherNames": [
+                "CBDCA",
+                "NSC-241240"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT00555256",
+          "briefTitle": "A Phase I Study of SUNITINIB and Rapamycin in Advanced Non-Small Cell Lung Cancer (NSCLC)"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED"
+        },
+        "designModule": {
+          "phases": [
+            "PHASE1"
+          ]
+        },
+        "armsInterventionsModule": {
+          "armGroups": [
+            {
+              "label": "1",
+              "type": "EXPERIMENTAL",
+              "description": "Patients will be instructed to take sunitinib and rapamycin every morning for 4 weeks, then to take 2 weeks off. The sunitinib dose will be 25mg in the first cohort and the rapamycin dose will be 2 mg.",
+              "interventionNames": [
+                "Drug: sunitinib and rapamycin (Drug will be held)"
+              ]
+            }
+          ],
+          "interventions": [
+            {
+              "type": "DRUG",
+              "name": "sunitinib and rapamycin (Drug will be held)",
+              "description": "Any toxicity causing a total of 14 days delay of therapy will be considered dose limiting.",
+              "armGroupLabels": [
+                "1"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT01390818",
+          "briefTitle": "Trial of MEK Inhibitor and PI3K/mTOR Inhibitor in Subjects With Locally Advanced or Metastatic Solid Tumors"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED"
+        },
+        "designModule": {
+          "phases": [
+            "PHASE1"
+          ]
+        },
+        "armsInterventionsModule": {
+          "armGroups": [
+            {
+              "label": "MSC1936369B and SAR245409 once daily",
+              "type": "EXPERIMENTAL",
+              "interventionNames": [
+                "Drug: MSC1936369B (pimasertib)",
+                "Drug: SAR245409 (PI3K and mTOR inhibitor)"
+              ]
+            },
+            {
+              "label": "MSC1936369B and SAR245409 twice daily",
+              "type": "EXPERIMENTAL",
+              "interventionNames": [
+                "Drug: MSC1936369B (pimasertib)",
+                "Drug: SAR245409 (PI3K and mTOR inhibitor)"
+              ]
+            }
+          ],
+          "interventions": [
+            {
+              "type": "DRUG",
+              "name": "MSC1936369B (pimasertib)",
+              "description": "MSC1936369B (pimasertib) single dose capsule was administered at dose of 15 milligram (mg), 30 mg, 60 mg, 90 mg orally in successive 21-day cycles.Dose escalation was proceeded until Maximum Tolerated Dose (MTD) was reached. Once the MTD was reached, enrollment began in four disease-specific expansion cohorts at either the MTD or a lower dose recommended by the Safety Monitoring Committee. The four expansion cohorts enrolled subjects with Breast Cancer, Non-Small Cell Lung Cancer (NSCLC), Melanoma, and Colorectal Cancer.",
+              "armGroupLabels": [
+                "MSC1936369B and SAR245409 once daily"
+              ],
+              "otherNames": [
+                "Pimasertib"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "SAR245409 (PI3K and mTOR inhibitor)",
+              "description": "SAR245409 (PI3K and mTOR inhibitor) capsule was administered orally at a dose of 30 mg, 50 mg, 70 mg and 90 mg in successive 21-day cycles. Dose escalation was proceeded until MTD was reached. Once the MTD was reached, enrollment began in four disease-specific expansion cohorts at either the MTD or a lower dose recommended by the Safety Monitoring Committee. The four expansion cohort enrolled subjects with Breast Cancer, NSCLC, Melanoma, and Colorectal Cancer.",
+              "armGroupLabels": [
+                "MSC1936369B and SAR245409 once daily"
+              ],
+              "otherNames": [
+                "PI3K and mTOR inhibitor"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "MSC1936369B (pimasertib)",
+              "description": "MSC1936369B (pimasertib) capsule was administered twice daily orally at a dose of 60 mg and 45 mg in successive 21-day cycles. Dose escalation proceeded until MTD was reached. The maximum tolerated dose of MSC1936369B (pimasertib) was combined with a lower dose of SAR245409 (PI3K and mTOR inhibitor).",
+              "armGroupLabels": [
+                "MSC1936369B and SAR245409 twice daily"
+              ],
+              "otherNames": [
+                "pimasertib"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "SAR245409 (PI3K and mTOR inhibitor)",
+              "description": "SAR245409 (PI3K and mTOR inhibitor) was administered twice daily orally at a dose of 30 mg and 50 mg in successive 21-day cycles. Dose escalation proceeded until MTD was reached. The maximum tolerated dose of SAR245409 (PI3K and mTOR inhibitor) was combined with a lower dose of MSC1936369B (pimasertib).",
+              "armGroupLabels": [
+                "MSC1936369B and SAR245409 twice daily"
+              ],
+              "otherNames": [
+                "PI3K and mTOR inhibitor"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT00993499",
+          "briefTitle": "Trial of Continuous Once Daily Oral Treatment Using BIBW 2992 (Afatinib) Plus Sirolimus (Rapamune\u00ae) in Patients With Non-small Cell Lung Cancer Harbouring an EGFR Mutation and/or Disease Progression Following Prior Erlotinib or Gefitinib"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED"
+        },
+        "designModule": {
+          "phases": [
+            "PHASE1"
+          ]
+        },
+        "armsInterventionsModule": {
+          "armGroups": [
+            {
+              "label": "BIBW 2992 + Sirolimus",
+              "type": "EXPERIMENTAL",
+              "description": "Dose escalation of the combination BIBW 2992 plus Sirolimus.",
+              "interventionNames": [
+                "Drug: BIBW 2992",
+                "Drug: Sirolimus (rapamycin)"
+              ]
+            }
+          ],
+          "interventions": [
+            {
+              "type": "DRUG",
+              "name": "BIBW 2992",
+              "description": "Dose escalation (19-40 patients): low or high dose oral + 12 addit. pat. at MTD, until progression or undue AEs",
+              "armGroupLabels": [
+                "BIBW 2992 + Sirolimus"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Sirolimus (rapamycin)",
+              "description": "Dose escalation (19-40 patients): several dose levels + 12 addit. pat. at MTD until progression or undue AEs.",
+              "armGroupLabels": [
+                "BIBW 2992 + Sirolimus"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT01827267",
+          "briefTitle": "Neratinib With and Without Temsirolimus for Patients With HER2 Activating Mutations in Non-Small Cell Lung Cancer"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED"
+        },
+        "designModule": {
+          "phases": [
+            "PHASE2"
+          ]
+        },
+        "armsInterventionsModule": {
+          "armGroups": [
+            {
+              "label": "neratinib monotherapy",
+              "type": "EXPERIMENTAL",
+              "description": "240 mg once daily with food, continuously in 21 day cycles",
+              "interventionNames": [
+                "Drug: neratinib"
+              ]
+            },
+            {
+              "label": "neratinib plus temsirolimus",
+              "type": "EXPERIMENTAL",
+              "description": "240 mg neratinib plus 8 mg temsirolimus IV with optional dose escalation to 15 mg temsirolimus",
+              "interventionNames": [
+                "Drug: neratinib",
+                "Drug: temsirolimus"
+              ]
+            }
+          ],
+          "interventions": [
+            {
+              "type": "DRUG",
+              "name": "neratinib",
+              "armGroupLabels": [
+                "neratinib monotherapy",
+                "neratinib plus temsirolimus"
+              ],
+              "otherNames": [
+                "Nerlynx"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "temsirolimus",
+              "armGroupLabels": [
+                "neratinib plus temsirolimus"
+              ],
+              "otherNames": [
+                "Torisel"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT00659568",
+          "briefTitle": "Metformin and Temsirolimus in Treating Patients With Metastatic or Unresectable Solid Tumor or Lymphoma"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED"
+        },
+        "designModule": {
+          "phases": [
+            "PHASE1"
+          ]
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "type": "DRUG",
+              "name": "metformin hydrochloride"
+            },
+            {
+              "type": "DRUG",
+              "name": "temsirolimus"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT02126527",
+          "briefTitle": "Auranofin and Sirolimus in Treating Patients With Advanced Solid Tumors or Recurrent Non-Small Cell Lung Cancer"
+        },
+        "statusModule": {
+          "overallStatus": "WITHDRAWN"
+        },
+        "designModule": {
+          "phases": [
+            "PHASE1"
+          ]
+        },
+        "armsInterventionsModule": {
+          "armGroups": [
+            {
+              "label": "Treatment (auranofin and sirolimus)",
+              "type": "EXPERIMENTAL",
+              "description": "Patients receive auranofin PO QD and sirolimus PO QD on days 1-28. Courses repeat every 28 days in the absence of disease progression or unacceptable toxicity.",
+              "interventionNames": [
+                "Drug: auranofin",
+                "Drug: sirolimus",
+                "Other: laboratory biomarker analysis",
+                "Other: pharmacological study"
+              ]
+            }
+          ],
+          "interventions": [
+            {
+              "type": "DRUG",
+              "name": "auranofin",
+              "description": "Given PO",
+              "armGroupLabels": [
+                "Treatment (auranofin and sirolimus)"
+              ],
+              "otherNames": [
+                "Ridaura"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "sirolimus",
+              "description": "Given PO",
+              "armGroupLabels": [
+                "Treatment (auranofin and sirolimus)"
+              ],
+              "otherNames": [
+                "AY 22989",
+                "Rapamune",
+                "rapamycin",
+                "SLM"
+              ]
+            },
+            {
+              "type": "OTHER",
+              "name": "laboratory biomarker analysis",
+              "description": "Correlative studies",
+              "armGroupLabels": [
+                "Treatment (auranofin and sirolimus)"
+              ]
+            },
+            {
+              "type": "OTHER",
+              "name": "pharmacological study",
+              "description": "Correlative studies",
+              "armGroupLabels": [
+                "Treatment (auranofin and sirolimus)"
+              ],
+              "otherNames": [
+                "pharmacological studies"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT01737502",
+          "briefTitle": "Sirolimus and Auranofin in Treating Patients With Advanced or Recurrent Non-Small Cell Lung Cancer or Small Cell Lung Cancer"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED"
+        },
+        "designModule": {
+          "phases": [
+            "PHASE1",
+            "PHASE2"
+          ]
+        },
+        "armsInterventionsModule": {
+          "armGroups": [
+            {
+              "label": "Treatment (auranofin and sirolimus)",
+              "type": "EXPERIMENTAL",
+              "description": "Patients receive auranofin PO on days 1-28 and sirolimus PO on days 1-28 (days 8-28 of course 1). Courses repeat every 28 days in the absence of disease progression or unacceptable toxicity.",
+              "interventionNames": [
+                "Drug: Auranofin",
+                "Drug: Sirolimus",
+                "Other: Laboratory Biomarker Analysis",
+                "Other: Pharmacological Study"
+              ]
+            }
+          ],
+          "interventions": [
+            {
+              "type": "DRUG",
+              "name": "Auranofin",
+              "description": "Given PO",
+              "armGroupLabels": [
+                "Treatment (auranofin and sirolimus)"
+              ],
+              "otherNames": [
+                "Ridaura"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Sirolimus",
+              "description": "Given PO",
+              "armGroupLabels": [
+                "Treatment (auranofin and sirolimus)"
+              ],
+              "otherNames": [
+                "AY 22989",
+                "RAPA",
+                "SILA 9268A",
+                "WY-090217"
+              ]
+            },
+            {
+              "type": "OTHER",
+              "name": "Laboratory Biomarker Analysis",
+              "description": "Correlative studies",
+              "armGroupLabels": [
+                "Treatment (auranofin and sirolimus)"
+              ]
+            },
+            {
+              "type": "OTHER",
+              "name": "Pharmacological Study",
+              "description": "Correlative studies",
+              "armGroupLabels": [
+                "Treatment (auranofin and sirolimus)"
+              ],
+              "otherNames": [
+                "pharmacological studies"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT04348292",
+          "briefTitle": "Sirolimus and Durvalumab for the Treatment of Stage I-IIIA Non-small Cell Lung Cancer"
+        },
+        "statusModule": {
+          "overallStatus": "TERMINATED"
+        },
+        "designModule": {
+          "phases": [
+            "PHASE1"
+          ]
+        },
+        "armsInterventionsModule": {
+          "armGroups": [
+            {
+              "label": "Treatment (sirolimus, durvalumab)",
+              "type": "EXPERIMENTAL",
+              "description": "Patients receive sirolimus PO QD on days 1-21 in the absence of disease progression or unacceptable toxicity. Starting on day 22, patients receive durvalumab IV over 1 hour. Treatment with durvalumab repeats every 21 days for up to 2 cycles in the absence of disease progression or unacceptable toxicity. Within a 2-3 week period after the second dose of durvalumab, but not earlier than two weeks after the administration of durvalumab, patients undergo standard of care surgery.",
+              "interventionNames": [
+                "Drug: Durvalumab",
+                "Drug: Sirolimus"
+              ]
+            }
+          ],
+          "interventions": [
+            {
+              "type": "DRUG",
+              "name": "Durvalumab",
+              "description": "Given IV",
+              "armGroupLabels": [
+                "Treatment (sirolimus, durvalumab)"
+              ],
+              "otherNames": [
+                "Imfinzi",
+                "Immunoglobulin G1, Anti-(Human Protein B7-H1) (Human Monoclonal MEDI4736 Heavy Chain), Disulfide with Human Monoclonal MEDI4736 Kappa-chain, Dimer",
+                "MEDI-4736",
+                "MEDI4736"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Sirolimus",
+              "description": "Given PO",
+              "armGroupLabels": [
+                "Treatment (sirolimus, durvalumab)"
+              ],
+              "otherNames": [
+                "AY 22989",
+                "RAPA",
+                "Rapamune",
+                "Rapamycin",
+                "SILA 9268A",
+                "WY-090217"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT05627960",
+          "briefTitle": "First in Human Phase 1 Study of AG01 Anti-Progranulin/GP88 Antibody in Advanced Solid Tumor Malignancies"
+        },
+        "statusModule": {
+          "overallStatus": "UNKNOWN"
+        },
+        "designModule": {
+          "phases": [
+            "PHASE1"
+          ]
+        },
+        "armsInterventionsModule": {
+          "armGroups": [
+            {
+              "label": "AG-01 treated group phase 1A",
+              "type": "EXPERIMENTAL",
+              "description": "For dose escalation, subjects will be treated with increasing doses of AG01 from 1 mg/kg to 8 mg/kg. The duration of each treatment cycle is 28 days with two infusions of AG01 every 14 days.",
+              "interventionNames": [
+                "Drug: AG-01 Compound"
+              ]
+            },
+            {
+              "label": "AG-01 1B triple negative breast cancer treated group",
+              "type": "EXPERIMENTAL",
+              "description": "TNBC is defined as ER and/or PR \\< 1% by IHC, HER2 \\<3+ by IHC and/or FISH negative, subjects must have received 1 or more standard of care (SOC) therapies for metastatic TNBC.\n\nIf PD(L)1-positive, must have received a combination of chemotherapy and a PD (L)-1 agent (Pembrolizumab), unless not a candidate for these therapies If gBRCA 1 or 2 mutation is present, must have received SOC therapies including a PARPi, unless not a candidate for these therapies.\n\nSacituzumab Govitecan ADC is FDA approved for treatment of advanced TNBC, prior exposure to this therapy does not preclude eligibility in the current study.",
+              "interventionNames": [
+                "Drug: AG-01 Compound"
+              ]
+            },
+            {
+              "label": "AG-01 1B Hormone-resistant breast cancer",
+              "type": "EXPERIMENTAL",
+              "description": "Hormone-resistant breast cancer is defined as, ER and/or PR \\>1%, HER2 \\<3+ by IHC and/or FISH negative, received 1 or more hormonal (HT) therapies or HT/CD4/6 kinase inhibitor or HT/MTOR inhibitor for treatment of metastatic breast cancer. If the tumor has known PIK3CA mutation, HT/Alpelisib combination should be considered unless not a candidate for this therapy.",
+              "interventionNames": [
+                "Drug: AG-01 Compound"
+              ]
+            },
+            {
+              "label": "AG-01 1B NSCLC",
+              "type": "EXPERIMENTAL",
+              "description": "Subjects with metastatic/recurrent NSCLCA failed 2 or more SOC therapies, including platinum-based chemotherapy and an anti-PD (L) -1 agent (sequentially or consecutively), Subjects with sensitizing mutations/alterations/rearrangements are eligible if received 1 or more SOC agent/s targeting these mutations unless not a candidate for these therapies.",
+              "interventionNames": [
+                "Drug: AG-01 Compound"
+              ]
+            },
+            {
+              "label": "AG-01-1B mesothelioma",
+              "type": "EXPERIMENTAL",
+              "description": "Subjects with mesothelioma who received at least 1 SOC therapy for metastatic/recurrent mesothelioma per NCCN guidelines or not a candidate for SOC therapy.",
+              "interventionNames": [
+                "Drug: AG-01 Compound"
+              ]
+            }
+          ],
+          "interventions": [
+            {
+              "type": "DRUG",
+              "name": "AG-01 Compound",
+              "description": "Phase 1A dose escalation study: enrolled subjects with advanced solid tumors will receive AG-01 compound at various doses.\n\nPhase 1B patients will be treated with AG-01 at the RP2D.",
+              "armGroupLabels": [
+                "AG-01 1B Hormone-resistant breast cancer",
+                "AG-01 1B NSCLC",
+                "AG-01 1B triple negative breast cancer treated group",
+                "AG-01 treated group phase 1A",
+                "AG-01-1B mesothelioma"
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "nextPageToken": "ZVNj7o2Elu8o3lp9CNCxqbWtmpOQJJxuYfKi1fMZkA"
+}

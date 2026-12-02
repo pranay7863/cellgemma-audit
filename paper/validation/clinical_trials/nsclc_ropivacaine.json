@@ -1,0 +1,67 @@
+{
+  "totalCount": 1,
+  "studies": [
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT05172739",
+          "briefTitle": "Opioid Free Anaesthesia-Analgesia Strategy on Surgical Stress and Immunomodulation in Elective VATS-Lobectomy for NSCLC"
+        },
+        "statusModule": {
+          "overallStatus": "UNKNOWN"
+        },
+        "designModule": {
+          "phases": [
+            "PHASE4"
+          ]
+        },
+        "armsInterventionsModule": {
+          "armGroups": [
+            {
+              "label": "Opioid-Based Anaesthesia Analgesia",
+              "type": "ACTIVE_COMPARATOR",
+              "description": "Premedication: IM Midazolam 0.05-0.07mg/kg. Anesthesia induction: Midazolam 0.03mg/kg, Propofol 2-3mg/kg, Fentanyl 1-2mcg/kg and Cisatracurium 0.2mg/kg or alternatively Rocuronium 0.6-1.2mg/ kg. Anesthesia maintenance: Desflurane set at approximately 1 MAC, Morphine 0.1-0.12mg/kg, Fentanyl 1-2mcg/kg during induction and 50-100mcg prn, Paracetamol 1g +/- Dexketoprofen trometamol 50mg, along with Ondansetron 4mg or Droperidol 0.625mg. Wound infiltration: Ropivacaine 75-150mg. Surgical ward: PCA pump with Morphine for the first 3 postoperative days. Additional postoperative analgesia: Paracetamol 1g 1x3 +/- Dexketoprofen trometamol 50mg 1x2. Rescue therapy only: Tramadol 50-100mg.",
+              "interventionNames": [
+                "Drug: Opioid-Based Anesthesia-Analgesia Strategy"
+              ]
+            },
+            {
+              "label": "Opioid-Free Anesthesia Analgesia",
+              "type": "ACTIVE_COMPARATOR",
+              "description": "Premedication: Pregabalin 150mg 1x2, IM Midazolam 0.05-0.07mg/kg. Anesthesia induction: Midazolam 0.03mg/kg, Dexmedetomidine 0.5-1mcg/kg, Lidocaine 1mg/kg, Propofol 2-3mg/kg, Ketamine 1-1.5mg/kg, Hyoscine 10mg, Cisatracurium 0.2mg/ kg or alternatively Rocuronium 0.6-1.2mg/kg, Magnesium sulphate 2.5-5g and Dexamethasone 8-16mg. Anesthesia maintenance: Desflurane set at \\~1 MAC, Dexmedetomidine 0.5-1.2mcg/kg/h, Lidocaine 0.5-1mg/kg/h, Ketamine 0.3-0.5mg/kg prn, Paracetamol 1g +/- Dexketoprofen trometamol 50mg, and Ondansetron 4mg or Droperidol 0.625mg. Wound infiltration: Ropivacaine 75-150mg. Surgical ward: PCA pump with Ketamine, Lidocaine, Clonidine, Droperidol and Midazolam for the first 3 postoperative days. Additionally, Pregabalin 50mg per os 1x1 and 25mg 1x1, Paracetamol 1g 1x3 +/- Dexketoprofen trometamol 50mg 1x2. Rescue therapy only: Tramadol 50-100mg.",
+              "interventionNames": [
+                "Drug: Opioid-free Anesthesia-Analgesia Strategy"
+              ]
+            }
+          ],
+          "interventions": [
+            {
+              "type": "DRUG",
+              "name": "Opioid-Based Anesthesia-Analgesia Strategy",
+              "description": "A perioperative Opioid-Based multimodal Anesthesia- Analgesia strategy will be implemented that incorporates the following pharmacological agents:\n\nPremedication: Midazolam, Anaesthesia induction \\& maintenance: Midazolam, Propofol, Fentanyl, Cisatracurium or alternatively Rocuronium, Desflurane, Morphine, Paracetamol, Dexketoprofen trometamol, Ondansetron or Droperidol, Ropivacaine Surgical ward: Morphine, Paracetamol, Dexketoprofen trometamol Rescue therapy only: Tramadol",
+              "armGroupLabels": [
+                "Opioid-Based Anaesthesia Analgesia"
+              ],
+              "otherNames": [
+                "Opioid-Based Anesthesia",
+                "OBA-A"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Opioid-free Anesthesia-Analgesia Strategy",
+              "description": "A perioperative Opioid-Based multimodal Anesthesia- Analgesia strategy will be implemented that incorporates the following pharmacological agents:\n\nPremedication: Pregabalin, Midazolam, Anesthesia induction \\& maintenance: Midazolam, Dexmedetomidine, Lidocaine, Propofol, Ketamine, Hyoscine, Cisatracurium or alternatively Rocuronium, Magnesium sulphate, Dexamethasone, Desflurane, Paracetamol, Dexketoprofen trometamol, Ondansetron or Droperidol, Ropivacaine, Surgical ward: Ketamine, Lidocaine, Clonidine, Droperidol and Midazolam, Pregabalin, Paracetamol, Dexketoprofen trometamol Rescue therapy only: Tramadol",
+              "armGroupLabels": [
+                "Opioid-Free Anesthesia Analgesia"
+              ],
+              "otherNames": [
+                "Opioid-Free Anesthesia",
+                "OFA-A"
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

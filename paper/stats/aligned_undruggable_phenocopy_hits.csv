@@ -1,0 +1,161 @@
+target,category,rank,drug,moa_fine,targets,aligned_cos
+KD_KRAS,undruggable_single,1,Diphenhydramine,unclear,HRH1,0.8431
+KD_KRAS,undruggable_single,2,Rosiglitazone,unclear,PPARG;TRPC5;TRPM3,0.8224
+KD_KRAS,undruggable_single,3,Trifluridine,DNA synthesis/repair inhibitor,,0.8113
+KD_KRAS,undruggable_single,4,Penfluridol,unclear,DRD2,0.8077
+KD_KRAS,undruggable_single,5,Norepinephrine (hydrochloride),Adrenoceptor agonist,ADRA1A;ADRA1B;ADRA1D;ADRA2A;ADRA2B;ADRA2C;ADRB1,0.7932
+KD_KRAS,undruggable_single,6,Vortioxetine,unclear,HTR3A;HTR7;SLC6A4,0.7891
+KD_KRAS,undruggable_single,7,Idoxuridine,DNA synthesis/repair inhibitor,,0.7817
+KD_KRAS,undruggable_single,8,Niclosamide (olamine),unclear,STAT3,0.777
+KD_KRAS,undruggable_single,9,L-Eflornithine (monohydrochloride),unclear,ODC1,0.7702
+KD_KRAS,undruggable_single,10,Decitabine,DNA methyltransferase inhibitor,DNMT1;DNMT3A;DNMT3B,0.7517
+KD_MYC,undruggable_single,1,Pentamidine (isethionate),unclear,PRLR,0.8314
+KD_MYC,undruggable_single,2,5-Azacytidine,DNA methyltransferase inhibitor,DNMT1,0.7852
+KD_MYC,undruggable_single,3,Rapamycin,MTOR inhibitor,FKBP1A;MTOR,0.7639
+KD_MYC,undruggable_single,4,Megestrol,unclear,,0.7152
+KD_MYC,undruggable_single,5,Carbamazepine,HDAC inhibitor,,0.703
+KD_MYC,undruggable_single,6,Everolimus,MTOR inhibitor,FKBP1A;MTOR,0.6844
+KD_MYC,undruggable_single,7,Norepinephrine (hydrochloride),Adrenoceptor agonist,ADRA1A;ADRA1B;ADRA1D;ADRA2A;ADRA2B;ADRA2C;ADRB1,0.6707
+KD_MYC,undruggable_single,8,Delamanid,unclear,,0.6594
+KD_MYC,undruggable_single,9,Mitoxantrone (dihydrochloride),DNA synthesis/repair inhibitor,PRKCA;TOP2A;TOP2B,0.6533
+KD_MYC,undruggable_single,10,Fusidic acid,unclear,,0.6454
+KD_NFE2L2,undruggable_single,1,Futibatinib,Other TK inhibitor,FGFR1;FGFR2;FGFR3;FGFR4,0.5386
+KD_NFE2L2,undruggable_single,2,Flutamide,Androgen receptor antagonist,AR,0.528
+KD_NFE2L2,undruggable_single,3,Tranilast,unclear,EGR1;PLA2G2A,0.4759
+KD_NFE2L2,undruggable_single,4,Betamethasone dipropionate,Glucocorticoid receptor agonist,NR3C1,0.4672
+KD_NFE2L2,undruggable_single,5,Lidocaine (hydrochloride),unclear,MAP2K1;MAPK1;NFKB1,0.4459
+KD_NFE2L2,undruggable_single,6,Allantoin,unclear,,0.4348
+KD_NFE2L2,undruggable_single,7,Hydroxyurea,DNA synthesis/repair inhibitor,RRM1;RRM2,0.4223
+KD_NFE2L2,undruggable_single,8,Adagrasib,RAS inhibitor,KRAS,0.3978
+KD_NFE2L2,undruggable_single,9,Cyclosporin A,unclear,PPP3CA;PPP3CB;PPP3CC,0.396
+KD_NFE2L2,undruggable_single,10,Cysteamine (hydrochloride),unclear,,0.3901
+KD_SMARCA2,undruggable_single,1,Panobinostat,HDAC inhibitor,HDAC1;HDAC10;HDAC11;HDAC2;HDAC3;HDAC6;HDAC8,0.5637
+KD_SMARCA2,undruggable_single,2,Lidocaine (hydrochloride),unclear,MAP2K1;MAPK1;NFKB1,0.4798
+KD_SMARCA2,undruggable_single,3,Mebendazole,Microtubule inhibitor,TUBA1A;TUBA1B;TUBA1C;TUBB;TUBB1;TUBB2A;TUBB3;TUBB4A;TUBB4B;TUBB6,0.4796
+KD_SMARCA2,undruggable_single,4,vincristine,Microtubule inhibitor,,0.4749
+KD_SMARCA2,undruggable_single,5,Vinblastine (sulfate),Microtubule inhibitor,,0.4678
+KD_SMARCA2,undruggable_single,6,Erythromycin,unclear,,0.4644
+KD_SMARCA2,undruggable_single,7,Posaconazole,unclear,,0.4353
+KD_SMARCA2,undruggable_single,8,Procainamide (hydrochloride),DNA methyltransferase inhibitor,DNMT1,0.4258
+KD_SMARCA2,undruggable_single,9,Belinostat,HDAC inhibitor,HDAC6,0.4238
+KD_SMARCA2,undruggable_single,10,Clopidogrel,unclear,P2RY12,0.4148
+KD_YAP1,undruggable_single,1,Flutamide,Androgen receptor antagonist,AR,0.6362
+KD_YAP1,undruggable_single,2,Clonidine (hydrochloride),Adrenoceptor agonist,ADRA2A;ADRA2B;ADRA2C,0.4722
+KD_YAP1,undruggable_single,3,Fingolimod (hydrochloride),unclear,PAK1,0.4671
+KD_YAP1,undruggable_single,4,Sunitinib,Multi-TK inhibitor,KDR;PDGFRB,0.4597
+KD_YAP1,undruggable_single,5,Allantoin,unclear,,0.4586
+KD_YAP1,undruggable_single,6,Cyclosporin A,unclear,PPP3CA;PPP3CB;PPP3CC,0.4484
+KD_YAP1,undruggable_single,7,Fedratinib (hydrochloride hydrate),JAK/STAT inhibitor,FLT3;JAK2;RET,0.4384
+KD_YAP1,undruggable_single,8,Betamethasone dipropionate,Glucocorticoid receptor agonist,NR3C1,0.4307
+KD_YAP1,undruggable_single,9,Dexmedetomidine,Adrenoceptor agonist,ADRA2A;ADRA2B;ADRA2C,0.4213
+KD_YAP1,undruggable_single,10,Azithromycin (hydrate),unclear,,0.4167
+KD_WWTR1,undruggable_single,1,Adenosine,unclear,ADORA1;ADORA2A;ADORA2B;ADORA3,0.7462
+KD_WWTR1,undruggable_single,2,5-Azacytidine,DNA methyltransferase inhibitor,DNMT1,0.7085
+KD_WWTR1,undruggable_single,3,Delamanid,unclear,,0.7075
+KD_WWTR1,undruggable_single,4,Pentamidine (isethionate),unclear,PRLR,0.6866
+KD_WWTR1,undruggable_single,5,Ivabradine (hydrochloride),unclear,HCN4,0.6789
+KD_WWTR1,undruggable_single,6,Fostamatinib (disodium hexahydrate),Other TK inhibitor,FLT3;LCK;LYN;SYK,0.5881
+KD_WWTR1,undruggable_single,7,Hexylresorcinol,unclear,,0.5486
+KD_WWTR1,undruggable_single,8,Orlistat,unclear,,0.545
+KD_WWTR1,undruggable_single,9,Lipoic acid,unclear,,0.5387
+KD_WWTR1,undruggable_single,10,Rapamycin,MTOR inhibitor,FKBP1A;MTOR,0.5337
+KD_TEAD1,undruggable_single,1,Pentamidine (isethionate),unclear,PRLR,0.8007
+KD_TEAD1,undruggable_single,2,Megestrol,unclear,,0.7987
+KD_TEAD1,undruggable_single,3,Carbamazepine,HDAC inhibitor,,0.788
+KD_TEAD1,undruggable_single,4,Rapamycin,MTOR inhibitor,FKBP1A;MTOR,0.7532
+KD_TEAD1,undruggable_single,5,Perindopril (erbumine),unclear,ACE;STAT3,0.7449
+KD_TEAD1,undruggable_single,6,5-Azacytidine,DNA methyltransferase inhibitor,DNMT1,0.7425
+KD_TEAD1,undruggable_single,7,Medroxyprogesterone acetate,unclear,PGR,0.7397
+KD_TEAD1,undruggable_single,8,Niclosamide (olamine),unclear,STAT3,0.7354
+KD_TEAD1,undruggable_single,9,Temsirolimus,MTOR inhibitor,MTOR,0.7335
+KD_TEAD1,undruggable_single,10,Norepinephrine (hydrochloride),Adrenoceptor agonist,ADRA1A;ADRA1B;ADRA1D;ADRA2A;ADRA2B;ADRA2C;ADRB1,0.7185
+KD_STAT3,undruggable_single,1,Pentamidine (isethionate),unclear,PRLR,0.7984
+KD_STAT3,undruggable_single,2,Megestrol,unclear,,0.7982
+KD_STAT3,undruggable_single,3,Carbamazepine,HDAC inhibitor,,0.7781
+KD_STAT3,undruggable_single,4,Rapamycin,MTOR inhibitor,FKBP1A;MTOR,0.7719
+KD_STAT3,undruggable_single,5,Temsirolimus,MTOR inhibitor,MTOR,0.7416
+KD_STAT3,undruggable_single,6,5-Azacytidine,DNA methyltransferase inhibitor,DNMT1,0.7397
+KD_STAT3,undruggable_single,7,Medroxyprogesterone acetate,unclear,PGR,0.7367
+KD_STAT3,undruggable_single,8,Perindopril (erbumine),unclear,ACE;STAT3,0.7219
+KD_STAT3,undruggable_single,9,Everolimus,MTOR inhibitor,FKBP1A;MTOR,0.7213
+KD_STAT3,undruggable_single,10,Mitoxantrone (dihydrochloride),DNA synthesis/repair inhibitor,PRKCA;TOP2A;TOP2B,0.7081
+KD_CTNNB1,undruggable_single,1,Dabrafenib,RAF inhibitor,BRAF;RAF1,0.8752
+KD_CTNNB1,undruggable_single,2,Ponatinib,Multi-TK inhibitor,ABL1;FGFR1;KDR;KIT;PDGFRA;SRC,0.8597
+KD_CTNNB1,undruggable_single,3,Pemigatinib,Other TK inhibitor,FGFR1;FGFR2;FGFR3;FGFR4,0.8568
+KD_CTNNB1,undruggable_single,4,Entrectinib,Other TK inhibitor,ALK;NTRK1;NTRK2;NTRK3;ROS1,0.8564
+KD_CTNNB1,undruggable_single,5,Apalutamide,Androgen receptor antagonist,AR,0.8553
+KD_CTNNB1,undruggable_single,6,Ritonavir,unclear,,0.8484
+KD_CTNNB1,undruggable_single,7,Pimozide,unclear,DRD2;DRD3,0.8161
+KD_CTNNB1,undruggable_single,8,Tucatinib,EGFR/ERBB inhibitor,ERBB2,0.8127
+KD_CTNNB1,undruggable_single,9,Goserelin (acetate),unclear,GNRHR,0.8054
+KD_CTNNB1,undruggable_single,10,Regorafenib,Multi-TK inhibitor,BRAF;FLT1;FLT4;KDR;KIT;PDGFRB;RAF1;RET;TEK,0.7986
+KD_PTPN11,undruggable_single,1,Pentamidine (isethionate),unclear,PRLR,0.8228
+KD_PTPN11,undruggable_single,2,Norepinephrine (hydrochloride),Adrenoceptor agonist,ADRA1A;ADRA1B;ADRA1D;ADRA2A;ADRA2B;ADRA2C;ADRB1,0.8148
+KD_PTPN11,undruggable_single,3,Niclosamide (olamine),unclear,STAT3,0.8121
+KD_PTPN11,undruggable_single,4,Perindopril (erbumine),unclear,ACE;STAT3,0.7841
+KD_PTPN11,undruggable_single,5,Carbamazepine,HDAC inhibitor,,0.771
+KD_PTPN11,undruggable_single,6,5-Azacytidine,DNA methyltransferase inhibitor,DNMT1,0.7627
+KD_PTPN11,undruggable_single,7,Diphenhydramine,unclear,HRH1,0.7493
+KD_PTPN11,undruggable_single,8,Penfluridol,unclear,DRD2,0.7409
+KD_PTPN11,undruggable_single,9,Dimethyl fumarate,unclear,NFE2L2,0.7376
+KD_PTPN11,undruggable_single,10,Megestrol,unclear,,0.7333
+KD_EZH2,undruggable_single,1,Tofacitinib,JAK/STAT inhibitor,JAK1;JAK2;JAK3,0.8532
+KD_EZH2,undruggable_single,2,Tucidinostat,HDAC inhibitor,HDAC1;HDAC10;HDAC11;HDAC2;HDAC3;HDAC8,0.8301
+KD_EZH2,undruggable_single,3,Omeprazole,unclear,,0.8261
+KD_EZH2,undruggable_single,4,Apalutamide,Androgen receptor antagonist,AR,0.8064
+KD_EZH2,undruggable_single,5,Tucatinib,EGFR/ERBB inhibitor,ERBB2,0.8044
+KD_EZH2,undruggable_single,6,Ponatinib,Multi-TK inhibitor,ABL1;FGFR1;KDR;KIT;PDGFRA;SRC,0.7923
+KD_EZH2,undruggable_single,7,Voriconazole,unclear,,0.7917
+KD_EZH2,undruggable_single,8,Ritonavir,unclear,,0.701
+KD_EZH2,undruggable_single,9,Entrectinib,Other TK inhibitor,ALK;NTRK1;NTRK2;NTRK3;ROS1,0.6913
+KD_EZH2,undruggable_single,10,5-Fluorouracil,DNA synthesis/repair inhibitor,TYMS,0.6889
+KD_BRD4,undruggable_single,1,Tofacitinib,JAK/STAT inhibitor,JAK1;JAK2;JAK3,0.7855
+KD_BRD4,undruggable_single,2,Posaconazole,unclear,,0.7808
+KD_BRD4,undruggable_single,3,Tucidinostat,HDAC inhibitor,HDAC1;HDAC10;HDAC11;HDAC2;HDAC3;HDAC8,0.7621
+KD_BRD4,undruggable_single,4,Omeprazole,unclear,,0.7366
+KD_BRD4,undruggable_single,5,vincristine,Microtubule inhibitor,,0.7308
+KD_BRD4,undruggable_single,6,Tucatinib,EGFR/ERBB inhibitor,ERBB2,0.7119
+KD_BRD4,undruggable_single,7,Dexamethasone,Glucocorticoid receptor agonist,NR3C1,0.6994
+KD_BRD4,undruggable_single,8,Apalutamide,Androgen receptor antagonist,AR,0.6931
+KD_BRD4,undruggable_single,9,Panobinostat,HDAC inhibitor,HDAC1;HDAC10;HDAC11;HDAC2;HDAC3;HDAC6;HDAC8,0.6814
+KD_BRD4,undruggable_single,10,Voriconazole,unclear,,0.6772
+KD_KRAS_PTPN11,undruggable_dual,1,Diphenhydramine,unclear,HRH1,0.8426
+KD_KRAS_PTPN11,undruggable_dual,2,Norepinephrine (hydrochloride),Adrenoceptor agonist,ADRA1A;ADRA1B;ADRA1D;ADRA2A;ADRA2B;ADRA2C;ADRB1,0.8334
+KD_KRAS_PTPN11,undruggable_dual,3,Niclosamide (olamine),unclear,STAT3,0.8263
+KD_KRAS_PTPN11,undruggable_dual,4,Rosiglitazone,unclear,PPARG;TRPC5;TRPM3,0.8118
+KD_KRAS_PTPN11,undruggable_dual,5,Penfluridol,unclear,DRD2,0.8075
+KD_KRAS_PTPN11,undruggable_dual,6,Trifluridine,DNA synthesis/repair inhibitor,,0.8049
+KD_KRAS_PTPN11,undruggable_dual,7,Idoxuridine,DNA synthesis/repair inhibitor,,0.7905
+KD_KRAS_PTPN11,undruggable_dual,8,Vortioxetine,unclear,HTR3A;HTR7;SLC6A4,0.7887
+KD_KRAS_PTPN11,undruggable_dual,9,Salicylic acid,Cyclooxygenase inhibitor,,0.7731
+KD_KRAS_PTPN11,undruggable_dual,10,L-Eflornithine (monohydrochloride),unclear,ODC1,0.7684
+KD_MYC_DNMT1,undruggable_dual,1,Diphenhydramine,unclear,HRH1,0.859
+KD_MYC_DNMT1,undruggable_dual,2,Norepinephrine (hydrochloride),Adrenoceptor agonist,ADRA1A;ADRA1B;ADRA1D;ADRA2A;ADRA2B;ADRA2C;ADRB1,0.8456
+KD_MYC_DNMT1,undruggable_dual,3,Idoxuridine,DNA synthesis/repair inhibitor,,0.8283
+KD_MYC_DNMT1,undruggable_dual,4,Dimethyl fumarate,unclear,NFE2L2,0.8233
+KD_MYC_DNMT1,undruggable_dual,5,Trifluridine,DNA synthesis/repair inhibitor,,0.817
+KD_MYC_DNMT1,undruggable_dual,6,Niclosamide (olamine),unclear,STAT3,0.8078
+KD_MYC_DNMT1,undruggable_dual,7,Lenalidomide (hemihydrate),unclear,CRBN;IKZF1;IKZF3,0.7951
+KD_MYC_DNMT1,undruggable_dual,8,Salicylic acid,Cyclooxygenase inhibitor,,0.7924
+KD_MYC_DNMT1,undruggable_dual,9,Dihydroartemisinin,unclear,,0.7922
+KD_MYC_DNMT1,undruggable_dual,10,Perindopril (erbumine),unclear,ACE;STAT3,0.7918
+KD_YAP1_WWTR1,undruggable_dual,1,Ponatinib,Multi-TK inhibitor,ABL1;FGFR1;KDR;KIT;PDGFRA;SRC,0.8089
+KD_YAP1_WWTR1,undruggable_dual,2,Voriconazole,unclear,,0.735
+KD_YAP1_WWTR1,undruggable_dual,3,Quinestrol,unclear,,0.727
+KD_YAP1_WWTR1,undruggable_dual,4,Omeprazole,unclear,,0.7257
+KD_YAP1_WWTR1,undruggable_dual,5,Tucidinostat,HDAC inhibitor,HDAC1;HDAC10;HDAC11;HDAC2;HDAC3;HDAC8,0.7159
+KD_YAP1_WWTR1,undruggable_dual,6,Selinexor,unclear,XPO1,0.709
+KD_YAP1_WWTR1,undruggable_dual,7,Tofacitinib,JAK/STAT inhibitor,JAK1;JAK2;JAK3,0.6919
+KD_YAP1_WWTR1,undruggable_dual,8,Larotrectinib,Other TK inhibitor,NTRK1;NTRK2;NTRK3,0.6835
+KD_YAP1_WWTR1,undruggable_dual,9,Ribociclib,CDK inhibitor,CDK4;CDK6,0.682
+KD_YAP1_WWTR1,undruggable_dual,10,5-Fluorouracil,DNA synthesis/repair inhibitor,TYMS,0.6671
+KD_SMARCA2_EZH2,undruggable_dual,1,Omeprazole,unclear,,0.75
+KD_SMARCA2_EZH2,undruggable_dual,2,Posaconazole,unclear,,0.7345
+KD_SMARCA2_EZH2,undruggable_dual,3,Tofacitinib,JAK/STAT inhibitor,JAK1;JAK2;JAK3,0.7247
+KD_SMARCA2_EZH2,undruggable_dual,4,Erythromycin,unclear,,0.7212
+KD_SMARCA2_EZH2,undruggable_dual,5,Tucidinostat,HDAC inhibitor,HDAC1;HDAC10;HDAC11;HDAC2;HDAC3;HDAC8,0.7092
+KD_SMARCA2_EZH2,undruggable_dual,6,vincristine,Microtubule inhibitor,,0.7015
+KD_SMARCA2_EZH2,undruggable_dual,7,Panobinostat,HDAC inhibitor,HDAC1;HDAC10;HDAC11;HDAC2;HDAC3;HDAC6;HDAC8,0.6741
+KD_SMARCA2_EZH2,undruggable_dual,8,Voriconazole,unclear,,0.6622
+KD_SMARCA2_EZH2,undruggable_dual,9,Dexamethasone,Glucocorticoid receptor agonist,NR3C1,0.6541
+KD_SMARCA2_EZH2,undruggable_dual,10,Brivudine,unclear,,0.637

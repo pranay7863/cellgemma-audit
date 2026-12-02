@@ -1,0 +1,43 @@
+{
+  "totalCount": 1,
+  "studies": [
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT07351565",
+          "briefTitle": "Chemotherapy Plus Pitavastatin Guided by Patient-Derived Tumor-like Cell Clusters in Refractory Non-Small Cell Lung Cancer"
+        },
+        "statusModule": {
+          "overallStatus": "NOT_YET_RECRUITING"
+        },
+        "designModule": {
+          "phases": [
+            "PHASE1"
+          ]
+        },
+        "armsInterventionsModule": {
+          "armGroups": [
+            {
+              "label": "Pitavastatin plus chemotherapy",
+              "type": "EXPERIMENTAL",
+              "description": "The drugs used in this arm included chemotherapy agents such as cisplatin for injection, carboplatin for injection, pemetrexed disodium for injection, paclitaxel injection, gemcitabine hydrochloride for injection, and docetaxel injection, as well as pitavastatin. Treatment plan: The selection of chemotherapy drugs was based on the results of PTC drug sensitivity testing, with combination therapy showing the highest sensitivity. Drug dosages were administered according to the recommended standards outlined in the guidelines (every three weeks, intravenous). Treatment continued until disease progression, death, intolerable toxicity, withdrawal of informed consent, initiation of new anti-tumor therapy, or termination of treatment for other reasons specified in the protocol, whichever occurred first. Pitavastatin is administered orally by the subjects themselves at a fixed time each morning (4 mg, once daily), with or without food, until disease progression or intolerance occurs.",
+              "interventionNames": [
+                "Drug: Pitavastatin 1 mg daily or 4 mg daily"
+              ]
+            }
+          ],
+          "interventions": [
+            {
+              "type": "DRUG",
+              "name": "Pitavastatin 1 mg daily or 4 mg daily",
+              "description": "The selection of chemotherapy drugs was based on the results of PTC drug sensitivity testing, with combination therapy showing the highest sensitivity. Drug dosages were administered according to the recommended standards outlined in the guidelines (every three weeks, intravenous). Treatment continued until disease progression, death, intolerable toxicity, withdrawal of informed consent, initiation of new anti-tumor therapy, or termination of treatment for other reasons specified in the protocol, whichever occurred first.\n\nPirvastatin is administered orally by the subjects themselves at a fixed time each morning (4 mg, once daily), with or without food, until disease progression or intolerance occurs.",
+              "armGroupLabels": [
+                "Pitavastatin plus chemotherapy"
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,232 @@
+{
+  "summary": {
+    "token": "MjAyNjEyMDIwOTU0NTlfMjU2MjQ%3D",
+    "projection": false,
+    "interactors": false,
+    "type": "OVERREPRESENTATION",
+    "sampleName": "",
+    "text": true,
+    "includeDisease": true
+  },
+  "expression": {
+    "columnNames": []
+  },
+  "identifiersNotFound": 26,
+  "pathwaysFound": 4,
+  "pathways": [
+    {
+      "stId": "R-HSA-9837092",
+      "dbId": 9837092,
+      "name": "FASTK family proteins regulate processing and stability of mitochondrial RNAs",
+      "species": {
+        "dbId": 48887,
+        "taxId": "9606",
+        "name": "Homo sapiens"
+      },
+      "llp": true,
+      "entities": {
+        "resource": "TOTAL",
+        "total": 19,
+        "found": 6,
+        "ratio": 0.0011674347158218126,
+        "pValue": 1.0615335922725677e-05,
+        "fdr": 0.006454124241017212,
+        "exp": []
+      },
+      "reactions": {
+        "resource": "TOTAL",
+        "total": 4,
+        "found": 2,
+        "ratio": 0.00024738697507576226
+      },
+      "inDisease": false
+    },
+    {
+      "stId": "R-HSA-5419276",
+      "dbId": 5419276,
+      "name": "Mitochondrial translation termination",
+      "species": {
+        "dbId": 48887,
+        "taxId": "9606",
+        "name": "Homo sapiens"
+      },
+      "llp": true,
+      "entities": {
+        "resource": "TOTAL",
+        "total": 121,
+        "found": 12,
+        "ratio": 0.007434715821812596,
+        "pValue": 7.384833787837941e-05,
+        "fdr": 0.019843268067130104,
+        "exp": []
+      },
+      "reactions": {
+        "resource": "TOTAL",
+        "total": 7,
+        "found": 6,
+        "ratio": 0.000432927206382584
+      },
+      "inDisease": false
+    },
+    {
+      "stId": "R-HSA-9937008",
+      "dbId": 9937008,
+      "name": "Mitochondrial mRNA modification",
+      "species": {
+        "dbId": 48887,
+        "taxId": "9606",
+        "name": "Homo sapiens"
+      },
+      "llp": true,
+      "entities": {
+        "resource": "TOTAL",
+        "total": 29,
+        "found": 6,
+        "ratio": 0.001781874039938556,
+        "pValue": 0.00010877632206973686,
+        "fdr": 0.019843268067130104,
+        "exp": []
+      },
+      "reactions": {
+        "resource": "TOTAL",
+        "total": 8,
+        "found": 5,
+        "ratio": 0.0004947739501515245
+      },
+      "inDisease": false
+    },
+    {
+      "stId": "R-HSA-9836573",
+      "dbId": 9836573,
+      "name": "Mitochondrial RNA degradation",
+      "species": {
+        "dbId": 48887,
+        "taxId": "9606",
+        "name": "Homo sapiens"
+      },
+      "llp": true,
+      "entities": {
+        "resource": "TOTAL",
+        "total": 30,
+        "found": 6,
+        "ratio": 0.0018433179723502304,
+        "pValue": 0.0001305478162311191,
+        "fdr": 0.019843268067130104,
+        "exp": []
+      },
+      "reactions": {
+        "resource": "TOTAL",
+        "total": 10,
+        "found": 4,
+        "ratio": 0.0006184674376894057
+      },
+      "inDisease": false
+    }
+  ],
+  "resourceSummary": [
+    {
+      "resource": "TOTAL",
+      "pathways": 2388,
+      "filtered": 2388
+    },
+    {
+      "resource": "UNIPROT",
+      "pathways": 2378,
+      "filtered": 2378
+    },
+    {
+      "resource": "ENSEMBL",
+      "pathways": 74,
+      "filtered": 74
+    }
+  ],
+  "speciesSummary": [
+    {
+      "dbId": 48887,
+      "taxId": "9606",
+      "name": "Homo sapiens",
+      "pathways": 526,
+      "filtered": 526
+    },
+    {
+      "dbId": 48892,
+      "taxId": "10090",
+      "name": "Mus musculus",
+      "pathways": 305,
+      "filtered": 305
+    },
+    {
+      "dbId": 49646,
+      "taxId": "9615",
+      "name": "Canis familiaris",
+      "pathways": 282,
+      "filtered": 282
+    },
+    {
+      "dbId": 48898,
+      "taxId": "9913",
+      "name": "Bos taurus",
+      "pathways": 265,
+      "filtered": 265
+    },
+    {
+      "dbId": 48895,
+      "taxId": "10116",
+      "name": "Rattus norvegicus",
+      "pathways": 264,
+      "filtered": 264
+    },
+    {
+      "dbId": 49633,
+      "taxId": "9823",
+      "name": "Sus scrofa",
+      "pathways": 248,
+      "filtered": 248
+    },
+    {
+      "dbId": 49591,
+      "taxId": "9031",
+      "name": "Gallus gallus",
+      "pathways": 210,
+      "filtered": 210
+    },
+    {
+      "dbId": 205621,
+      "taxId": "8364",
+      "name": "Xenopus tropicalis",
+      "pathways": 151,
+      "filtered": 151
+    },
+    {
+      "dbId": 68323,
+      "taxId": "7955",
+      "name": "Danio rerio",
+      "pathways": 122,
+      "filtered": 122
+    },
+    {
+      "dbId": 56210,
+      "taxId": "7227",
+      "name": "Drosophila melanogaster",
+      "pathways": 8,
+      "filtered": 8
+    },
+    {
+      "dbId": 68322,
+      "taxId": "4932",
+      "name": "Saccharomyces cerevisiae",
+      "pathways": 4,
+      "filtered": 4
+    },
+    {
+      "dbId": 170941,
+      "taxId": "44689",
+      "name": "Dictyostelium discoideum",
+      "pathways": 3,
+      "filtered": 3
+    }
+  ],
+  "warnings": [
+    "Missing header. Using a default one."
+  ]
+}

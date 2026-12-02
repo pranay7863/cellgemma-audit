@@ -1,0 +1,789 @@
+{
+  "totalCount": 39,
+  "studies": [
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT03543306",
+          "briefTitle": "Dabrafenib and Trametinib in Patients With Non-small Cell Lung Cancer Harboring V600E BRAF Mutation"
+        },
+        "statusModule": {
+          "overallStatus": "UNKNOWN"
+        },
+        "designModule": {
+          "phases": [
+            "PHASE2"
+          ]
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "type": "DRUG",
+              "name": "daborafenib plus trametinib",
+              "description": "Dabrafenib 150 mg twice daily and trametinib 2 mg once daily"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT01362296",
+          "briefTitle": "An Open-label Study of GSK1120212 Compared With Docetaxel in Stage IV KRAS-mutant Non-small Cell Lung Cancer"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED"
+        },
+        "designModule": {
+          "phases": [
+            "PHASE2"
+          ]
+        },
+        "armsInterventionsModule": {
+          "armGroups": [
+            {
+              "label": "GSK1120212",
+              "type": "EXPERIMENTAL",
+              "description": "Oral once daily",
+              "interventionNames": [
+                "Drug: GSK1120212"
+              ]
+            },
+            {
+              "label": "docetaxel",
+              "type": "ACTIVE_COMPARATOR",
+              "description": "IV once every 3 weeks",
+              "interventionNames": [
+                "Drug: docetaxel"
+              ]
+            }
+          ],
+          "interventions": [
+            {
+              "type": "DRUG",
+              "name": "GSK1120212",
+              "description": "Oral once daily",
+              "armGroupLabels": [
+                "GSK1120212"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "docetaxel",
+              "description": "IV once every 3 weeks",
+              "armGroupLabels": [
+                "docetaxel"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT03704688",
+          "briefTitle": "Trial of Trametinib and Ponatinib in Patients With KRAS Mutant Advanced Non-Small Cell Lung Cancer"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED"
+        },
+        "designModule": {
+          "phases": [
+            "PHASE1",
+            "PHASE2"
+          ]
+        },
+        "armsInterventionsModule": {
+          "armGroups": [
+            {
+              "label": "Phase I: Dose Level -3",
+              "type": "EXPERIMENTAL",
+              "description": "Trametinib 0.5mg PO q daily Ponatinib 15mg PO q daily",
+              "interventionNames": [
+                "Drug: Trametinib 0.5 mg",
+                "Drug: Ponatinib 15 MG"
+              ]
+            },
+            {
+              "label": "Phase I: Dose Level -2",
+              "type": "EXPERIMENTAL",
+              "description": "Trametinib 1.0 mg PO q daily Ponatinib 15mg PO q daily",
+              "interventionNames": [
+                "Drug: Trametinib 1 MG",
+                "Drug: Ponatinib 15 MG"
+              ]
+            },
+            {
+              "label": "Phase I: Dose Level -1",
+              "type": "EXPERIMENTAL",
+              "description": "Trametinib 1.5 mg PO q daily 15mg PO q daily",
+              "interventionNames": [
+                "Drug: Trametinib 1.5 MG",
+                "Drug: Ponatinib 15 MG"
+              ]
+            },
+            {
+              "label": "Phase I: Dose Level 1",
+              "type": "EXPERIMENTAL",
+              "description": "Trametinib 2 mg PO q daily Ponatinib 15mg PO q daily",
+              "interventionNames": [
+                "Drug: Trametinib 2 mg",
+                "Drug: Ponatinib 15 MG"
+              ]
+            },
+            {
+              "label": "Phase I: Dose Level 2",
+              "type": "EXPERIMENTAL",
+              "description": "Trametinib 2 mg PO q daily Ponatinib 30mg PO q daily",
+              "interventionNames": [
+                "Drug: Trametinib 2 mg",
+                "Drug: Ponatinib 30 MG"
+              ]
+            },
+            {
+              "label": "Phase II",
+              "type": "EXPERIMENTAL",
+              "description": "Maximum tolerated dose as established in Phase I portion",
+              "interventionNames": [
+                "Drug: Trametinib 2 mg",
+                "Drug: Ponatinib 15 MG"
+              ]
+            }
+          ],
+          "interventions": [
+            {
+              "type": "DRUG",
+              "name": "Trametinib 0.5 mg",
+              "description": "0.5mg PO q daily",
+              "armGroupLabels": [
+                "Phase I: Dose Level -3"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Trametinib 1 MG",
+              "description": "1.0 mg PO q daily",
+              "armGroupLabels": [
+                "Phase I: Dose Level -2"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Trametinib 1.5 MG",
+              "description": "1.5mg PO q daily",
+              "armGroupLabels": [
+                "Phase I: Dose Level -1"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Trametinib 2 mg",
+              "description": "2 mg PO q daily",
+              "armGroupLabels": [
+                "Phase I: Dose Level 1",
+                "Phase I: Dose Level 2",
+                "Phase II"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Ponatinib 15 MG",
+              "description": "15mg PO q daily",
+              "armGroupLabels": [
+                "Phase I: Dose Level -1",
+                "Phase I: Dose Level -2",
+                "Phase I: Dose Level -3",
+                "Phase I: Dose Level 1",
+                "Phase II"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Ponatinib 30 MG",
+              "description": "30mg PO q daily",
+              "armGroupLabels": [
+                "Phase I: Dose Level 2"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT02580708",
+          "briefTitle": "Phase 1/2 Study of the Safety and Efficacy of Rociletinib in Combination With Trametinib in Patients With mEGFR-positive Advanced or Metastatic Non-small Cell Lung Cancer"
+        },
+        "statusModule": {
+          "overallStatus": "TERMINATED"
+        },
+        "designModule": {
+          "phases": [
+            "PHASE1",
+            "PHASE2"
+          ]
+        },
+        "armsInterventionsModule": {
+          "armGroups": [
+            {
+              "label": "Rociletinib and Trametinib",
+              "type": "EXPERIMENTAL",
+              "interventionNames": [
+                "Drug: Rociletinib",
+                "Drug: Trametinib"
+              ]
+            }
+          ],
+          "interventions": [
+            {
+              "type": "DRUG",
+              "name": "Rociletinib",
+              "armGroupLabels": [
+                "Rociletinib and Trametinib"
+              ],
+              "otherNames": [
+                "CO-1686"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Trametinib",
+              "armGroupLabels": [
+                "Rociletinib and Trametinib"
+              ],
+              "otherNames": [
+                "Mekinist"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT02672358",
+          "briefTitle": "Study of Efficacy and Safety of Dabrafenib and Trametinib Combination Therapy in Japanese Patients With BRAF V600E Stage IV NSCLC"
+        },
+        "statusModule": {
+          "overallStatus": "WITHDRAWN"
+        },
+        "designModule": {
+          "phases": [
+            "PHASE2"
+          ]
+        },
+        "armsInterventionsModule": {
+          "armGroups": [
+            {
+              "label": "Dabrafenib +Trametinib",
+              "type": "EXPERIMENTAL",
+              "description": "Oral Dabrafenib plus Oral Trametinib",
+              "interventionNames": [
+                "Drug: Dabrafenib",
+                "Drug: Trametinib"
+              ]
+            }
+          ],
+          "interventions": [
+            {
+              "type": "DRUG",
+              "name": "Dabrafenib",
+              "description": "Oral Dabrafenib 150 mg BID",
+              "armGroupLabels": [
+                "Dabrafenib +Trametinib"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Trametinib",
+              "description": "Oral Trametinib 2 mg QD",
+              "armGroupLabels": [
+                "Dabrafenib +Trametinib"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT04775095",
+          "briefTitle": "BRAF V600-mutated Lung Carcinoma Treated With the Combination of Dabrafenib-trametinib: a Retrospective Evaluation"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED"
+        },
+        "designModule": {}
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT06532149",
+          "briefTitle": "ERectile Dysfunctions, gOnadotoxicity and Sexual Health Assessment in Men With Lung Cancer"
+        },
+        "statusModule": {
+          "overallStatus": "UNKNOWN"
+        },
+        "designModule": {},
+        "armsInterventionsModule": {
+          "armGroups": [
+            {
+              "label": "Cohort A",
+              "description": "Male patients diagnosed with advanced/metastatic ALK+ o ROS-1+ NSCLC, who are receving active anticancer treatment",
+              "interventionNames": [
+                "Drug: Alectinib",
+                "Drug: Brigatinib",
+                "Drug: Lorlatinib 100 mg"
+              ]
+            },
+            {
+              "label": "Cohort B",
+              "description": "Male patients diagnosed with advanced/metastatic oncogene-addicted NSCLC (other than ALK and ROS-1), who are receving active anticancer treatment",
+              "interventionNames": [
+                "Drug: Osimertinib",
+                "Drug: Sotorasib",
+                "Drug: Dabrafenib",
+                "Drug: Trametinib",
+                "Drug: Selpercatinib"
+              ]
+            },
+            {
+              "label": "Cohort C",
+              "description": "Male patients diagnosed with advanced/metastatic non oncogene-addicted NSCLC, who are receving immunotherapy (single agent or combintions without cytotoxic agents)",
+              "interventionNames": [
+                "Drug: Pembrolizumab",
+                "Drug: Cemiplimab",
+                "Drug: Nivolumab"
+              ]
+            },
+            {
+              "label": "Cohort D",
+              "description": "Male patients diagnosed with advanced/metastatic non oncogene-addicted NSCLC, who are receving chemotherapy alone or in combination with immunotherapy",
+              "interventionNames": [
+                "Drug: Pembrolizumab",
+                "Drug: Cemiplimab",
+                "Drug: Nivolumab",
+                "Drug: Carboplatin",
+                "Drug: Pemetrexed",
+                "Drug: Paclitaxel"
+              ]
+            }
+          ],
+          "interventions": [
+            {
+              "type": "DRUG",
+              "name": "Alectinib",
+              "description": "Alectinib 600 mg/BID",
+              "armGroupLabels": [
+                "Cohort A"
+              ],
+              "otherNames": [
+                "Alecensa"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Brigatinib",
+              "description": "180 mg/daily",
+              "armGroupLabels": [
+                "Cohort A"
+              ],
+              "otherNames": [
+                "ALUNBRIG"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Lorlatinib 100 mg",
+              "description": "100 mg/daily",
+              "armGroupLabels": [
+                "Cohort A"
+              ],
+              "otherNames": [
+                "LORVIQUA"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Osimertinib",
+              "description": "80 mg/daily",
+              "armGroupLabels": [
+                "Cohort B"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Sotorasib",
+              "description": "960 mg/daily",
+              "armGroupLabels": [
+                "Cohort B"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Dabrafenib",
+              "description": "150 mg/BID",
+              "armGroupLabels": [
+                "Cohort B"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Trametinib",
+              "description": "2 mg/daily",
+              "armGroupLabels": [
+                "Cohort B"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Selpercatinib",
+              "description": "160 mg/BID",
+              "armGroupLabels": [
+                "Cohort B"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Pembrolizumab",
+              "description": "200 mg intravenous every 21 days",
+              "armGroupLabels": [
+                "Cohort C",
+                "Cohort D"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Cemiplimab",
+              "description": "350 mg intravenous every 21 days",
+              "armGroupLabels": [
+                "Cohort C",
+                "Cohort D"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Nivolumab",
+              "description": "240 mg intravenous every 14 days",
+              "armGroupLabels": [
+                "Cohort C",
+                "Cohort D"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Carboplatin",
+              "description": "AUC4/AU5 intravenous every 21 days",
+              "armGroupLabels": [
+                "Cohort D"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Pemetrexed",
+              "description": "500 mg/mq intravenous every 21 days",
+              "armGroupLabels": [
+                "Cohort D"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Paclitaxel",
+              "description": "175 mg/mq intravenous every 21 days",
+              "armGroupLabels": [
+                "Cohort D"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT01324258",
+          "briefTitle": "Trial of GSK1120212 and GSK1120212 in Combination With GEM in Japanese Subjects With Solid Tumors"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED"
+        },
+        "designModule": {
+          "phases": [
+            "PHASE1"
+          ]
+        },
+        "armsInterventionsModule": {
+          "armGroups": [
+            {
+              "label": "GSK1120212",
+              "type": "EXPERIMENTAL",
+              "description": "Part 1-Dose escalation will be conducted to assess PK after single dosing and safety, tolerability, PK and efficacy of GSK1120212 in Japanese subjects with solid tumors using a continuous daily dosing schedule.",
+              "interventionNames": [
+                "Drug: GSK1120212",
+                "Drug: Gemcitabine"
+              ]
+            },
+            {
+              "label": "GSK1120212+Gemcitabine",
+              "type": "EXPERIMENTAL",
+              "description": "Part 2-Further evaluate the safety, tolerability, PK, and efficacy of GSK1120212 in combination with gemcitabine in subjects with non-small cell lung cancer, pancreatic cancer, biliary cancer, urothelial cancer or other tumor types for which 4-week schedule of gemcitabine has been approved using the recommended dose from Part 1 (single agent).",
+              "interventionNames": [
+                "Drug: Gemcitabine"
+              ]
+            }
+          ],
+          "interventions": [
+            {
+              "type": "DRUG",
+              "name": "GSK1120212",
+              "description": "Part1 and Part2",
+              "armGroupLabels": [
+                "GSK1120212"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Gemcitabine",
+              "description": "Part2",
+              "armGroupLabels": [
+                "GSK1120212",
+                "GSK1120212+Gemcitabine"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT03340506",
+          "briefTitle": "Dabrafenib and/or Trametinib Rollover Study"
+        },
+        "statusModule": {
+          "overallStatus": "RECRUITING"
+        },
+        "designModule": {
+          "phases": [
+            "PHASE4"
+          ]
+        },
+        "armsInterventionsModule": {
+          "armGroups": [
+            {
+              "label": "dabrafenib monotherapy",
+              "type": "EXPERIMENTAL",
+              "description": "Patients in this study may receive:\n\n\\- monotherapy of dabrafenib",
+              "interventionNames": [
+                "Drug: dabrafenib"
+              ]
+            },
+            {
+              "label": "trametinib monotherapy",
+              "type": "EXPERIMENTAL",
+              "description": "Patients in this study may receive:\n\n\\- monotherapy of trametinib",
+              "interventionNames": [
+                "Drug: trametinib"
+              ]
+            },
+            {
+              "label": "Combination therapy (dabrafenib & trametinib)",
+              "type": "EXPERIMENTAL",
+              "description": "Patients in this study may receive:\n\n\\- the combination of dabrafenib and trametinib",
+              "interventionNames": [
+                "Drug: dabrafenib",
+                "Drug: trametinib"
+              ]
+            }
+          ],
+          "interventions": [
+            {
+              "type": "DRUG",
+              "name": "dabrafenib",
+              "description": "dabrafenib is available in capsules (50mg and 75mg) taken twice a day",
+              "armGroupLabels": [
+                "Combination therapy (dabrafenib & trametinib)",
+                "dabrafenib monotherapy"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "trametinib",
+              "description": "trametinib is available in tablets (0.5mg, 2mg dose)",
+              "armGroupLabels": [
+                "Combination therapy (dabrafenib & trametinib)",
+                "trametinib monotherapy"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT01912625",
+          "briefTitle": "Trametinib, Combination Chemotherapy, and Radiation Therapy in Treating Patients With Stage III Non-small Cell Lung Cancer That Cannot Be Removed by Surgery"
+        },
+        "statusModule": {
+          "overallStatus": "TERMINATED"
+        },
+        "designModule": {
+          "phases": [
+            "PHASE1"
+          ]
+        },
+        "armsInterventionsModule": {
+          "armGroups": [
+            {
+              "label": "Treatment (trametinib, chemotherapy, radiation therapy)",
+              "type": "EXPERIMENTAL",
+              "description": "CONCURRENT CHEMOTHERAPY: Patients undergo IMRT or 3D-CRT QD 5 days a week for 6 weeks. Patients receive trametinib PO QD and carboplatin IV over 30 minutes and paclitaxel IV over 1 hour once weekly. Treatment continues for 6 weeks in the absence of disease progression or unacceptable toxicity. Patients without disease progression after completion of chemoradiation proceed to consolidation chemotherapy.\n\nCONSOLIDATION CHEMOTHERAPY: Beginning 3 weeks after completion of concurrent chemoradiation, patients receive paclitaxel IV over 3 hours and carboplatin IV over 30 minutes on days 1 and 22. Treatment repeats every 21 days for 2 courses in the absence of disease progression or unacceptable toxicity.",
+              "interventionNames": [
+                "Radiation: 3-Dimensional Conformal Radiation Therapy",
+                "Drug: Carboplatin",
+                "Radiation: Image Guided Radiation Therapy",
+                "Radiation: Intensity-Modulated Radiation Therapy",
+                "Other: Laboratory Biomarker Analysis",
+                "Drug: Paclitaxel",
+                "Other: Pharmacological Study",
+                "Drug: Trametinib"
+              ]
+            }
+          ],
+          "interventions": [
+            {
+              "type": "RADIATION",
+              "name": "3-Dimensional Conformal Radiation Therapy",
+              "description": "Undergo 3D-CRT",
+              "armGroupLabels": [
+                "Treatment (trametinib, chemotherapy, radiation therapy)"
+              ],
+              "otherNames": [
+                "3-dimensional radiation therapy",
+                "3D Conformal",
+                "3D CONFORMAL RADIATION THERAPY",
+                "3D CRT",
+                "3D radiotherapy",
+                "3D-CRT",
+                "Conformal Therapy",
+                "Radiation Conformal Therapy",
+                "Radiation, 3D Conformal",
+                "Three dimensional external beam radiation therapy (procedure)"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Carboplatin",
+              "description": "Given IV",
+              "armGroupLabels": [
+                "Treatment (trametinib, chemotherapy, radiation therapy)"
+              ],
+              "otherNames": [
+                "Blastocarb",
+                "Carboplat",
+                "Carboplatin Hexal",
+                "Carboplatino",
+                "Carboplatinum",
+                "Carbosin",
+                "Carbosol",
+                "Carbotec",
+                "CBDCA",
+                "Displata",
+                "Ercar",
+                "JM-8",
+                "Nealorin",
+                "Novoplatinum",
+                "Paraplatin",
+                "Paraplatin AQ",
+                "Paraplatine",
+                "Platinwas",
+                "Ribocarbo"
+              ]
+            },
+            {
+              "type": "RADIATION",
+              "name": "Image Guided Radiation Therapy",
+              "description": "Undergo IGRT",
+              "armGroupLabels": [
+                "Treatment (trametinib, chemotherapy, radiation therapy)"
+              ],
+              "otherNames": [
+                "IGRT",
+                "image-guided radiation therapy",
+                "Image-Guided Radiotherapy"
+              ]
+            },
+            {
+              "type": "RADIATION",
+              "name": "Intensity-Modulated Radiation Therapy",
+              "description": "Undergo IMRT",
+              "armGroupLabels": [
+                "Treatment (trametinib, chemotherapy, radiation therapy)"
+              ],
+              "otherNames": [
+                "IMRT",
+                "Intensity modulated radiation therapy (procedure)",
+                "Intensity Modulated RT",
+                "Intensity-Modulated Radiotherapy",
+                "Radiation, Intensity-Modulated Radiotherapy"
+              ]
+            },
+            {
+              "type": "OTHER",
+              "name": "Laboratory Biomarker Analysis",
+              "description": "Correlative studies",
+              "armGroupLabels": [
+                "Treatment (trametinib, chemotherapy, radiation therapy)"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Paclitaxel",
+              "description": "Given IV",
+              "armGroupLabels": [
+                "Treatment (trametinib, chemotherapy, radiation therapy)"
+              ],
+              "otherNames": [
+                "Anzatax",
+                "Asotax",
+                "Bristaxol",
+                "Praxel",
+                "Taxol",
+                "Taxol Konzentrat"
+              ]
+            },
+            {
+              "type": "OTHER",
+              "name": "Pharmacological Study",
+              "description": "Correlative studies",
+              "armGroupLabels": [
+                "Treatment (trametinib, chemotherapy, radiation therapy)"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Trametinib",
+              "description": "Given PO",
+              "armGroupLabels": [
+                "Treatment (trametinib, chemotherapy, radiation therapy)"
+              ],
+              "otherNames": [
+                "GSK1120212",
+                "JTP-74057",
+                "MEK Inhibitor GSK1120212"
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "nextPageToken": "ZVNj7o2Elu8o3lp9CNCxqbWtmpOQJJxuYfKs2vUZkA"
+}

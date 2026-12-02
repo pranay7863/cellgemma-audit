@@ -1,0 +1,99 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=0.85in]{geometry}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{amsmath,amssymb}
+\usepackage{hyperref}
+\usepackage{xcolor}
+\usepackage{caption}
+\usepackage{microtype}
+\usepackage{array}
+
+\hypersetup{colorlinks=true, linkcolor=blue!60!black, urlcolor=blue!60!black, citecolor=blue!60!black}
+\captionsetup{font=small, labelfont=bf}
+
+\title{\textbf{Modality Siloing, Linear Subspace Rescue, and Multi-Cell Immuno-Sensitizing Drug Repurposing in CellGemma}}
+\author{Pranay Nitin Mane \\ \small Stylomo AI Technologies Private Limited, Dhule, Maharashtra, India \\ \small \texttt{hello@stylomo.com} \quad|\quad \url{https://stylomo.com}}
+\date{December 2, 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+\noindent Foundation models of cellular perturbation promise unified \textit{in silico} translation between genetic knockouts and small-molecule pharmacology. Here we present the first systematic diagnostic stress-test, reverse-domain cross-lineage verification, and translational discovery audit of Google DeepMind's open-weights single-cell perturbation model \textbf{CellGemma} (\texttt{google/cellgemma-e4b}), comprising \textbf{665 single-cell simulations} across small molecules, single and combinatorial CRISPR knockdowns, dose-response curves, multi-cell heterogeneity panels, and autoregressive sampling controls in \textit{KRAS} p.G12S / \textit{STK11}-null / \textit{SMARCA4}-null lung adenocarcinoma (A549) and chronic myeloid leukemia (K562). We uncover a \textbf{Modality Siloing Paradox}: within A549's drug-trained domain, intra-modal pharmacology is robust for major oncology mechanisms (mTOR inhibitor AUROC = 0.9624, MEK = 0.8560, CDK4/6 = 0.8186, DNMT = 0.7782; global shared-target AUROC = 0.5951, 95\% CI [0.5535, 0.6326], $p = 1.18 \times 10^{-6}$), yet zero-shot cross-modality CRISPR-to-drug target recovery collapses to random chance in both lineages (A549 AUROC = 0.5026 Stage-1 rank / 0.5156 Stage-2 residual, $p = 0.718$; K562 AUROC = 0.5169, $p = 0.702$), accompanied by reproducible agonist--antagonist polarity blindness (\textit{NR3C1} in both A549 and K562) and discontinuous low-dose instability (2/10 monotonic across 0.05--5.0~$\mu$M; Wilcoxon $p = 0.0137$). Three-seed sampling controls ($\text{temp}=0.7$ mean cosine 0.873 vs.\ greedy 0.891) rule out sampling noise as the cause of low-dose collapse (0.194) and establish 3-seed stability as a zero-label epistemic uncertainty detector flagging OOD failure (\texttt{KD\_MTOR} 0.647 vs.\ core essential \texttt{KD\_XPO1} 0.833). Crucially, a $12\times 12$ supervised linear Ridge rotation evaluated under strict zero-overlap Leave-One-Pathway-Out (LOPO) cross-validation rescues unseen pathway recovery in A549 from 0.5026 to \textbf{0.6519} (500-permutation $p = 0.0040$), lifting held-out \textit{MTOR} ($0.096 \to 0.842$), \textit{HDAC1} ($0.216 \to 0.883$), \textit{HDAC2} ($0.356 \to 0.951$), \textit{DNMT1} ($0.674 \to 0.877$), and \textit{CDK4} ($0.755 \to 0.851$) and inverting \textit{Dexamethasone} against \texttt{KD\_NR3C1} from Rank \#15 ($+0.303$) to Rank \#234/245 ($-0.665$). Reverse-domain K562 validation proves the necessary condition for rescue: because drugs are OOD in K562 (intra-modal AUROC = 0.5314, $p = 0.175$), linear rotation cannot rescue retrieval into an unstructured target drug manifold (0.4617). Finally, screening \textbf{245 FDA-approved drugs} strictly inside A549's validated drug domain while correcting a \texttt{mean\_delta\_global} inflation trap (44\% of naive top-25 Stage-2 hits had zero Stage-1 immune genes) and verifying leads across 10 stratified single A549 cells yields 100\%-penetrant, zero-trade-off immuno-sensitizers---\textbf{Pitavastatin} (\textit{B2M}$\uparrow$ 10/10, \textit{CA12}$\downarrow$ 10/10; 0 IO clinical trials), the replicated amide anesthetic pair \textbf{Ropivacaine/Levobupivacaine} (\textit{CALR}$\uparrow$ 20/20, \textit{SMAD3}$\downarrow$ 20/20; 0 IO trials), \textbf{Trametinib} (\textit{B2M}$\uparrow$ 10/10, \textit{TGFB1}$\downarrow$ 10/10), and \textbf{Tucatinib} (\textit{B2M}$\uparrow$ 9/10, \textit{SERPINE1}$\downarrow$ 6/10)---while exposing a 1-seed \textit{GPNMB} non-replication artifact (0/10) and reproducible \textit{TAP1}$\downarrow$ (7/10) / \textit{VEGFA}$\uparrow$ (10/10) trade-off for \textbf{Temsirolimus}.
+\end{abstract}
+
+\section{Introduction}
+Google DeepMind's open-weights biological foundation model \textbf{CellGemma} (\texttt{google/cellgemma-e4b}, Apache 2.0) adapts the Gemma 4 E4B architecture ($\sim$4.5B effective / 8B total parameters) with $\sim$20,000 dedicated human protein-coding gene tokens, pre-trained on $>564$M single-cell RNA-seq profiles and fine-tuned across 10 perturbation benchmarks spanning small molecules, CRISPR screens, cytokines, and clinical tumors. A single Stage-1 checkpoint generates ranked residual differentially expressed genes (\texttt{+GENE}/\texttt{-GENE}) relative to a dataset mean-shift baseline (\texttt{mean\_delta\_global}), while Stage-2 dataset-specific MLP decoders (\texttt{ExpressionDecoder}) reconstruct continuous log-fold changes (LFC).
+
+Because CellGemma encodes small molecules (SMILES + dose) and CRISPR knockdowns (knowledge-graph sentences) in the same gene-token space, we rigorously evaluated whether CellGemma supports zero-shot genetic-to-chemical ``chemical phenocopying'' of undruggable cancer drivers, and characterized its calibration, polarity fidelity, dose-response scaling, single-cell penetrance, and sampling uncertainty across 665 single-cell simulations in A549 and K562.
+
+\section{Methods}
+All simulations ran on an NVIDIA L4 GPU (\texttt{bfloat16}) using the official CellGemma prompt template, sampling parameters (\texttt{temperature=0.7}, \texttt{max\_new\_tokens=1536}), \texttt{controls\_sample.json}, \texttt{kg\_sentences.json}, and pretrained Stage-2 decoders. We curated 245 deduplicated FDA-approved drugs with canonical SMILES from Tahoe-100M (\texttt{fda\_drug\_panel\_245.csv}) and 32 CRISPR perturbations (15 druggable inhibitor positive controls, 1 agonist--antagonist polarity control \textit{NR3C1}, 12 undruggable drivers, and 4 dual synthetic-lethal pairs). Perturbations were evaluated on Euclidean medoid cells (A549 \texttt{cell\_idx=23}, K562 \texttt{cell\_idx=18}) and 10 quantile-stratified single A549 cells. Cross-modal subspace alignment fitted a ridge map $W = (X_{\text{tr}}^\top X_{\text{tr}} + \lambda I)^{-1} X_{\text{tr}}^\top Y_{\text{tr}}$ ($\lambda=10$) in the shared top-12 SVD space under strict zero-overlap Leave-One-Pathway-Out (LOPO) cross-validation (holding out entire paralog families \textit{HDAC1/2/6}, \textit{CDK4/6}, \textit{TOP1/2A}) with 500-permutation null testing. External validation used Reactome (FDR $\le 0.05$), ClinicalTrials.gov APIv2, and Europe PMC.
+
+\section{Results}
+
+\subsection{The Modality Siloing Paradox and Linear Subspace Rescue}
+Within A549's drug domain, CellGemma recovers shared-target pharmacology strongly (global AUROC = 0.5951, 95\% CI [0.5535, 0.6326], $p = 1.18 \times 10^{-6}$), clustering mTOR (0.9624), MEK (0.8560), CDK4/6 (0.8186), and DNMT (0.7782) inhibitors (Fig.~\ref{fig:fig1}a). In contrast, zero-shot cross-modal CRISPR-to-drug recovery collapses globally (AUROC = 0.5026 Stage-1 rank, 0.5156 Stage-2 residual, $p = 0.718$), bifurcating between core essential Replogle genes (mean 0.7004; \textit{XPO1}$\leftrightarrow$Selinexor 0.9795; \textit{TYMS}$\leftrightarrow$5-FU Rank \#1/245) and signaling/context targets (mean 0.3499; Mann--Whitney $p = 7.23 \times 10^{-4}$; Fig.~\ref{fig:fig1}b). While unsupervised centroid subtraction (0.4825) and z-scoring (0.4914) fail, strict zero-overlap LOPO $12\times 12$ Ridge rotation lifts held-out AUROC to \textbf{0.6519} (500-permutation $p = 0.0040$), rescuing unseen \textit{MTOR} ($0.096 \to 0.842$), \textit{HDAC1} ($0.216 \to 0.883$), \textit{HDAC2} ($0.356 \to 0.951$), \textit{DNMT1} ($0.674 \to 0.877$), and \textit{CDK4} ($0.755 \to 0.851$).
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth]{figures/fig1_modality_siloing.png}
+\caption{\textbf{The Modality Siloing Paradox and linear subspace rescue in CellGemma.} (\textbf{a}) Intra-modal drug--drug AUROC vs.\ zero-shot cross-modal CRISPR$\to$drug AUROC across shared pathways in A549. (\textbf{b}) Core essential vs.\ signaling target stratification ($p = 0.0007$) and strict zero-overlap LOPO $12\times 12$ Ridge rescue ($0.503 \to 0.652$, $p_{\text{perm}} = 0.0040$). (\textbf{c}) Lineage--assay entanglement across A549 and K562.}
+\label{fig:fig1}
+\end{figure}
+
+\subsection{Polarity Blindness, Dose Fragility, Single-Cell Stability, and Dual-CRISPR Additivity}
+In A549, \texttt{KD\_NR3C1} knocked down \textit{NR3C1} (\#3 DOWN) yet correlated positively with glucocorticoid agonists (\textit{Dexamethasone} \#15, \textit{Triamcinolone} \#22) ahead of antagonist \textit{Mifepristone} (\#77); linear subspace alignment inverted \textit{Dexamethasone} to Rank \#234/245 ($-0.665$; Fig.~\ref{fig:fig2}a). Across 0.05--5.0~$\mu$M, only 2/10 drugs scaled monotonically in DEG counts, with severe low-dose breakdown ($\cos(0.5,5.0) = 0.413$ vs.\ $\cos(0.05,5.0) = 0.194$, Wilcoxon $p = 0.0137$; Fig.~\ref{fig:fig2}b). Across 10 stratified A549 cells, in-distribution drugs were far more stable than OOD CRISPR ($\cos = 0.677$ vs.\ $0.499$, $p = 2.70 \times 10^{-46}$), and \textit{Homoharringtonine} suppressed \textit{SERPINE1} selectively in high-\textit{SERPINE1} cells ($1.852$ vs.\ $0.922$, $p = 0.0159$; Fig.~\ref{fig:fig2}c--d).
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth]{figures/fig2_polarity_dose_persister.png}
+\caption{\textbf{Polarity blindness, dose fragility, single-cell stability, and combinatorial dual CRISPR.} (\textbf{a}) \texttt{KD\_NR3C1} rank curve across 245 FDA drugs. (\textbf{b}) Same-drug cosine across 0.05, 0.5, and 5.0~$\mu$M. (\textbf{c}) Pairwise cell--cell stability across 10 stratified A549 cells. (\textbf{d}) Dual-CRISPR additivity vs.\ emergent top-50 DEGs.}
+\label{fig:fig2}
+\end{figure}
+
+\subsection{In-Distribution Immuno-Sensitization Screen and 10-Cell Verification}
+Naive Stage-2 LFC ranking suffered from a \texttt{mean\_delta\_global} inflation trap (11/25 [44\%] of top-25 naive hits emitted zero Stage-1 immune-UP genes). Filtering strictly for Stage-1 active tokens across all 245 FDA drugs (0/245 inducing \textit{CD274}/PD-L1; Fig.~\ref{fig:fig3}) and verifying the 8 top candidates across 10 stratified A549 cells (Fig.~\ref{fig:fig4}a, Table~\ref{tab:hits}) confirmed 100\% single-cell penetrance with zero trade-offs for \textbf{Pitavastatin} (\textit{B2M}$\uparrow$ 10/10, \textit{CA12}$\downarrow$ 10/10; 0 IO clinical trials), the replicated amide local anesthetic class \textbf{Ropivacaine/Levobupivacaine} (\textit{CALR}$\uparrow$ 20/20, \textit{SMAD3}$\downarrow$ 20/20; 0 IO trials), and \textbf{Trametinib} (\textit{B2M}$\uparrow$ 10/10, \textit{TGFB1}$\downarrow$ 10/10, \textit{TAP2}$\uparrow$ 5/10), alongside \textbf{Tucatinib} (\textit{B2M}$\uparrow$ 9/10, \textit{CA12}$\downarrow$ 9/10, \textit{SERPINE1}$\downarrow$ 6/10 and \#1 across 4/4 seeds). Multi-cell QC exposed \textbf{Temsirolimus} \textit{GPNMB} upregulation as a 1-seed artifact (0/10 replication) while confirming reproducible \textit{TAP1}$\downarrow$ (7/10) and \textit{VEGFA}$\uparrow$ (10/10).
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth]{figures/fig3_immuno_discovery.png}
+\caption{\textbf{Stage-1 active immuno-sensitizing Pareto screen in \textit{STK11}-null A549.} (\textbf{a}) Net Stage-1 antigen presentation/ICD score vs.\ immune-evasion/EMT collapse across 245 FDA-approved drugs. (\textbf{b}) Gene-by-drug Stage-1 signed rank heatmap.}
+\label{fig:fig3}
+\end{figure}
+
+\subsection{Reverse-Domain K562 Validation and Sampling-Noise Controls}
+In K562 (native CRISPRi, OOD drugs; Fig.~\ref{fig:fig4}b), on-target knockdown doubled to 31.2\% (5/16: \textit{XPO1} \#1, \textit{PSMB5} \#2, \textit{PARP1} \#5, \textit{TYMS} \#9, \textit{CDK4} \#359), yet siloing ($p = 6.31 \times 10^{-82}$), zero-shot cross-modal failure (0.5169, $p = 0.702$), and \textit{NR3C1} polarity blindness (\textit{Dexamethasone} \#14, \textit{Triamcinolone} \#16 vs.\ \textit{Mifepristone} \#34/69) replicated identically. Because K562 drugs are OOD (intra-modal AUROC = 0.5314, $p = 0.175$), LOPO Ridge failed (0.4617), establishing structured target-manifold pharmacology as the necessary condition for linear subspace rescue. Finally, 3-seed sampling controls (Fig.~\ref{fig:fig4}c) confirmed high reproducibility for in-distribution drugs (0.873; vs.\ greedy 0.891) and core essential \texttt{KD\_XPO1} (0.833), while OOD \texttt{KD\_MTOR} dropped sharply (0.647; vs.\ greedy 0.615), establishing 3-seed consensus as a zero-label epistemic uncertainty gate.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth]{figures/fig4_reviewer_verification.png}
+\caption{\textbf{Multi-cell penetrance, reverse-domain K562 symmetry, and sampling-noise controls.} (\textbf{a}) 10-cell single-cell penetrance across 8 lead immuno-sensitizing FDA drugs in A549. (\textbf{b}) Mirror-domain comparison between A549 and K562. (\textbf{c}) Variance decomposition across same-cell seeds, single cells, and concentrations.}
+\label{fig:fig4}
+\end{figure}
+
+\begin{table}[htbp]
+\centering
+\scriptsize
+\caption{\textbf{10-cell verified immuno-oncology leads in \textit{STK11}-null / \textit{KRAS} G12S A549 with external validation.}}
+\label{tab:hits}
+\begin{tabular}{@{}p{2.3cm}p{2.2cm}p{3.6cm}p{2.4cm}p{3.6cm}@{}}
+\toprule
+\textbf{Drug} & \textbf{Class} & \textbf{10-Cell Penetrance} & \textbf{Trade-offs} & \textbf{Clinical / Literature Evidence} \\
+\midrule
+\textbf{Pitavastatin} & HMGCR statin & \textit{B2M}$\uparrow$ 10/10, \textit{CA12}$\downarrow$ 10/10 & None (0/10 all) & 0 IO trials; NCT07351565; PMID 42620550 \\
+\textbf{Ropivacaine} / \textbf{Levobupivacaine} & Amide local anesthetics & \textit{CALR}$\uparrow$ 20/20, \textit{SMAD3}$\downarrow$ 20/20 & None (0/20 all) & 0 IO trials; NCT05172739; PMIDs 37153743, 29347949 \\
+\textbf{Trametinib} & MEK1/2i & \textit{B2M}$\uparrow$ 10/10, \textit{TGFB1}$\downarrow$ 10/10, \textit{TAP2}$\uparrow$ 5/10 & None (0/10 all) & 51 IO / 39 NSCLC trials; PMID 40486486 \\
+\textbf{Tucatinib} & HER2 TKI & \textit{B2M}$\uparrow$ 9/10, \textit{CA12}$\downarrow$ 9/10, \textit{SERPINE1}$\downarrow$ 6/10 & \textit{TAP1}$\downarrow$ 1/10 & 9 IO (NCT04789096); 0 \textit{STK11}-null NSCLC \\
+\textbf{Belinostat} & HDAC6i & \textit{CALR}$\uparrow$ 10/10, \textit{CA12}$\downarrow$ 4/10 & \textit{VEGFA}$\uparrow$ 6/10 & NCT05154994 (completed dual-ICI) \\
+\textbf{Glasdegib} & SMO inhibitor & \textit{B2M}/\textit{HLA-A}/\textit{C}$\uparrow$ 10/10, \textit{CALR}$\uparrow$ 8/10 & \textit{VEGFA}$\uparrow$ 10/10 & Strong triple MHC-I + angiogenesis trade-off \\
+\textbf{Temsirolimus} & mTORC1i & \textit{GPNMB}$\uparrow$ 0/10 (1-seed artifact) & \textit{TAP1}$\downarrow$ 7/10, \textit{VEGFA}$\uparrow$ 10/10 & PMIDs 41258504, 41779042, 42386964 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Conclusion}
+CellGemma delivers high-precision intra-modal small-molecule discovery when paired with Stage-1 active-token filtering, 10-cell penetrance verification, and 3-seed epistemic uncertainty gating, while cross-modality genetic-to-chemical translation requires supervised subspace alignment grounded in a structured target drug manifold.
+
+\end{document}

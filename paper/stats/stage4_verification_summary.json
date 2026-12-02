@@ -1,0 +1,58 @@
+{
+  "total_simulations": 665,
+  "block_a_runs": 80,
+  "block_b_k562": {
+    "on_target_kd_pct": 31.2,
+    "on_target_genes": [
+      "XPO1(#1)",
+      "PSMB5(#2)",
+      "PARP1(#5)",
+      "TYMS(#9)",
+      "CDK4(#359)"
+    ],
+    "intramodal_drug_auroc": 0.5314,
+    "intramodal_drug_p": 0.175,
+    "cc_mean": 0.251,
+    "dd_mean": 0.1967,
+    "cd_mean": 0.1114,
+    "silo_mwu_p": 6.31e-82,
+    "zeroshot_cross_modal_auroc": 0.5169,
+    "zeroshot_cross_modal_p": 0.7016,
+    "strict_lopo_auroc_k12_lam10": 0.4617,
+    "nr3c1_ranks_out_of_69": {
+      "Dexamethasone": 14,
+      "Triamcinolone": 16,
+      "Betamethasone": 26,
+      "Mifepristone_antagonist": 34,
+      "Budesonide": 35,
+      "Methylprednisolone": 50
+    }
+  },
+  "block_c_sampling": {
+    "Pitavastatin": {
+      "seed_cos": 0.8496,
+      "greedy_cos": 0.868,
+      "B2M_UP_4of4": true
+    },
+    "Tucatinib": {
+      "seed_cos": 0.8941,
+      "greedy_cos": 0.9056,
+      "SERPINE1_DN_rank1_4of4": true,
+      "B2M_UP_4of4": true
+    },
+    "Panobinostat": {
+      "seed_cos": 0.874,
+      "greedy_cos": 0.8986,
+      "MDM2_DN_4of4": true,
+      "CALR_UP_4of4": true
+    },
+    "KD_XPO1": {
+      "seed_cos": 0.8329,
+      "greedy_cos": 0.893
+    },
+    "KD_MTOR": {
+      "seed_cos": 0.6473,
+      "greedy_cos": 0.6154
+    }
+  }
+}

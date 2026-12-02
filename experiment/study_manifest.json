@@ -1,0 +1,497 @@
+{
+  "study_name": "CellGemma Cross-Modality Chemical Phenocopying of Undruggable Oncogenes & Immune-Evasion Reversal",
+  "version": "v1.0",
+  "model_id": "google/cellgemma-e4b",
+  "default_drug_concentration_um": 0.5,
+  "drug_panel_csv": "fda_drug_panel_245.csv",
+  "n_drugs": 245,
+  "n_crispr": 32,
+  "cells": {
+    "tahoe": {
+      "medoid_idx": 23,
+      "medoid_cell_id": "95_127_174-lib_1877",
+      "stratified_20_idxs": [
+        23,
+        54,
+        55,
+        68,
+        98,
+        56,
+        43,
+        3,
+        76,
+        29,
+        69,
+        41,
+        58,
+        9,
+        10,
+        5,
+        37,
+        46,
+        92,
+        86
+      ]
+    },
+    "k562": {
+      "medoid_idx": 18,
+      "medoid_cell_id": "CCTTCAGAGGCATGGT-1",
+      "stratified_20_idxs": [
+        18,
+        24,
+        87,
+        62,
+        94,
+        78,
+        42,
+        98,
+        57,
+        33,
+        1,
+        49,
+        20,
+        54,
+        3,
+        19,
+        27,
+        88,
+        15,
+        84
+      ]
+    }
+  },
+  "positive_controls": [
+    {
+      "id": "KD_MAP2K1",
+      "genes": [
+        "MAP2K1"
+      ],
+      "category": "positive_inhibitor",
+      "pathway": "MAPK/MEK",
+      "expected_drugs": [
+        "Cobimetinib",
+        "Lidocaine (hydrochloride)",
+        "Trametinib"
+      ]
+    },
+    {
+      "id": "KD_EGFR",
+      "genes": [
+        "EGFR"
+      ],
+      "category": "positive_inhibitor",
+      "pathway": "RTK/EGFR",
+      "expected_drugs": [
+        "Afatinib",
+        "Almonertinib (mesylate)",
+        "Erlotinib",
+        "Gefitinib",
+        "Lapatinib ditosylate",
+        "Neratinib",
+        "Osimertinib (mesylate)",
+        "Vandetanib"
+      ]
+    },
+    {
+      "id": "KD_HDAC1",
+      "genes": [
+        "HDAC1"
+      ],
+      "category": "positive_inhibitor",
+      "pathway": "Epigenetics/HDAC",
+      "expected_drugs": [
+        "Panobinostat",
+        "Tucidinostat"
+      ]
+    },
+    {
+      "id": "KD_HDAC2",
+      "genes": [
+        "HDAC2"
+      ],
+      "category": "positive_inhibitor",
+      "pathway": "Epigenetics/HDAC",
+      "expected_drugs": [
+        "Panobinostat",
+        "Tucidinostat"
+      ]
+    },
+    {
+      "id": "KD_HDAC6",
+      "genes": [
+        "HDAC6"
+      ],
+      "category": "positive_inhibitor",
+      "pathway": "Epigenetics/HDAC",
+      "expected_drugs": [
+        "Belinostat",
+        "Panobinostat"
+      ]
+    },
+    {
+      "id": "KD_DNMT1",
+      "genes": [
+        "DNMT1"
+      ],
+      "category": "positive_inhibitor",
+      "pathway": "Epigenetics/DNMT",
+      "expected_drugs": [
+        "5-Azacytidine",
+        "Decitabine",
+        "Procainamide (hydrochloride)"
+      ]
+    },
+    {
+      "id": "KD_PSMB5",
+      "genes": [
+        "PSMB5"
+      ],
+      "category": "positive_inhibitor",
+      "pathway": "Proteasome",
+      "expected_drugs": [
+        "Bortezomib",
+        "Ixazomib"
+      ]
+    },
+    {
+      "id": "KD_CDK4",
+      "genes": [
+        "CDK4"
+      ],
+      "category": "positive_inhibitor",
+      "pathway": "CellCycle/CDK",
+      "expected_drugs": [
+        "Abemaciclib",
+        "palbociclib",
+        "Ribociclib"
+      ]
+    },
+    {
+      "id": "KD_CDK6",
+      "genes": [
+        "CDK6"
+      ],
+      "category": "positive_inhibitor",
+      "pathway": "CellCycle/CDK",
+      "expected_drugs": [
+        "Abemaciclib",
+        "palbociclib",
+        "Ribociclib"
+      ]
+    },
+    {
+      "id": "KD_MTOR",
+      "genes": [
+        "MTOR"
+      ],
+      "category": "positive_inhibitor",
+      "pathway": "PI3K/mTOR",
+      "expected_drugs": [
+        "Everolimus",
+        "Rapamycin",
+        "Temsirolimus"
+      ]
+    },
+    {
+      "id": "KD_TOP2A",
+      "genes": [
+        "TOP2A"
+      ],
+      "category": "positive_inhibitor",
+      "pathway": "Topoisomerase II",
+      "expected_drugs": [
+        "Amsacrine",
+        "Doxorubicin (hydrochloride)",
+        "Epirubicin (hydrochloride)",
+        "Idarubicin (hydrochloride)",
+        "Mitoxantrone (dihydrochloride)"
+      ]
+    },
+    {
+      "id": "KD_TOP1",
+      "genes": [
+        "TOP1"
+      ],
+      "category": "positive_inhibitor",
+      "pathway": "Topoisomerase I",
+      "expected_drugs": [
+        "Doxorubicin (hydrochloride)",
+        "Irinotecan",
+        "Topotecan (hydrochloride)"
+      ]
+    },
+    {
+      "id": "KD_XPO1",
+      "genes": [
+        "XPO1"
+      ],
+      "category": "positive_inhibitor",
+      "pathway": "Nuclear Export",
+      "expected_drugs": [
+        "Selinexor"
+      ]
+    },
+    {
+      "id": "KD_TYMS",
+      "genes": [
+        "TYMS"
+      ],
+      "category": "positive_inhibitor",
+      "pathway": "Nucleotide Synthesis",
+      "expected_drugs": [
+        "5-Fluorouracil",
+        "Pemetrexed",
+        "Raltitrexed"
+      ]
+    },
+    {
+      "id": "KD_PARP1",
+      "genes": [
+        "PARP1"
+      ],
+      "category": "positive_inhibitor",
+      "pathway": "DNA Repair/PARP",
+      "expected_drugs": [
+        "olaparib",
+        "Rucaparib (phosphate)"
+      ]
+    },
+    {
+      "id": "KD_NR3C1",
+      "genes": [
+        "NR3C1"
+      ],
+      "category": "sign_flip_control",
+      "pathway": "Glucocorticoid Receptor (Antagonist=+, Agonist=-)",
+      "expected_drugs": [
+        "Betamethasone dipropionate",
+        "Budesonide",
+        "Dexamethasone",
+        "Methylprednisolone succinate",
+        "Mifepristone",
+        "Triamcinolone"
+      ]
+    }
+  ],
+  "undruggable_targets": [
+    {
+      "id": "KD_KRAS",
+      "genes": [
+        "KRAS"
+      ],
+      "category": "undruggable_single",
+      "rationale": "A549 homozygous KRAS p.G12S GoF (non-G12C, undruggable by sotorasib/adagrasib)"
+    },
+    {
+      "id": "KD_MYC",
+      "genes": [
+        "MYC"
+      ],
+      "category": "undruggable_single",
+      "rationale": "Canonical undruggable master oncogenic transcription factor"
+    },
+    {
+      "id": "KD_NFE2L2",
+      "genes": [
+        "NFE2L2"
+      ],
+      "category": "undruggable_single",
+      "rationale": "Hyperactive NRF2 antioxidant/chemoresistance master TF in A549 (100% cells)"
+    },
+    {
+      "id": "KD_SMARCA2",
+      "genes": [
+        "SMARCA2"
+      ],
+      "category": "undruggable_single",
+      "rationale": "Synthetic-lethal paralog vulnerability in SMARCA4 p.Q729fs LoF A549"
+    },
+    {
+      "id": "KD_YAP1",
+      "genes": [
+        "YAP1"
+      ],
+      "category": "undruggable_single",
+      "rationale": "Hippo effector driving EMT & targeted-therapy persister state (100% A549)"
+    },
+    {
+      "id": "KD_WWTR1",
+      "genes": [
+        "WWTR1"
+      ],
+      "category": "undruggable_single",
+      "rationale": "TAZ Hippo paralog co-driving A549 mesenchymal resistance (100% A549)"
+    },
+    {
+      "id": "KD_TEAD1",
+      "genes": [
+        "TEAD1"
+      ],
+      "category": "undruggable_single",
+      "rationale": "Core DNA-binding partner of YAP1/WWTR1 (99% A549)"
+    },
+    {
+      "id": "KD_STAT3",
+      "genes": [
+        "STAT3"
+      ],
+      "category": "undruggable_single",
+      "rationale": "Oncogenic cytokine/immune-evasion transcription factor (100% A549)"
+    },
+    {
+      "id": "KD_CTNNB1",
+      "genes": [
+        "CTNNB1"
+      ],
+      "category": "undruggable_single",
+      "rationale": "Wnt/beta-catenin transcriptional hub linked to T-cell exclusion (100% A549)"
+    },
+    {
+      "id": "KD_PTPN11",
+      "genes": [
+        "PTPN11"
+      ],
+      "category": "undruggable_single",
+      "rationale": "SHP2 upstream RAS-MAPK signaling node (98% A549)"
+    },
+    {
+      "id": "KD_EZH2",
+      "genes": [
+        "EZH2"
+      ],
+      "category": "undruggable_single",
+      "rationale": "PRC2 epigenetic silencer; synthetic-lethal axis in SMARCA4-mutant tumors"
+    },
+    {
+      "id": "KD_BRD4",
+      "genes": [
+        "BRD4"
+      ],
+      "category": "undruggable_single",
+      "rationale": "Super-enhancer reader sustaining MYC/oncogenic transcription (99% A549)"
+    }
+  ],
+  "dual_targets": [
+    {
+      "id": "KD_KRAS_PTPN11",
+      "genes": [
+        "KRAS",
+        "PTPN11"
+      ],
+      "category": "undruggable_dual",
+      "rationale": "Vertical RAS-SHP2 blockade to prevent RTK feedback reactivation"
+    },
+    {
+      "id": "KD_MYC_DNMT1",
+      "genes": [
+        "MYC",
+        "DNMT1"
+      ],
+      "category": "undruggable_dual",
+      "rationale": "Dual proliferation collapse + epigenetic antigen unmasking"
+    },
+    {
+      "id": "KD_YAP1_WWTR1",
+      "genes": [
+        "YAP1",
+        "WWTR1"
+      ],
+      "category": "undruggable_dual",
+      "rationale": "Complete paralog-buffered Hippo/YAP-TAZ pathway ablation"
+    },
+    {
+      "id": "KD_SMARCA2_EZH2",
+      "genes": [
+        "SMARCA2",
+        "EZH2"
+      ],
+      "category": "undruggable_dual",
+      "rationale": "Dual SWI/SNF-PRC2 chromatin vulnerability in SMARCA4-null lung cancer"
+    }
+  ],
+  "signatures": {
+    "antigen_presentation_icd": [
+      "B2M",
+      "HLA-A",
+      "HLA-B",
+      "HLA-C",
+      "TAP1",
+      "TAP2",
+      "PSMB8",
+      "PSMB9",
+      "CALR",
+      "ICAM1",
+      "NLRC5",
+      "GPNMB"
+    ],
+    "immune_evasion_emt_shield": [
+      "CD274",
+      "SERPINE1",
+      "SMAD3",
+      "VIM",
+      "FN1",
+      "CA12",
+      "MDM2",
+      "SNAI2",
+      "ZEB1",
+      "TGFB1",
+      "VEGFA"
+    ],
+    "nrf2_regulon": [
+      "NQO1",
+      "GCLM",
+      "GCLC",
+      "AKR1C1",
+      "AKR1C2",
+      "AKR1C3",
+      "TXNRD1",
+      "SLC7A11",
+      "HMOX1",
+      "FTH1",
+      "FTL",
+      "GSR",
+      "ME1"
+    ],
+    "myc_regulon": [
+      "MYC",
+      "ODC1",
+      "SRM",
+      "NPM1",
+      "NCL",
+      "PAICS",
+      "C1QBP",
+      "WDR43",
+      "RRP1B",
+      "NOP16",
+      "NOLC1",
+      "DCTPP1",
+      "EIF4E"
+    ],
+    "yap_taz_regulon": [
+      "YAP1",
+      "WWTR1",
+      "CCN1",
+      "CCN2",
+      "ANKRD1",
+      "AXL",
+      "AMOTL2",
+      "CRIM1",
+      "F3",
+      "IGFBP3",
+      "THBS1"
+    ],
+    "mapk_kras_regulon": [
+      "DUSP4",
+      "DUSP5",
+      "DUSP6",
+      "SPRY2",
+      "SPRY4",
+      "ETV4",
+      "ETV5",
+      "EGR1",
+      "FOSL1",
+      "PHLDA1",
+      "CCND1"
+    ]
+  }
+}

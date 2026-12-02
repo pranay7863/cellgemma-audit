@@ -1,0 +1,1582 @@
+{
+  "hitCount": 749,
+  "nextCursorMark": "AoJbIyg0NzE3MzM4Nw==",
+  "results": [
+    {
+      "id": "35974096",
+      "source": "MED",
+      "pmid": "35974096",
+      "pmcid": "PMC9380983",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC9380983"
+        ]
+      },
+      "doi": "10.1038/s41573-022-00520-5",
+      "title": "Macrophages as tools and targets in cancer therapy.",
+      "authorString": "Mantovani A, Allavena P, Marchesi F, Garlanda C.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Mantovani A",
+            "lastName": "Mantovani",
+            "firstName": "Alberto",
+            "initials": "A",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0001-5578-236X"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Biomedical Sciences, Humanitas University, Milan, Italy. alberto.mantovani@humanitasresearch.it."
+                },
+                {
+                  "affiliation": "IRCCS- Humanitas Research Hospital, Milan, Italy. alberto.mantovani@humanitasresearch.it."
+                },
+                {
+                  "affiliation": "The William Harvey Research Institute, Queen Mary University of London, London, UK. alberto.mantovani@humanitasresearch.it."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Allavena P",
+            "lastName": "Allavena",
+            "firstName": "Paola",
+            "initials": "P",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Biomedical Sciences, Humanitas University, Milan, Italy."
+                },
+                {
+                  "affiliation": "IRCCS- Humanitas Research Hospital, Milan, Italy."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Marchesi F",
+            "lastName": "Marchesi",
+            "firstName": "Federica",
+            "initials": "F",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-7212-5721"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "IRCCS- Humanitas Research Hospital, Milan, Italy."
+                },
+                {
+                  "affiliation": "Department of Medical Biotechnology and Translational Medicine, University of Milan, Milan, Italy."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Garlanda C",
+            "lastName": "Garlanda",
+            "firstName": "Cecilia",
+            "initials": "C",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-1510-7703"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Biomedical Sciences, Humanitas University, Milan, Italy."
+                },
+                {
+                  "affiliation": "IRCCS- Humanitas Research Hospital, Milan, Italy."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0001-5578-236X"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-1510-7703"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-7212-5721"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "altmetrics",
+          "supporting_data"
+        ]
+      },
+      "journalInfo": {
+        "issue": "11",
+        "volume": "21",
+        "journalIssueId": 3448311,
+        "dateOfPublication": "2022 Nov",
+        "monthOfPublication": 11,
+        "yearOfPublication": 2022,
+        "journal": {
+          "medlineAbbreviation": "Nat Rev Drug Discov",
+          "title": "Nature reviews. Drug discovery",
+          "essn": "1474-1784",
+          "issn": "1474-1776",
+          "nlmid": "101124171",
+          "isoabbreviation": "Nat Rev Drug Discov"
+        },
+        "printPublicationDate": "2022-11-01"
+      },
+      "pubYear": "2022",
+      "pageInfo": "799-820",
+      "abstractText": "Tumour-associated macrophages are an essential component of the tumour microenvironment and have a role in the orchestration of angiogenesis, extracellular matrix remodelling, cancer cell proliferation, metastasis and immunosuppression, as well as in resistance to chemotherapeutic agents and checkpoint blockade immunotherapy. Conversely, when appropriately activated, macrophages can mediate phagocytosis of cancer cells and cytotoxic tumour killing, and engage in effective bidirectional interactions with components of the innate and adaptive immune system. Therefore, they have emerged as therapeutic targets in cancer therapy. Macrophage-targeting strategies include inhibitors of cytokines and chemokines involved in the recruitment and polarization of tumour-promoting myeloid cells as well as activators of their antitumorigenic and immunostimulating functions. Early clinical trials suggest that targeting negative regulators (checkpoints) of myeloid cell function indeed has antitumor potential. Finally, given the continuous recruitment of myelomonocytic cells into tumour tissues, macrophages are candidates for cell therapy with the development of chimeric antigen receptor effector cells. Macrophage-centred therapeutic strategies have the potential to complement, and synergize with, currently available tools in the oncology armamentarium.",
+      "affiliation": "Department of Biomedical Sciences, Humanitas University, Milan, Italy. alberto.mantovani@humanitasresearch.it.",
+      "publicationStatus": "ppublish",
+      "language": "eng",
+      "pubModel": "Print-Electronic",
+      "pubTypeList": {
+        "pubType": [
+          "review-article",
+          "Review",
+          "Journal Article"
+        ]
+      },
+      "meshHeadingList": {
+        "meshHeading": [
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Macrophages"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Humans"
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Neoplasms",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "TH",
+                  "qualifierName": "therapy"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Antineoplastic Agents",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "PD",
+                  "qualifierName": "pharmacology"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Immunotherapy"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Tumor Microenvironment"
+          }
+        ]
+      },
+      "chemicalList": {
+        "chemical": [
+          {
+            "name": "Antineoplastic Agents",
+            "registryNumber": "0"
+          }
+        ]
+      },
+      "subsetList": {
+        "subset": [
+          {
+            "code": "IM",
+            "name": "Index Medicus"
+          }
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Free",
+            "availabilityCode": "F",
+            "documentStyle": "pdf",
+            "site": "Unpaywall",
+            "url": "https://www.nature.com/articles/s41573-022-00520-5.pdf"
+          },
+          {
+            "availability": "Free",
+            "availabilityCode": "F",
+            "documentStyle": "pdf",
+            "site": "Unpaywall",
+            "url": "https://www.nature.com/articles/s41573-022-00520-5.pdf"
+          },
+          {
+            "availability": "Free",
+            "availabilityCode": "F",
+            "documentStyle": "pdf",
+            "site": "Unpaywall",
+            "url": "https://www.nature.com/articles/s41573-022-00520-5.pdf"
+          },
+          {
+            "availability": "Free",
+            "availabilityCode": "F",
+            "documentStyle": "pdf",
+            "site": "Unpaywall",
+            "url": "https://www.nature.com/articles/s41573-022-00520-5.pdf"
+          },
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.1038/s41573-022-00520-5"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC9380983"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC9380983?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 1667,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "N",
+      "hasLabsLinks": "Y",
+      "hasData": "Y",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "Y",
+      "tmAccessionTypeList": {
+        "accessionType": [
+          "eudract",
+          "nct",
+          "doi"
+        ]
+      },
+      "dateOfCompletion": "2022-11-09",
+      "dateOfCreation": "2022-08-16",
+      "dateOfRevision": "2022-12-01",
+      "electronicPublicationDate": "2022-08-16",
+      "firstPublicationDate": "2022-08-16",
+      "firstIndexDate": "2022-08-17",
+      "fullTextReceivedDate": "2025-02-05",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "35922662",
+      "source": "MED",
+      "pmid": "35922662",
+      "pmcid": "PMC9362342",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC9362342"
+        ]
+      },
+      "doi": "10.1038/s41581-022-00601-z",
+      "title": "Cellular senescence: the good, the bad and the unknown.",
+      "authorString": "Huang W, Hickson LJ, Eirin A, Kirkland JL, Lerman LO.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Huang W",
+            "lastName": "Huang",
+            "firstName": "Weijun",
+            "initials": "W",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-2704-4674"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Division of Nephrology and Hypertension, Mayo Clinic, Rochester, MN, USA."
+                },
+                {
+                  "affiliation": "Key Laboratory of Chinese Internal Medicine of Ministry of Education and Beijing, Dongzhimen Hospital Affiliated to Beijing University of Chinese Medicine, Beijing, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Hickson LJ",
+            "lastName": "Hickson",
+            "firstName": "LaTonya J",
+            "initials": "LJ",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Division of Nephrology and Hypertension, Mayo Clinic, Jacksonville, FL, USA."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Eirin A",
+            "lastName": "Eirin",
+            "firstName": "Alfonso",
+            "initials": "A",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-3864-9644"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Division of Nephrology and Hypertension, Mayo Clinic, Rochester, MN, USA."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Kirkland JL",
+            "lastName": "Kirkland",
+            "firstName": "James L",
+            "initials": "JL",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0003-1676-4905"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Robert and Arlene Kogod Center on Aging, Mayo Clinic, Rochester, MN, USA."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Lerman LO",
+            "lastName": "Lerman",
+            "firstName": "Lilach O",
+            "initials": "LO",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-3271-3887"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Division of Nephrology and Hypertension, Mayo Clinic, Rochester, MN, USA. lerman.lilach@mayo.edu."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0002-2704-4674"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-3271-3887"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-3864-9644"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0003-1676-4905"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "altmetrics",
+          "supporting_data"
+        ]
+      },
+      "journalInfo": {
+        "issue": "10",
+        "volume": "18",
+        "journalIssueId": 3427604,
+        "dateOfPublication": "2022 Oct",
+        "monthOfPublication": 10,
+        "yearOfPublication": 2022,
+        "journal": {
+          "medlineAbbreviation": "Nat Rev Nephrol",
+          "title": "Nature reviews. Nephrology",
+          "essn": "1759-507X",
+          "issn": "1759-5061",
+          "nlmid": "101500081",
+          "isoabbreviation": "Nat Rev Nephrol"
+        },
+        "printPublicationDate": "2022-10-01"
+      },
+      "pubYear": "2022",
+      "pageInfo": "611-627",
+      "abstractText": "Cellular senescence is a ubiquitous process with roles in tissue remodelling, including wound repair and embryogenesis. However, prolonged senescence can be maladaptive, leading to cancer development and age-related diseases. Cellular senescence involves cell-cycle arrest and the release of inflammatory cytokines with autocrine, paracrine and endocrine activities. Senescent cells also exhibit morphological alterations, including flattened cell bodies, vacuolization and granularity in the cytoplasm and abnormal organelles. Several biomarkers of cellular senescence have been identified, including SA-\u03b2gal, p16 and p21; however, few markers have high sensitivity and specificity. In addition to driving ageing, senescence of immune and parenchymal cells contributes to the development of a variety of diseases and metabolic disorders. In the kidney, senescence might have beneficial roles during development and recovery from injury, but can also contribute to the progression of acute kidney injury and chronic kidney disease. Therapies that target senescence, including senolytic and senomorphic drugs, stem cell therapies and other interventions, have been shown to extend lifespan and reduce tissue injury in various animal models. Early clinical trials confirm that senotherapeutic approaches could be beneficial in human disease. However, larger clinical trials are needed to translate these approaches to patient care.",
+      "affiliation": "Division of Nephrology and Hypertension, Mayo Clinic, Rochester, MN, USA.",
+      "publicationStatus": "ppublish",
+      "language": "eng",
+      "pubModel": "Print-Electronic",
+      "pubTypeList": {
+        "pubType": [
+          "Research Support, Non-U.S. Gov't",
+          "review-article",
+          "Review",
+          "Journal Article",
+          "Research Support, N.I.H., Extramural"
+        ]
+      },
+      "grantsList": {
+        "grant": [
+          {
+            "agency": "NIA NIH HHS",
+            "acronym": "AG",
+            "grantId": "R33 AG061456",
+            "orderIn": 0
+          },
+          {
+            "agency": "NIA NIH HHS",
+            "acronym": "AG",
+            "grantId": "R01 AG013925",
+            "orderIn": 0
+          },
+          {
+            "agency": "NIDDK NIH HHS",
+            "acronym": "DK",
+            "grantId": "R01 DK120292",
+            "orderIn": 0
+          },
+          {
+            "agency": "NIDDK NIH HHS",
+            "acronym": "DK",
+            "grantId": "R01 DK122734",
+            "orderIn": 0
+          },
+          {
+            "agency": "NIA NIH HHS",
+            "acronym": "AG",
+            "grantId": "R21 AG062104",
+            "orderIn": 0
+          },
+          {
+            "agency": "NIA NIH HHS",
+            "acronym": "AG",
+            "grantId": "R37 AG013925",
+            "orderIn": 0
+          }
+        ]
+      },
+      "meshHeadingList": {
+        "meshHeading": [
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Animals"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Humans"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Cytokines"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Aging"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Biomarkers",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "ME",
+                  "qualifierName": "metabolism"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Cellular Senescence"
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Senotherapeutics"
+          }
+        ]
+      },
+      "chemicalList": {
+        "chemical": [
+          {
+            "name": "Cytokines",
+            "registryNumber": "0"
+          },
+          {
+            "name": "Biomarkers",
+            "registryNumber": "0"
+          },
+          {
+            "name": "Senotherapeutics",
+            "registryNumber": "0"
+          }
+        ]
+      },
+      "subsetList": {
+        "subset": [
+          {
+            "code": "IM",
+            "name": "Index Medicus"
+          }
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Free",
+            "availabilityCode": "F",
+            "documentStyle": "pdf",
+            "site": "Unpaywall",
+            "url": "https://www.nature.com/articles/s41581-022-00601-z.pdf"
+          },
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.1038/s41581-022-00601-z"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC9362342"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC9362342?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 1051,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "N",
+      "hasLabsLinks": "Y",
+      "hasData": "Y",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "Y",
+      "tmAccessionTypeList": {
+        "accessionType": [
+          "doi"
+        ]
+      },
+      "dateOfCompletion": "2022-09-22",
+      "dateOfCreation": "2022-08-03",
+      "dateOfRevision": "2026-11-21",
+      "electronicPublicationDate": "2022-08-03",
+      "firstPublicationDate": "2022-08-03",
+      "firstIndexDate": "2022-08-05",
+      "fullTextReceivedDate": "2025-02-05",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "36038913",
+      "source": "MED",
+      "pmid": "36038913",
+      "pmcid": "PMC9422136",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC9422136"
+        ]
+      },
+      "doi": "10.1186/s13045-022-01341-0",
+      "title": "Recent advances in therapeutic strategies for triple-negative breast cancer.",
+      "authorString": "Li Y, Zhang H, Merkher Y, Chen L, Liu N, Leonov S, Chen Y.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Li Y",
+            "lastName": "Li",
+            "firstName": "Yun",
+            "initials": "Y",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Oncology, NHC Key Laboratory of Cancer Proteomics, Laboratory of Structural Biology, Xiangya Hospital, Central South University, Changsha, 410008, Hunan, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Zhang H",
+            "lastName": "Zhang",
+            "firstName": "Huajun",
+            "initials": "H",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Oncology, NHC Key Laboratory of Cancer Proteomics, Laboratory of Structural Biology, Xiangya Hospital, Central South University, Changsha, 410008, Hunan, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Merkher Y",
+            "lastName": "Merkher",
+            "firstName": "Yulia",
+            "initials": "Y",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-5719-5609"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "School of Biological and Medical Physics, Moscow Institute of Physics and Technology, Dolgoprudny, Moscow Region, Russia, 141700."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Chen L",
+            "lastName": "Chen",
+            "firstName": "Lin",
+            "initials": "L",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Oncology, NHC Key Laboratory of Cancer Proteomics, Laboratory of Structural Biology, Xiangya Hospital, Central South University, Changsha, 410008, Hunan, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Liu N",
+            "lastName": "Liu",
+            "firstName": "Na",
+            "initials": "N",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Endocrinology, Xiangya Hospital, Central South University, Changsha, 410008, Hunan, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Leonov S",
+            "lastName": "Leonov",
+            "firstName": "Sergey",
+            "initials": "S",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "School of Biological and Medical Physics, Moscow Institute of Physics and Technology, Dolgoprudny, Moscow Region, Russia, 141700. leonov.sv@mipt.ru."
+                },
+                {
+                  "affiliation": "Institute of Cell Biophysics, Russian Academy of Sciences, Pushchino, Russia, 142290. leonov.sv@mipt.ru."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Chen Y",
+            "lastName": "Chen",
+            "firstName": "Yongheng",
+            "initials": "Y",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Oncology, NHC Key Laboratory of Cancer Proteomics, Laboratory of Structural Biology, Xiangya Hospital, Central South University, Changsha, 410008, Hunan, China. yonghenc@163.com."
+                },
+                {
+                  "affiliation": "National Clinical Research Center for Geriatric Disorders, Xiangya Hospital, Central South University, Changsha, 410008, Hunan, China. yonghenc@163.com."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0002-5719-5609"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "altmetrics",
+          "supporting_data"
+        ]
+      },
+      "journalInfo": {
+        "issue": "1",
+        "volume": "15",
+        "journalIssueId": 3401485,
+        "dateOfPublication": "2022 Aug",
+        "monthOfPublication": 8,
+        "yearOfPublication": 2022,
+        "journal": {
+          "medlineAbbreviation": "J Hematol Oncol",
+          "title": "Journal of hematology & oncology",
+          "essn": "1756-8722",
+          "issn": "1756-8722",
+          "nlmid": "101468937",
+          "isoabbreviation": "J Hematol Oncol"
+        },
+        "printPublicationDate": "2022-08-01"
+      },
+      "pubYear": "2022",
+      "pageInfo": "121",
+      "abstractText": "Triple-negative breast cancer (TNBC) is the most malignant subtype of breast cancer (BC) with a poor prognosis. Current treatment options are limited to surgery, adjuvant chemotherapy and radiotherapy; however, a proportion of patients have missed the surgical window at the time of diagnosis. TNBC is a highly heterogeneous cancer with specific mutations and aberrant activation of signaling pathways. Hence, targeted therapies, such as those targeting DNA repair pathways, androgen receptor signaling pathways, and kinases, represent promising treatment options against TNBC. In addition, immunotherapy has also been demonstrated to improve overall survival and response in TNBC. In this review, we summarize recent key advances in therapeutic strategies based on molecular subtypes in TNBC.",
+      "affiliation": "Department of Oncology, NHC Key Laboratory of Cancer Proteomics, Laboratory of Structural Biology, Xiangya Hospital, Central South University, Changsha, 410008, Hunan, China.",
+      "publicationStatus": "epublish",
+      "language": "eng",
+      "pubModel": "Electronic",
+      "pubTypeList": {
+        "pubType": [
+          "Research Support, Non-U.S. Gov't",
+          "review-article",
+          "Review",
+          "Journal Article"
+        ]
+      },
+      "meshHeadingList": {
+        "meshHeading": [
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Humans"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Immunotherapy"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Signal Transduction"
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Triple Negative Breast Neoplasms",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "GE",
+                  "qualifierName": "genetics"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "ME",
+                  "qualifierName": "metabolism"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "TH",
+                  "qualifierName": "therapy"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "keywordList": {
+        "keyword": [
+          "Immunotherapy",
+          "Combination therapy",
+          "Targeted Therapy",
+          "Triple-negative Breast Cancer"
+        ]
+      },
+      "subsetList": {
+        "subset": [
+          {
+            "code": "IM",
+            "name": "Index Medicus"
+          }
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Unpaywall",
+            "url": "https://jhoonline.biomedcentral.com/counter/pdf/10.1186/s13045-022-01341-0"
+          },
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.1186/s13045-022-01341-0"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC9422136"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC9422136?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 798,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "N",
+      "hasLabsLinks": "Y",
+      "hasData": "Y",
+      "license": "cc by",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "Y",
+      "tmAccessionTypeList": {
+        "accessionType": [
+          "gen",
+          "nct",
+          "doi"
+        ]
+      },
+      "dateOfCompletion": "2022-08-31",
+      "dateOfCreation": "2022-08-29",
+      "dateOfRevision": "2025-07-28",
+      "electronicPublicationDate": "2022-08-29",
+      "firstPublicationDate": "2022-08-29",
+      "firstIndexDate": "2022-08-30",
+      "fullTextReceivedDate": "2025-02-04",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "39420203",
+      "source": "MED",
+      "pmid": "39420203",
+      "pmcid": "PMC11491057",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC11491057"
+        ]
+      },
+      "doi": "10.1038/s41392-024-01979-x",
+      "title": "Cold and hot tumors: from molecular mechanisms to targeted therapy.",
+      "authorString": "Wu B, Zhang B, Li B, Wu H, Jiang M.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Wu B",
+            "lastName": "Wu",
+            "firstName": "Bo",
+            "initials": "B",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Neurology, The Fourth Affiliated Hospital, China Medical University, Shenyang, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Zhang B",
+            "lastName": "Zhang",
+            "firstName": "Bo",
+            "initials": "B",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Youth League Committee, The Fourth Affiliated Hospital, China Medical University, Shenyang, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Li B",
+            "lastName": "Li",
+            "firstName": "Bowen",
+            "initials": "B",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Pancreatic and Gastrointestinal Surgery, Ningbo No. 2 Hospital, Ningbo, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Wu H",
+            "lastName": "Wu",
+            "firstName": "Haoqi",
+            "initials": "H",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Gynaecology and Obstetrics, The Second Hospital of Dalian Medical University, Dalian, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Jiang M",
+            "lastName": "Jiang",
+            "firstName": "Meixi",
+            "initials": "M",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Neurology, The Fourth Affiliated Hospital, China Medical University, Shenyang, China. jmx13082206769@163.com."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "altmetrics",
+          "supporting_data"
+        ]
+      },
+      "journalInfo": {
+        "issue": "1",
+        "volume": "9",
+        "journalIssueId": 3834227,
+        "dateOfPublication": "2024 Oct",
+        "monthOfPublication": 10,
+        "yearOfPublication": 2024,
+        "journal": {
+          "medlineAbbreviation": "Signal Transduct Target Ther",
+          "title": "Signal transduction and targeted therapy",
+          "essn": "2059-3635",
+          "issn": "2095-9907",
+          "nlmid": "101676423",
+          "isoabbreviation": "Signal Transduct Target Ther"
+        },
+        "printPublicationDate": "2024-10-01"
+      },
+      "pubYear": "2024",
+      "pageInfo": "274",
+      "abstractText": "Immunotherapy has made significant strides in cancer treatment, particularly through immune checkpoint blockade (ICB), which has shown notable clinical benefits across various tumor types. Despite the transformative impact of ICB treatment in cancer therapy, only a minority of patients exhibit a positive response to it. In patients with solid tumors, those who respond well to ICB treatment typically demonstrate an active immune profile referred to as the \"hot\" (immune-inflamed) phenotype. On the other hand, non-responsive patients may exhibit a distinct \"cold\" (immune-desert) phenotype, differing from the features of \"hot\" tumors. Additionally, there is a more nuanced \"excluded\" immune phenotype, positioned between the \"cold\" and \"hot\" categories, known as the immune \"excluded\" type. Effective differentiation between \"cold\" and \"hot\" tumors, and understanding tumor intrinsic factors, immune characteristics, TME, and external factors are critical for predicting tumor response and treatment results. It is widely accepted that ICB therapy exerts a more profound effect on \"hot\" tumors, with limited efficacy against \"cold\" or \"altered\" tumors, necessitating combinations with other therapeutic modalities to enhance immune cell infiltration into tumor tissue and convert \"cold\" or \"altered\" tumors into \"hot\" ones. Therefore, aligning with the traits of \"cold\" and \"hot\" tumors, this review systematically delineates the respective immune characteristics, influencing factors, and extensively discusses varied treatment approaches and drug targets based on \"cold\" and \"hot\" tumors to assess clinical efficacy.",
+      "affiliation": "Department of Neurology, The Fourth Affiliated Hospital, China Medical University, Shenyang, China.",
+      "publicationStatus": "epublish",
+      "language": "eng",
+      "pubModel": "Electronic",
+      "pubTypeList": {
+        "pubType": [
+          "Research Support, Non-U.S. Gov't",
+          "review-article",
+          "Review",
+          "Journal Article"
+        ]
+      },
+      "grantsList": {
+        "grant": [
+          {
+            "agency": "National Natural Science Foundation of China",
+            "grantId": "82073286",
+            "orderIn": 0
+          },
+          {
+            "agency": "National Natural Science Foundation of China (National Science Foundation of China)",
+            "grantId": "82073286",
+            "orderIn": 0
+          },
+          {
+            "agency": "National Natural Science Foundation of China (National Science Foundation of China)",
+            "grantId": "82170047",
+            "orderIn": 0
+          },
+          {
+            "agency": "National Natural Science Foundation of China",
+            "grantId": "82170047",
+            "orderIn": 0
+          }
+        ]
+      },
+      "meshHeadingList": {
+        "meshHeading": [
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Humans"
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Neoplasms",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "DT",
+                  "qualifierName": "drug therapy"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "GE",
+                  "qualifierName": "genetics"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "IM",
+                  "qualifierName": "immunology"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "TH",
+                  "qualifierName": "therapy"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Immunotherapy"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Molecular Targeted Therapy"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Tumor Microenvironment",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "DE",
+                  "qualifierName": "drug effects"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "GE",
+                  "qualifierName": "genetics"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "IM",
+                  "qualifierName": "immunology"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Immune Checkpoint Inhibitors",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "TU",
+                  "qualifierName": "therapeutic use"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "chemicalList": {
+        "chemical": [
+          {
+            "name": "Immune Checkpoint Inhibitors",
+            "registryNumber": "0"
+          }
+        ]
+      },
+      "subsetList": {
+        "subset": [
+          {
+            "code": "IM",
+            "name": "Index Medicus"
+          }
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.1038/s41392-024-01979-x"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC11491057"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC11491057?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 706,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "N",
+      "hasLabsLinks": "Y",
+      "hasData": "Y",
+      "license": "cc by",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "Y",
+      "tmAccessionTypeList": {
+        "accessionType": [
+          "gen",
+          "nct",
+          "doi"
+        ]
+      },
+      "dateOfCompletion": "2024-10-18",
+      "dateOfCreation": "2024-10-17",
+      "dateOfRevision": "2025-07-29",
+      "electronicPublicationDate": "2024-10-18",
+      "firstPublicationDate": "2024-10-18",
+      "firstIndexDate": "2024-10-19",
+      "fullTextReceivedDate": "2025-02-05",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "36336680",
+      "source": "MED",
+      "pmid": "36336680",
+      "pmcid": "PMC9637765",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC9637765"
+        ]
+      },
+      "doi": "10.1038/s41392-022-01211-8",
+      "title": "Epigenetic regulation of aging: implications for interventions of aging and diseases.",
+      "authorString": "Wang K, Liu H, Hu Q, Wang L, Liu J, Zheng Z, Zhang W, Ren J, Zhu F, Liu GH.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Wang K",
+            "lastName": "Wang",
+            "firstName": "Kang",
+            "initials": "K",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "State Key Laboratory of Membrane Biology, Institute of Zoology, Chinese Academy of Sciences, 100101, Beijing, China."
+                },
+                {
+                  "affiliation": "State Key Laboratory of Stem Cell and Reproductive Biology, Institute of Zoology, Chinese Academy of Sciences, 100101, Beijing, China."
+                },
+                {
+                  "affiliation": "University of Chinese Academy of Sciences, 100049, Beijing, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Liu H",
+            "lastName": "Liu",
+            "firstName": "Huicong",
+            "initials": "H",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "School of Biomedical Engineering, Shanghai Jiao Tong University, 200030, Shanghai, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Hu Q",
+            "lastName": "Hu",
+            "firstName": "Qinchao",
+            "initials": "Q",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "State Key Laboratory of Membrane Biology, Institute of Zoology, Chinese Academy of Sciences, 100101, Beijing, China."
+                },
+                {
+                  "affiliation": "CAS Key Laboratory of Genomic and Precision Medicine, Beijing Institute of Genomics, Chinese Academy of Sciences and China National Center for Bioinformation, 100101, Beijing, China."
+                },
+                {
+                  "affiliation": "Hospital of Stomatology, Sun Yat-sen University, 510060, Guangzhou, China."
+                },
+                {
+                  "affiliation": "Guangdong Provincial Key Laboratory of Stomatology, Guanghua School of Stomatology, Sun Yat-sen University, 510060, Guangzhou, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Wang L",
+            "lastName": "Wang",
+            "firstName": "Lingna",
+            "initials": "L",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "School of Biomedical Engineering, Shanghai Jiao Tong University, 200030, Shanghai, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Liu J",
+            "lastName": "Liu",
+            "firstName": "Jiaqing",
+            "initials": "J",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "School of Biomedical Engineering, Shanghai Jiao Tong University, 200030, Shanghai, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Zheng Z",
+            "lastName": "Zheng",
+            "firstName": "Zikai",
+            "initials": "Z",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "University of Chinese Academy of Sciences, 100049, Beijing, China."
+                },
+                {
+                  "affiliation": "CAS Key Laboratory of Genomic and Precision Medicine, Beijing Institute of Genomics, Chinese Academy of Sciences and China National Center for Bioinformation, 100101, Beijing, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Zhang W",
+            "lastName": "Zhang",
+            "firstName": "Weiqi",
+            "initials": "W",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-8885-5104"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "University of Chinese Academy of Sciences, 100049, Beijing, China."
+                },
+                {
+                  "affiliation": "CAS Key Laboratory of Genomic and Precision Medicine, Beijing Institute of Genomics, Chinese Academy of Sciences and China National Center for Bioinformation, 100101, Beijing, China."
+                },
+                {
+                  "affiliation": "Institute for Stem Cell and Regeneration, Chinese Academy of Sciences, 100101, Beijing, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Ren J",
+            "lastName": "Ren",
+            "firstName": "Jie",
+            "initials": "J",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "University of Chinese Academy of Sciences, 100049, Beijing, China. renjie@big.ac.cn."
+                },
+                {
+                  "affiliation": "CAS Key Laboratory of Genomic and Precision Medicine, Beijing Institute of Genomics, Chinese Academy of Sciences and China National Center for Bioinformation, 100101, Beijing, China. renjie@big.ac.cn."
+                },
+                {
+                  "affiliation": "Institute for Stem Cell and Regeneration, Chinese Academy of Sciences, 100101, Beijing, China. renjie@big.ac.cn."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Zhu F",
+            "lastName": "Zhu",
+            "firstName": "Fangfang",
+            "initials": "F",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "School of Biomedical Engineering, Shanghai Jiao Tong University, 200030, Shanghai, China. zhuff@sjtu.edu.cn."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Liu GH",
+            "lastName": "Liu",
+            "firstName": "Guang-Hui",
+            "initials": "GH",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0001-9289-8177"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "State Key Laboratory of Membrane Biology, Institute of Zoology, Chinese Academy of Sciences, 100101, Beijing, China. ghliu@ioz.ac.cn."
+                },
+                {
+                  "affiliation": "University of Chinese Academy of Sciences, 100049, Beijing, China. ghliu@ioz.ac.cn."
+                },
+                {
+                  "affiliation": "Institute for Stem Cell and Regeneration, Chinese Academy of Sciences, 100101, Beijing, China. ghliu@ioz.ac.cn."
+                },
+                {
+                  "affiliation": "Advanced Innovation Center for Human Brain Protection, National Clinical Research Center for Geriatric Disorders, Xuanwu Hospital, Capital Medical University, 100053, Beijing, China. ghliu@ioz.ac.cn."
+                },
+                {
+                  "affiliation": "Beijing Institute for Stem Cell and Regenerative Medicine, 100101, Beijing, China. ghliu@ioz.ac.cn."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0001-9289-8177"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-8885-5104"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "altmetrics",
+          "supporting_data"
+        ]
+      },
+      "journalInfo": {
+        "issue": "1",
+        "volume": "7",
+        "journalIssueId": 3448669,
+        "dateOfPublication": "2022 Nov",
+        "monthOfPublication": 11,
+        "yearOfPublication": 2022,
+        "journal": {
+          "medlineAbbreviation": "Signal Transduct Target Ther",
+          "title": "Signal transduction and targeted therapy",
+          "essn": "2059-3635",
+          "issn": "2095-9907",
+          "nlmid": "101676423",
+          "isoabbreviation": "Signal Transduct Target Ther"
+        },
+        "printPublicationDate": "2022-11-01"
+      },
+      "pubYear": "2022",
+      "pageInfo": "374",
+      "abstractText": "Aging is accompanied by the decline of organismal functions and a series of prominent hallmarks, including genetic and epigenetic alterations. These aging-associated epigenetic changes include DNA methylation, histone modification, chromatin remodeling, non-coding RNA (ncRNA) regulation, and RNA modification, all of which participate in the regulation of the aging process, and hence contribute to aging-related diseases. Therefore, understanding the epigenetic mechanisms in aging will provide new avenues to develop strategies to delay aging. Indeed, aging interventions based on manipulating epigenetic mechanisms have led to the alleviation of aging or the extension of the lifespan in animal models. Small molecule-based therapies and reprogramming strategies that enable epigenetic rejuvenation have been developed for ameliorating or reversing aging-related conditions. In addition, adopting health-promoting activities, such as caloric restriction, exercise, and calibrating circadian rhythm, has been demonstrated to delay aging. Furthermore, various clinical trials for aging intervention are ongoing, providing more evidence of the safety and efficacy of these therapies. Here, we review recent work on the epigenetic regulation of aging and outline the advances in intervention strategies for aging and age-associated diseases. A better understanding of the critical roles of epigenetics in the aging process will lead to more clinical advances in the prevention of human aging and therapy of aging-related diseases.",
+      "affiliation": "State Key Laboratory of Membrane Biology, Institute of Zoology, Chinese Academy of Sciences, 100101, Beijing, China.",
+      "publicationStatus": "epublish",
+      "language": "eng",
+      "pubModel": "Electronic",
+      "pubTypeList": {
+        "pubType": [
+          "Research Support, Non-U.S. Gov't",
+          "review-article",
+          "Review",
+          "Journal Article"
+        ]
+      },
+      "meshHeadingList": {
+        "meshHeading": [
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Animals"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Humans"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Chromatin Assembly and Disassembly"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "DNA Methylation",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "GE",
+                  "qualifierName": "genetics"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Epigenesis, Genetic",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "GE",
+                  "qualifierName": "genetics"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Protein Processing, Post-Translational"
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Aging",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "GE",
+                  "qualifierName": "genetics"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "subsetList": {
+        "subset": [
+          {
+            "code": "IM",
+            "name": "Index Medicus"
+          }
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.1038/s41392-022-01211-8"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC9637765"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC9637765?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 571,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "N",
+      "hasLabsLinks": "Y",
+      "hasData": "Y",
+      "license": "cc by",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "Y",
+      "tmAccessionTypeList": {
+        "accessionType": [
+          "nct",
+          "doi"
+        ]
+      },
+      "dateOfCompletion": "2022-11-08",
+      "dateOfCreation": "2022-11-06",
+      "dateOfRevision": "2026-09-29",
+      "electronicPublicationDate": "2022-11-07",
+      "firstPublicationDate": "2022-11-07",
+      "firstIndexDate": "2022-11-07",
+      "fullTextReceivedDate": "2025-02-04",
+      "hasEvaluations": "N"
+    }
+  ]
+}

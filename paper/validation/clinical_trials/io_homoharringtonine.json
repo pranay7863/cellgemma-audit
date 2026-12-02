@@ -1,0 +1,21 @@
+{
+  "totalCount": 1,
+  "studies": [
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT00002574",
+          "briefTitle": "Homoharringtonine and Interferon Alfa in Treating Patients With Chronic Myelogenous Leukemia"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED"
+        },
+        "designModule": {
+          "phases": [
+            "PHASE2"
+          ]
+        }
+      }
+    }
+  ]
+}

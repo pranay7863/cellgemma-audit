@@ -1,0 +1,621 @@
+{
+  "intra_modal_shared_target": {
+    "auroc": 0.5951,
+    "ci95": [
+      0.5535,
+      0.6326
+    ],
+    "p_value": 1.1833645880471379e-06,
+    "n_pos": 208,
+    "n_pairs": 15225
+  },
+  "intra_modal_moa": {
+    "Adrenoceptor agonist": {
+      "n_drugs": 8,
+      "auroc": 0.5075,
+      "p_value": 0.4455561142274224,
+      "intra_mean": 0.0017,
+      "inter_mean": 0.0006
+    },
+    "Androgen receptor antagonist": {
+      "n_drugs": 4,
+      "auroc": 0.6286,
+      "p_value": 0.14243490052244848,
+      "intra_mean": 0.0453,
+      "inter_mean": 0.0005
+    },
+    "CDK inhibitor": {
+      "n_drugs": 3,
+      "auroc": 0.8186,
+      "p_value": 0.027335694346239954,
+      "intra_mean": 0.069,
+      "inter_mean": -0.0016
+    },
+    "Cyclooxygenase inhibitor": {
+      "n_drugs": 8,
+      "auroc": 0.576,
+      "p_value": 0.08340830758099876,
+      "intra_mean": 0.0309,
+      "inter_mean": -0.0006
+    },
+    "DNA methyltransferase inhibitor": {
+      "n_drugs": 3,
+      "auroc": 0.7782,
+      "p_value": 0.04973900469086164,
+      "intra_mean": 0.0432,
+      "inter_mean": 0.0004
+    },
+    "DNA synthesis/repair inhibitor": {
+      "n_drugs": 24,
+      "auroc": 0.4873,
+      "p_value": 0.7619738375537792,
+      "intra_mean": 0.0012,
+      "inter_mean": -0.0003
+    },
+    "EGFR/ERBB inhibitor": {
+      "n_drugs": 9,
+      "auroc": 0.5543,
+      "p_value": 0.13173473771102545,
+      "intra_mean": 0.0085,
+      "inter_mean": -0.0041
+    },
+    "Glucocorticoid receptor agonist": {
+      "n_drugs": 5,
+      "auroc": 0.5086,
+      "p_value": 0.4628948444976332,
+      "intra_mean": -0.0029,
+      "inter_mean": -0.0003
+    },
+    "Glucose transporter inhibitor": {
+      "n_drugs": 3,
+      "auroc": 0.5413,
+      "p_value": 0.40841447371326645,
+      "intra_mean": 0.1531,
+      "inter_mean": -0.0024
+    },
+    "HDAC inhibitor": {
+      "n_drugs": 4,
+      "auroc": 0.5266,
+      "p_value": 0.41339935798281835,
+      "intra_mean": 0.0178,
+      "inter_mean": -0.0069
+    },
+    "JAK/STAT inhibitor": {
+      "n_drugs": 5,
+      "auroc": 0.4189,
+      "p_value": 0.8118231099603648,
+      "intra_mean": -0.0167,
+      "inter_mean": -0.0016
+    },
+    "MEK inhibitor": {
+      "n_drugs": 2,
+      "auroc": 0.856,
+      "p_value": 0.14579055441478453,
+      "intra_mean": 0.0237,
+      "inter_mean": -0.0093
+    },
+    "MTOR inhibitor": {
+      "n_drugs": 3,
+      "auroc": 0.9624,
+      "p_value": 0.0002698562609918257,
+      "intra_mean": 0.1011,
+      "inter_mean": -0.0115
+    },
+    "Microtubule inhibitor": {
+      "n_drugs": 5,
+      "auroc": 0.7371,
+      "p_value": 0.004871192904145969,
+      "intra_mean": 0.1837,
+      "inter_mean": -0.0181
+    },
+    "Multi-TK inhibitor": {
+      "n_drugs": 7,
+      "auroc": 0.7639,
+      "p_value": 1.5759365030636973e-05,
+      "intra_mean": 0.0515,
+      "inter_mean": -0.0024
+    },
+    "Other TK inhibitor": {
+      "n_drugs": 9,
+      "auroc": 0.6682,
+      "p_value": 0.0002633557555116481,
+      "intra_mean": 0.0407,
+      "inter_mean": 0.0009
+    },
+    "Proteasome inhibitor": {
+      "n_drugs": 2,
+      "auroc": 0.6379,
+      "p_value": 0.36344969199178534,
+      "intra_mean": 0.0137,
+      "inter_mean": 0.0055
+    },
+    "RAF inhibitor": {
+      "n_drugs": 3,
+      "auroc": 0.697,
+      "p_value": 0.1261753513014403,
+      "intra_mean": 0.0466,
+      "inter_mean": -0.0008
+    },
+    "RAS inhibitor": {
+      "n_drugs": 2,
+      "auroc": 0.286,
+      "p_value": 0.7145790554414786,
+      "intra_mean": -0.0359,
+      "inter_mean": 0.0003
+    },
+    "Retinoic receptor agonist": {
+      "n_drugs": 3,
+      "auroc": 0.7658,
+      "p_value": 0.05848851817826294,
+      "intra_mean": 0.0353,
+      "inter_mean": -0.0034
+    },
+    "Sonic inhibitor": {
+      "n_drugs": 3,
+      "auroc": 0.5197,
+      "p_value": 0.45628187057959346,
+      "intra_mean": -0.0052,
+      "inter_mean": 0.0019
+    }
+  },
+  "cross_modal_global_inhibitors": {
+    "rank": {
+      "auroc": 0.5026,
+      "ci95": [
+        0.4284,
+        0.5761
+      ],
+      "p_value": 0.9523731423427572
+    },
+    "residual": {
+      "auroc": 0.5156,
+      "ci95": [
+        0.4381,
+        0.5943
+      ],
+      "p_value": 0.7180111925749557
+    },
+    "zspec": {
+      "auroc": 0.4914,
+      "ci95": [
+        0.4256,
+        0.5646
+      ],
+      "p_value": 0.841842435200164
+    }
+  },
+  "essential_vs_signaling_stratification": {
+    "essential_n": 7,
+    "signaling_n": 8,
+    "residual_auroc": {
+      "essential_mean": 0.7004,
+      "signaling_mean": 0.3499,
+      "mwu_p": 0.0007228903504473763
+    },
+    "rank_auroc": {
+      "essential_mean": 0.7096,
+      "signaling_mean": 0.3493,
+      "mwu_p": 0.0010878010878010878
+    }
+  },
+  "posthoc_linear_alignment": {
+    "raw_rank_auroc": 0.5026,
+    "centroid_subtracted_auroc": 0.4825,
+    "zspec_auroc": 0.4914,
+    "loto_ridge_pca12_auroc": 0.6561,
+    "loto_per_target": {
+      "KD_MAP2K1": 0.3912,
+      "KD_EGFR": 0.6371,
+      "KD_HDAC1": 0.9877,
+      "KD_HDAC2": 0.9856,
+      "KD_HDAC6": 0.3086,
+      "KD_DNMT1": 0.8774,
+      "KD_PSMB5": 0.6914,
+      "KD_CDK4": 0.8127,
+      "KD_CDK6": 0.3815,
+      "KD_MTOR": 0.8416,
+      "KD_TOP2A": 0.5192,
+      "KD_TOP1": 0.6377,
+      "KD_XPO1": 0.8689,
+      "KD_TYMS": 0.5744,
+      "KD_PARP1": 0.7531
+    },
+    "strict_lopo_ridge_pca12_auroc": 0.6519,
+    "strict_lopo_perm_null_mean": 0.5034,
+    "strict_lopo_perm_p": 0.004,
+    "strict_lopo_per_target": {
+      "KD_MAP2K1": 0.3912,
+      "KD_EGFR": 0.6371,
+      "KD_HDAC1": 0.8827,
+      "KD_HDAC2": 0.9506,
+      "KD_HDAC6": 0.2922,
+      "KD_DNMT1": 0.8774,
+      "KD_PSMB5": 0.6914,
+      "KD_CDK4": 0.8512,
+      "KD_CDK6": 0.449,
+      "KD_MTOR": 0.8416,
+      "KD_TOP2A": 0.5183,
+      "KD_TOP1": 0.6377,
+      "KD_XPO1": 0.8689,
+      "KD_TYMS": 0.5744,
+      "KD_PARP1": 0.7531
+    }
+  },
+  "nr3c1_polarity_control": {
+    "kd_vs_antagonist_res": 0.2317,
+    "kd_vs_agonists_res_mean": 0.2129,
+    "kd_vs_agonists_res_list": {
+      "Betamethasone dipropionate": 0.2428,
+      "Budesonide": 0.2158,
+      "Dexamethasone": 0.3032,
+      "Methylprednisolone succinate": 0.0126,
+      "Triamcinolone": 0.2902
+    },
+    "kd_vs_antagonist_z": 0.0024,
+    "kd_vs_agonists_z_mean": 0.0076,
+    "intramodal_agonist_agonist_z_mean": -0.0029,
+    "intramodal_antagonist_agonist_z_mean": -0.0083
+  },
+  "dose_response": {
+    "n_drugs": 10,
+    "n_monotonic_deg": 2,
+    "median_deg_by_dose": {
+      "0.05": 635.5,
+      "0.5": 616.0,
+      "5.0": 737.5
+    },
+    "mean_cos": {
+      "0.05_vs_0.5": 0.2163,
+      "0.5_vs_5.0": 0.4125,
+      "0.05_vs_5.0": 0.1935
+    },
+    "wilcoxon_p_cos_0.5_5_gt_0.05_5": 0.013671875,
+    "wilcoxon_p_deg_5_gt_0.05": 0.0009765625,
+    "per_drug": [
+      {
+        "drug": "Altretamine",
+        "deg_0.05": 311,
+        "deg_0.5": 601,
+        "deg_5.0": 448,
+        "cos_0.05_0.5": 0.418,
+        "cos_0.5_5.0": 0.6436,
+        "cos_0.05_5.0": 0.3529,
+        "monotonic": false
+      },
+      {
+        "drug": "Cysteamine (hydrochloride)",
+        "deg_0.05": 324,
+        "deg_0.5": 313,
+        "deg_5.0": 535,
+        "cos_0.05_0.5": 0.4279,
+        "cos_0.5_5.0": 0.2647,
+        "cos_0.05_5.0": 0.2074,
+        "monotonic": false
+      },
+      {
+        "drug": "Dexamethasone",
+        "deg_0.05": 724,
+        "deg_0.5": 611,
+        "deg_5.0": 741,
+        "cos_0.05_0.5": 0.0219,
+        "cos_0.5_5.0": 0.3947,
+        "cos_0.05_5.0": 0.0719,
+        "monotonic": false
+      },
+      {
+        "drug": "Drospirenone",
+        "deg_0.05": 735,
+        "deg_0.5": 747,
+        "deg_5.0": 745,
+        "cos_0.05_0.5": 0.1687,
+        "cos_0.5_5.0": 0.7464,
+        "cos_0.05_5.0": 0.1217,
+        "monotonic": false
+      },
+      {
+        "drug": "Entrectinib",
+        "deg_0.05": 310,
+        "deg_0.5": 735,
+        "deg_5.0": 735,
+        "cos_0.05_0.5": 0.1369,
+        "cos_0.5_5.0": 0.1952,
+        "cos_0.05_5.0": 0.1605,
+        "monotonic": true
+      },
+      {
+        "drug": "Eplerenone",
+        "deg_0.05": 727,
+        "deg_0.5": 430,
+        "deg_5.0": 740,
+        "cos_0.05_0.5": 0.2299,
+        "cos_0.5_5.0": 0.3532,
+        "cos_0.05_5.0": 0.1744,
+        "monotonic": false
+      },
+      {
+        "drug": "Homoharringtonine",
+        "deg_0.05": 744,
+        "deg_0.5": 742,
+        "deg_5.0": 762,
+        "cos_0.05_0.5": 0.433,
+        "cos_0.5_5.0": 0.4711,
+        "cos_0.05_5.0": 0.2677,
+        "monotonic": false
+      },
+      {
+        "drug": "L-Eflornithine (monohydrochloride)",
+        "deg_0.05": 600,
+        "deg_0.5": 426,
+        "deg_5.0": 608,
+        "cos_0.05_0.5": 0.1182,
+        "cos_0.5_5.0": 0.1113,
+        "cos_0.05_5.0": 0.4136,
+        "monotonic": false
+      },
+      {
+        "drug": "Omeprazole",
+        "deg_0.05": 671,
+        "deg_0.5": 621,
+        "deg_5.0": 726,
+        "cos_0.05_0.5": 0.05,
+        "cos_0.5_5.0": 0.4915,
+        "cos_0.05_5.0": 0.0309,
+        "monotonic": false
+      },
+      {
+        "drug": "Pasireotide (acetate)",
+        "deg_0.05": 339,
+        "deg_0.5": 738,
+        "deg_5.0": 745,
+        "cos_0.05_0.5": 0.158,
+        "cos_0.5_5.0": 0.453,
+        "cos_0.05_5.0": 0.1342,
+        "monotonic": true
+      }
+    ]
+  },
+  "single_cell_persister": {
+    "in_dist_drug_pair_cos_mean": 0.6767,
+    "ood_crispr_pair_cos_mean": 0.4994,
+    "stability_mwu_p": 2.700609164402093e-46,
+    "per_perturbation": [
+      {
+        "kind": "crispr",
+        "label": "KD_KRAS",
+        "mean_cos": 0.5472,
+        "std_cos": 0.1174,
+        "min_cos": 0.2389,
+        "max_cos": 0.7244
+      },
+      {
+        "kind": "crispr",
+        "label": "KD_MYC",
+        "mean_cos": 0.4361,
+        "std_cos": 0.178,
+        "min_cos": 0.1772,
+        "max_cos": 0.767
+      },
+      {
+        "kind": "crispr",
+        "label": "KD_NFE2L2",
+        "mean_cos": 0.6109,
+        "std_cos": 0.104,
+        "min_cos": 0.2927,
+        "max_cos": 0.7868
+      },
+      {
+        "kind": "crispr",
+        "label": "KD_SMARCA2",
+        "mean_cos": 0.4634,
+        "std_cos": 0.1207,
+        "min_cos": 0.1796,
+        "max_cos": 0.6701
+      },
+      {
+        "kind": "crispr",
+        "label": "KD_YAP1_WWTR1",
+        "mean_cos": 0.4393,
+        "std_cos": 0.1876,
+        "min_cos": -0.1003,
+        "max_cos": 0.7904
+      },
+      {
+        "kind": "drug",
+        "label": "Altretamine",
+        "mean_cos": 0.7615,
+        "std_cos": 0.0442,
+        "min_cos": 0.6694,
+        "max_cos": 0.8595
+      },
+      {
+        "kind": "drug",
+        "label": "Cysteamine (hydrochloride)",
+        "mean_cos": 0.7122,
+        "std_cos": 0.0549,
+        "min_cos": 0.594,
+        "max_cos": 0.8155
+      },
+      {
+        "kind": "drug",
+        "label": "Dexamethasone",
+        "mean_cos": 0.6878,
+        "std_cos": 0.059,
+        "min_cos": 0.5899,
+        "max_cos": 0.8576
+      },
+      {
+        "kind": "drug",
+        "label": "Drospirenone",
+        "mean_cos": 0.5997,
+        "std_cos": 0.0776,
+        "min_cos": 0.439,
+        "max_cos": 0.7812
+      },
+      {
+        "kind": "drug",
+        "label": "Entrectinib",
+        "mean_cos": 0.665,
+        "std_cos": 0.058,
+        "min_cos": 0.5569,
+        "max_cos": 0.8411
+      },
+      {
+        "kind": "drug",
+        "label": "Eplerenone",
+        "mean_cos": 0.6228,
+        "std_cos": 0.0961,
+        "min_cos": 0.4223,
+        "max_cos": 0.7588
+      },
+      {
+        "kind": "drug",
+        "label": "Homoharringtonine",
+        "mean_cos": 0.5961,
+        "std_cos": 0.1184,
+        "min_cos": 0.3379,
+        "max_cos": 0.8294
+      },
+      {
+        "kind": "drug",
+        "label": "L-Eflornithine (monohydrochloride)",
+        "mean_cos": 0.7072,
+        "std_cos": 0.0527,
+        "min_cos": 0.5976,
+        "max_cos": 0.8158
+      },
+      {
+        "kind": "drug",
+        "label": "Omeprazole",
+        "mean_cos": 0.76,
+        "std_cos": 0.0362,
+        "min_cos": 0.6956,
+        "max_cos": 0.8404
+      },
+      {
+        "kind": "drug",
+        "label": "Pasireotide (acetate)",
+        "mean_cos": 0.6545,
+        "std_cos": 0.0531,
+        "min_cos": 0.5107,
+        "max_cos": 0.7683
+      }
+    ],
+    "homoharringtonine_serpine1_responders": [
+      {
+        "cell_idx": 23,
+        "nz_genes": 10006,
+        "SERPINE1_ctrl": 1.777,
+        "VIM_ctrl": 1.006,
+        "SMAD3_ctrl": 1.679,
+        "TOP2A_ctrl": 0.305,
+        "SERPINE1_dn": true,
+        "SERPINE1_dn_rank": 1
+      },
+      {
+        "cell_idx": 29,
+        "nz_genes": 8765,
+        "SERPINE1_ctrl": 2.151,
+        "VIM_ctrl": 0.973,
+        "SMAD3_ctrl": 1.421,
+        "TOP2A_ctrl": 0.229,
+        "SERPINE1_dn": true,
+        "SERPINE1_dn_rank": 1
+      },
+      {
+        "cell_idx": 55,
+        "nz_genes": 8468,
+        "SERPINE1_ctrl": 1.701,
+        "VIM_ctrl": 0.951,
+        "SMAD3_ctrl": 1.685,
+        "TOP2A_ctrl": 0.028,
+        "SERPINE1_dn": true,
+        "SERPINE1_dn_rank": 1
+      },
+      {
+        "cell_idx": 56,
+        "nz_genes": 7642,
+        "SERPINE1_ctrl": 1.536,
+        "VIM_ctrl": 0.862,
+        "SMAD3_ctrl": 1.175,
+        "TOP2A_ctrl": 0.286,
+        "SERPINE1_dn": true,
+        "SERPINE1_dn_rank": 17
+      },
+      {
+        "cell_idx": 68,
+        "nz_genes": 8703,
+        "SERPINE1_ctrl": 2.096,
+        "VIM_ctrl": 1.389,
+        "SMAD3_ctrl": 1.339,
+        "TOP2A_ctrl": 0.106,
+        "SERPINE1_dn": true,
+        "SERPINE1_dn_rank": 6
+      }
+    ],
+    "homoharringtonine_serpine1_escapers": [
+      {
+        "cell_idx": 3,
+        "nz_genes": 6637,
+        "SERPINE1_ctrl": 0.945,
+        "VIM_ctrl": 1.052,
+        "SMAD3_ctrl": 1.613,
+        "TOP2A_ctrl": 0.057,
+        "SERPINE1_dn": false,
+        "SERPINE1_dn_rank": null
+      },
+      {
+        "cell_idx": 43,
+        "nz_genes": 7270,
+        "SERPINE1_ctrl": 0.998,
+        "VIM_ctrl": 1.225,
+        "SMAD3_ctrl": 1.605,
+        "TOP2A_ctrl": 0.208,
+        "SERPINE1_dn": false,
+        "SERPINE1_dn_rank": null
+      },
+      {
+        "cell_idx": 54,
+        "nz_genes": 8044,
+        "SERPINE1_ctrl": 1.537,
+        "VIM_ctrl": 1.23,
+        "SMAD3_ctrl": 1.3,
+        "TOP2A_ctrl": 0.352,
+        "SERPINE1_dn": false,
+        "SERPINE1_dn_rank": null
+      },
+      {
+        "cell_idx": 76,
+        "nz_genes": 8271,
+        "SERPINE1_ctrl": 0.777,
+        "VIM_ctrl": 0.852,
+        "SMAD3_ctrl": 1.314,
+        "TOP2A_ctrl": 0.096,
+        "SERPINE1_dn": false,
+        "SERPINE1_dn_rank": null
+      },
+      {
+        "cell_idx": 98,
+        "nz_genes": 7734,
+        "SERPINE1_ctrl": 0.352,
+        "VIM_ctrl": 1.236,
+        "SMAD3_ctrl": 1.494,
+        "TOP2A_ctrl": 0.156,
+        "SERPINE1_dn": false,
+        "SERPINE1_dn_rank": null
+      }
+    ],
+    "homoharringtonine_baseline_serpine1_mwu_p": 0.015873015873015872,
+    "homoharringtonine_resp_mean_ctrl_serpine1": 1.852,
+    "homoharringtonine_esc_mean_ctrl_serpine1": 0.922
+  },
+  "k562_siloing": {
+    "crispr_crispr_mean": 0.1741,
+    "drug_drug_mean": 0.2272,
+    "crispr_drug_mean": 0.0689,
+    "intra_vs_cross_mwu_p": 3.0342768135511486e-14
+  },
+  "mean_delta_inflation_trap": {
+    "top25_raw_stage2_with_zero_stage1_immune_up": 11,
+    "fraction": 0.44
+  }
+}

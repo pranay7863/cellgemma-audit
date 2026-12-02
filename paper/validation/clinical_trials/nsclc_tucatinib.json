@@ -1,0 +1,387 @@
+{
+  "totalCount": 5,
+  "studies": [
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT06067776",
+          "briefTitle": "Osimertinib, Cetuximab, and Tucatinib for the Treatment of EGFR-Mutant Stage IV or Recurrent Non-small Lung Cell Cancer"
+        },
+        "statusModule": {
+          "overallStatus": "UNKNOWN"
+        },
+        "designModule": {
+          "phases": [
+            "PHASE1"
+          ]
+        },
+        "armsInterventionsModule": {
+          "armGroups": [
+            {
+              "label": "Treatment (tucatinib, osimertinib, cetuximab)",
+              "type": "EXPERIMENTAL",
+              "description": "Patients receive tucatinib 200mg orally BID, osimertinib 80mg orally daily, and cetuximab 250mg/m\\^2 IV every 2 weeks of a 28-day cycle. Cycles repeat every 28 days in the absence of disease progression or unacceptable toxicity.",
+              "interventionNames": [
+                "Biological: Cetuximab",
+                "Drug: Osimertinib",
+                "Drug: Tucatinib"
+              ]
+            }
+          ],
+          "interventions": [
+            {
+              "type": "BIOLOGICAL",
+              "name": "Cetuximab",
+              "description": "Given IV",
+              "armGroupLabels": [
+                "Treatment (tucatinib, osimertinib, cetuximab)"
+              ],
+              "otherNames": [
+                "ERBITUX"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Osimertinib",
+              "description": "Given PO",
+              "armGroupLabels": [
+                "Treatment (tucatinib, osimertinib, cetuximab)"
+              ],
+              "otherNames": [
+                "TAGRISSO"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Tucatinib",
+              "description": "Given PO",
+              "armGroupLabels": [
+                "Treatment (tucatinib, osimertinib, cetuximab)"
+              ],
+              "otherNames": [
+                "TUKYSA"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT02892123",
+          "briefTitle": "Trial of ZW25 (Zanidatamab) in Patients With Advanced HER2-expressing Cancers"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED"
+        },
+        "designModule": {
+          "phases": [
+            "PHASE1"
+          ]
+        },
+        "armsInterventionsModule": {
+          "armGroups": [
+            {
+              "label": "ZW25 (Zanidatamab) Monotherapy and ZW25 Combination Therapy",
+              "type": "EXPERIMENTAL",
+              "interventionNames": [
+                "Drug: ZW25 (Zanidatamab)",
+                "Drug: Paclitaxel",
+                "Drug: Capecitabine",
+                "Drug: Vinorelbine",
+                "Drug: Tucatinib"
+              ]
+            }
+          ],
+          "interventions": [
+            {
+              "type": "DRUG",
+              "name": "ZW25 (Zanidatamab)",
+              "description": "ZW25 administered IV once weekly, once every 2 weeks, or once every 3 weeks. Part 1: in multiple increasing doses; Part 2: ZW25 given at the MTD, OBD, or an RD identified in Part 1; Part 3: ZW25 given at the MTD, OBD, or an RD combined with one of the following selected drug combination:",
+              "armGroupLabels": [
+                "ZW25 (Zanidatamab) Monotherapy and ZW25 Combination Therapy"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Paclitaxel",
+              "description": "Combination therapy with ZW25 - Part 3 Treatment Groups 1 and 4",
+              "armGroupLabels": [
+                "ZW25 (Zanidatamab) Monotherapy and ZW25 Combination Therapy"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Capecitabine",
+              "description": "Combination therapy with ZW25 - Part 3 Treatment Groups 2 and 5",
+              "armGroupLabels": [
+                "ZW25 (Zanidatamab) Monotherapy and ZW25 Combination Therapy"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Vinorelbine",
+              "description": "Combination therapy with ZW25 - Part 3 Treatment Groups 3 and 6",
+              "armGroupLabels": [
+                "ZW25 (Zanidatamab) Monotherapy and ZW25 Combination Therapy"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Tucatinib",
+              "description": "Combination therapy with ZW25 and Capecitabine - Part 3 Treatment Group 7",
+              "armGroupLabels": [
+                "ZW25 (Zanidatamab) Monotherapy and ZW25 Combination Therapy"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Tucatinib",
+              "description": "Combination therapy with ZW25 - Part 3 Treatment Group 8 (may be opened if recommended by the Safety Monitoring Committee and/or the sponsor)",
+              "armGroupLabels": [
+                "ZW25 (Zanidatamab) Monotherapy and ZW25 Combination Therapy"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT05091528",
+          "briefTitle": "A Safety and Activity Study of SBT6050 in Combination With Other HER2-directed Therapies for HER2-positive Cancers"
+        },
+        "statusModule": {
+          "overallStatus": "TERMINATED"
+        },
+        "designModule": {
+          "phases": [
+            "PHASE1",
+            "PHASE2"
+          ]
+        },
+        "armsInterventionsModule": {
+          "armGroups": [
+            {
+              "label": "SBT6050 + T-DXd (5.4 mg/kg)",
+              "type": "EXPERIMENTAL",
+              "description": "SBT6050 plus trastuzumab deruxtecan",
+              "interventionNames": [
+                "Drug: SBT6050",
+                "Drug: trastuzumab deruxtecan"
+              ]
+            },
+            {
+              "label": "SBT6050 + T-DXd (6.4 mg/kg)",
+              "type": "EXPERIMENTAL",
+              "description": "SBT6050 plus trastuzumab deruxtecan",
+              "interventionNames": [
+                "Drug: SBT6050",
+                "Drug: trastuzumab deruxtecan"
+              ]
+            },
+            {
+              "label": "SBT6050 + Tucatinib + Trastuzumab + Capecitabine",
+              "type": "EXPERIMENTAL",
+              "description": "SBT6050 plus tucatinib, trastuzumab, and capecitabine",
+              "interventionNames": [
+                "Drug: SBT6050",
+                "Drug: tucatinib",
+                "Drug: trastuzumab",
+                "Drug: capecitabine"
+              ]
+            },
+            {
+              "label": "SBT6050 + Tucatinib + Trastuzumab",
+              "type": "EXPERIMENTAL",
+              "description": "SBT6050 plus tucatinib and trastuzumab",
+              "interventionNames": [
+                "Drug: SBT6050",
+                "Drug: tucatinib",
+                "Drug: trastuzumab"
+              ]
+            }
+          ],
+          "interventions": [
+            {
+              "type": "DRUG",
+              "name": "SBT6050",
+              "description": "Dose range of 0.45 to 0.6 mg/kg by subcutaneous (SC) injection in 21-day cycles",
+              "armGroupLabels": [
+                "SBT6050 + T-DXd (5.4 mg/kg)",
+                "SBT6050 + T-DXd (6.4 mg/kg)",
+                "SBT6050 + Tucatinib + Trastuzumab",
+                "SBT6050 + Tucatinib + Trastuzumab + Capecitabine"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "trastuzumab deruxtecan",
+              "description": "5.4 mg/kg by intravenous (IV) infusion in 21-day cycles",
+              "armGroupLabels": [
+                "SBT6050 + T-DXd (5.4 mg/kg)"
+              ],
+              "otherNames": [
+                "ENHERTU"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "tucatinib",
+              "description": "300 mg by mouth (PO) twice daily (BID)",
+              "armGroupLabels": [
+                "SBT6050 + Tucatinib + Trastuzumab",
+                "SBT6050 + Tucatinib + Trastuzumab + Capecitabine"
+              ],
+              "otherNames": [
+                "TUKYSA"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "trastuzumab",
+              "description": "8 mg/kg loading dose (first dose), then 6 mg/kg maintenance dose (subsequent doses) IV infusion in 21-day cycles",
+              "armGroupLabels": [
+                "SBT6050 + Tucatinib + Trastuzumab",
+                "SBT6050 + Tucatinib + Trastuzumab + Capecitabine"
+              ],
+              "otherNames": [
+                "HERCEPTIN"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "capecitabine",
+              "description": "1000 mg/m2 PO BID for 14 days of each 21-day cycle",
+              "armGroupLabels": [
+                "SBT6050 + Tucatinib + Trastuzumab + Capecitabine"
+              ],
+              "otherNames": [
+                "XELODA"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "trastuzumab deruxtecan",
+              "description": "6.4 mg/kg by IV infusion in 21-day cycles",
+              "armGroupLabels": [
+                "SBT6050 + T-DXd (6.4 mg/kg)"
+              ],
+              "otherNames": [
+                "ENHERTU"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT04579380",
+          "briefTitle": "Basket Study of Tucatinib and Trastuzumab in Solid Tumors With HER2 Alterations"
+        },
+        "statusModule": {
+          "overallStatus": "ACTIVE_NOT_RECRUITING"
+        },
+        "designModule": {
+          "phases": [
+            "PHASE2"
+          ]
+        },
+        "armsInterventionsModule": {
+          "armGroups": [
+            {
+              "label": "Tucatinib + Trastuzumab (+ Fulvestrant)",
+              "type": "EXPERIMENTAL",
+              "description": "Tucatinib + trastuzumab (+ fulvestrant in hormone-receptor positive HER2-mutant breast cancer only)",
+              "interventionNames": [
+                "Drug: tucatinib",
+                "Drug: trastuzumab",
+                "Drug: fulvestrant"
+              ]
+            }
+          ],
+          "interventions": [
+            {
+              "type": "DRUG",
+              "name": "tucatinib",
+              "description": "300 mg orally twice daily",
+              "armGroupLabels": [
+                "Tucatinib + Trastuzumab (+ Fulvestrant)"
+              ],
+              "otherNames": [
+                "TUKYSA, ARRY-380, ONT-380"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "trastuzumab",
+              "description": "Given into the vein (intravenously; IV). 8mg/kg IV on Cycle 1 Day 1, and 6mg/kg every 21 days starting on Cycle 2 Day 1",
+              "armGroupLabels": [
+                "Tucatinib + Trastuzumab (+ Fulvestrant)"
+              ],
+              "otherNames": [
+                "Herceptin"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "fulvestrant",
+              "description": "Given into the muscle (intramuscular; IM) once every 4 weeks starting from Cycle 1 Day 1, plus one dose on Cycle 1 Day 15. Only administered to participants with hormone-receptor positive breast cancer.",
+              "armGroupLabels": [
+                "Tucatinib + Trastuzumab (+ Fulvestrant)"
+              ],
+              "otherNames": [
+                "Faslodex"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT07768358",
+          "briefTitle": "Tucatinib Continuation Study"
+        },
+        "statusModule": {
+          "overallStatus": "NOT_YET_RECRUITING"
+        },
+        "designModule": {
+          "phases": [
+            "PHASE4"
+          ]
+        },
+        "armsInterventionsModule": {
+          "armGroups": [
+            {
+              "label": "tucatinib",
+              "type": "EXPERIMENTAL",
+              "description": "150 - 300 mg, by mouth, twice a day",
+              "interventionNames": [
+                "Drug: tucatinib"
+              ]
+            }
+          ],
+          "interventions": [
+            {
+              "type": "DRUG",
+              "name": "tucatinib",
+              "description": "150 - 300 mg, by mouth, twice a day",
+              "armGroupLabels": [
+                "tucatinib"
+              ],
+              "otherNames": [
+                "TUKYSA"
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

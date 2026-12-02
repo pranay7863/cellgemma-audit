@@ -1,0 +1,1356 @@
+{
+  "hitCount": 21,
+  "nextCursorMark": "AoIIQBRTDCg1NDE4NTQ3MQ==",
+  "results": [
+    {
+      "id": "42620550",
+      "source": "MED",
+      "pmid": "42620550",
+      "pmcid": "PMC13485557",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC13485557"
+        ]
+      },
+      "doi": "10.3389/fonc.2026.1912201",
+      "title": "A multicohort machine-learning prognostic signature reveals inflammatory immune remodeling and statin sensitivity in glioblastoma.",
+      "authorString": "Xing Z, Yang H, Lyu Y, Li J, Tian X, Shan Q, Liang W, Hu W, Zhou S, Wang X.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Xing Z",
+            "lastName": "Xing",
+            "firstName": "Zhe",
+            "initials": "Z",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Neurosurgery, The Fifth Affiliated Hospital of Zhengzhou University, Zhengzhou, Henan,\u00a0China."
+                },
+                {
+                  "affiliation": "Henan International Joint Laboratory of Glioma Metabolism and Microenvironment Research, Zhengzhou, Henan,\u00a0China."
+                },
+                {
+                  "affiliation": "Institute of Neuroscience, Zhengzhou University, Zhengzhou, Henan,\u00a0China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Yang H",
+            "lastName": "Yang",
+            "firstName": "Han",
+            "initials": "H",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Clinical Research and Translational Medicine, The Third Affiliated Hospital of Zhengzhou University, Zhengzhou, Henan,\u00a0China."
+                },
+                {
+                  "affiliation": "Tianjian Laboratory of Advanced Biomedical Sciences, School of Life Sciences, Zhengzhou University, Zhengzhou, Henan,\u00a0China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Lyu Y",
+            "lastName": "Lyu",
+            "firstName": "Yuan",
+            "initials": "Y",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Clinical Research and Translational Medicine, The Third Affiliated Hospital of Zhengzhou University, Zhengzhou, Henan,\u00a0China."
+                },
+                {
+                  "affiliation": "Tianjian Laboratory of Advanced Biomedical Sciences, School of Life Sciences, Zhengzhou University, Zhengzhou, Henan,\u00a0China."
+                },
+                {
+                  "affiliation": "Institute of Development and Metabolism, Zhengzhou University, Zhengzhou, Henan,\u00a0China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Li J",
+            "lastName": "Li",
+            "firstName": "Junqi",
+            "initials": "J",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Clinical Research and Translational Medicine, The Third Affiliated Hospital of Zhengzhou University, Zhengzhou, Henan,\u00a0China."
+                },
+                {
+                  "affiliation": "Institute of Development and Metabolism, Zhengzhou University, Zhengzhou, Henan,\u00a0China."
+                },
+                {
+                  "affiliation": "Henan Pediatric Brain Glioma Precision Diagnosis and Treatment Engineering Research Center, Zhengzhou, Henan,\u00a0China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Tian X",
+            "lastName": "Tian",
+            "firstName": "Xueli",
+            "initials": "X",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Clinical Research and Translational Medicine, The Third Affiliated Hospital of Zhengzhou University, Zhengzhou, Henan,\u00a0China."
+                },
+                {
+                  "affiliation": "Tianjian Laboratory of Advanced Biomedical Sciences, School of Life Sciences, Zhengzhou University, Zhengzhou, Henan,\u00a0China."
+                },
+                {
+                  "affiliation": "Henan Pediatric Brain Glioma Precision Diagnosis and Treatment Engineering Research Center, Zhengzhou, Henan,\u00a0China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Shan Q",
+            "lastName": "Shan",
+            "firstName": "Qiao",
+            "initials": "Q",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Henan Pediatric Brain Glioma Precision Diagnosis and Treatment Engineering Research Center, Zhengzhou, Henan,\u00a0China."
+                },
+                {
+                  "affiliation": "Department of Neurosurgery, The Third Affiliated Hospital of Zhengzhou University, Zhengzhou, Henan,\u00a0China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Liang W",
+            "lastName": "Liang",
+            "firstName": "Wulong",
+            "initials": "W",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Neurosurgery, The Fifth Affiliated Hospital of Zhengzhou University, Zhengzhou, Henan,\u00a0China."
+                },
+                {
+                  "affiliation": "Henan International Joint Laboratory of Glioma Metabolism and Microenvironment Research, Zhengzhou, Henan,\u00a0China."
+                },
+                {
+                  "affiliation": "Institute of Neuroscience, Zhengzhou University, Zhengzhou, Henan,\u00a0China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Hu W",
+            "lastName": "Hu",
+            "firstName": "Weihua",
+            "initials": "W",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Neurosurgery, The Fifth Affiliated Hospital of Zhengzhou University, Zhengzhou, Henan,\u00a0China."
+                },
+                {
+                  "affiliation": "Henan International Joint Laboratory of Glioma Metabolism and Microenvironment Research, Zhengzhou, Henan,\u00a0China."
+                },
+                {
+                  "affiliation": "Institute of Neuroscience, Zhengzhou University, Zhengzhou, Henan,\u00a0China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Zhou S",
+            "lastName": "Zhou",
+            "firstName": "Shaolong",
+            "initials": "S",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Neurosurgery, The Fifth Affiliated Hospital of Zhengzhou University, Zhengzhou, Henan,\u00a0China."
+                },
+                {
+                  "affiliation": "Henan International Joint Laboratory of Glioma Metabolism and Microenvironment Research, Zhengzhou, Henan,\u00a0China."
+                },
+                {
+                  "affiliation": "Institute of Neuroscience, Zhengzhou University, Zhengzhou, Henan,\u00a0China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Wang X",
+            "lastName": "Wang",
+            "firstName": "Xinjun",
+            "initials": "X",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Neurosurgery, The Fifth Affiliated Hospital of Zhengzhou University, Zhengzhou, Henan,\u00a0China."
+                },
+                {
+                  "affiliation": "Henan International Joint Laboratory of Glioma Metabolism and Microenvironment Research, Zhengzhou, Henan,\u00a0China."
+                },
+                {
+                  "affiliation": "Institute of Neuroscience, Zhengzhou University, Zhengzhou, Henan,\u00a0China."
+                },
+                {
+                  "affiliation": "Tianjian Laboratory of Advanced Biomedical Sciences, School of Life Sciences, Zhengzhou University, Zhengzhou, Henan,\u00a0China."
+                },
+                {
+                  "affiliation": "Institute of Development and Metabolism, Zhengzhou University, Zhengzhou, Henan,\u00a0China."
+                },
+                {
+                  "affiliation": "Henan Pediatric Brain Glioma Precision Diagnosis and Treatment Engineering Research Center, Zhengzhou, Henan,\u00a0China."
+                },
+                {
+                  "affiliation": "Department of Neurosurgery, The Third Affiliated Hospital of Zhengzhou University, Zhengzhou, Henan,\u00a0China."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "supporting_data"
+        ]
+      },
+      "journalInfo": {
+        "volume": "16",
+        "journalIssueId": 4110619,
+        "dateOfPublication": "2026 ",
+        "monthOfPublication": 0,
+        "yearOfPublication": 2026,
+        "journal": {
+          "medlineAbbreviation": "Front Oncol",
+          "title": "Frontiers in oncology",
+          "essn": "2234-943X",
+          "issn": "2234-943X",
+          "nlmid": "101568867",
+          "isoabbreviation": "Front Oncol"
+        },
+        "printPublicationDate": "2026-01-01"
+      },
+      "pubYear": "2026",
+      "pageInfo": "1912201",
+      "abstractText": "<h4>Introduction</h4>Glioblastoma (GBM) is characterized by substantial inter- and intra-tumoral heterogeneity. A robust multigene model may help address this heterogeneity and improve prognostic stratification.<h4>Methods</h4>We integrated 76 combinations derived from 10 machine-learning algorithms to develop a purificatory machine learning-derived gene signature (PMLS). The model was evaluated in 10 public cohorts comprising 1,097 patients and compared with common clinicopathological variables and 135 published prognostic signatures. Biological pathways, immune characteristics, and potential therapeutic agents associated with PMLS were further investigated.<h4>Results</h4>PMLS independently predicted patient prognosis and demonstrated robust performance across all cohorts. It outperformed common clinical and molecular characteristics and most published signatures. Higher PMLS scores were associated with increased proliferation, inflammatory signaling, altered molecular features, and extensive immune-microenvironment remodeling. Simvastatin and fluvastatin were identified as potential therapeutic candidates for high-risk patients.<h4>Discussion</h4>PMLS may provide a robust platform for prognostic stratification, biological interpretation, and the development of precision-treatment strategies for patients with GBM.",
+      "affiliation": "Department of Neurosurgery, The Fifth Affiliated Hospital of Zhengzhou University, Zhengzhou, Henan,\u00a0China.",
+      "publicationStatus": "epublish",
+      "language": "eng",
+      "pubModel": "Electronic-eCollection",
+      "pubTypeList": {
+        "pubType": [
+          "research-article",
+          "Journal Article"
+        ]
+      },
+      "keywordList": {
+        "keyword": [
+          "Biomarker",
+          "Glioblastoma",
+          "drug discovery",
+          "Immune Landscape",
+          "Computational Biology And Bioinformatics"
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.3389/fonc.2026.1912201"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC13485557"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC13485557?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 0,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "Y",
+      "hasLabsLinks": "N",
+      "hasData": "Y",
+      "license": "cc by",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "Y",
+      "tmAccessionTypeList": {
+        "accessionType": [
+          "geo"
+        ]
+      },
+      "dateOfCompletion": "2026-08-20",
+      "dateOfCreation": "2026-08-20",
+      "dateOfRevision": "2026-08-21",
+      "electronicPublicationDate": "2026-08-05",
+      "firstPublicationDate": "2026-08-05",
+      "firstIndexDate": "2026-08-22",
+      "fullTextReceivedDate": "2026-09-09",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "41416286",
+      "source": "MED",
+      "pmid": "41416286",
+      "pmcid": "PMC12709053",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC12709053"
+        ]
+      },
+      "doi": "10.7759/cureus.97009",
+      "title": "Necrotizing Autoimmune Myopathy With HMGCR Antibodies: An Uncommon Presentation of Autoimmune Myositis in a Middle-Aged Woman Without Known Malignancy, Connective Tissue Disorder, or Statin Therapy.",
+      "authorString": "Mahadevaswamy Susheela MK, Kethohalli Shivamurthy R, Mannath SN, Proctor S, Fernandez CJ.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Mahadevaswamy Susheela MK",
+            "lastName": "Mahadevaswamy Susheela",
+            "firstName": "Manoj Kumar",
+            "initials": "MK",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Diabetes and Endocrinology, United Lincolnshire Teaching Hospitals NHS Trust, Boston, GBR."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Kethohalli Shivamurthy R",
+            "lastName": "Kethohalli Shivamurthy",
+            "firstName": "Rekha",
+            "initials": "R",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Internal Medicine, United Lincolnshire Teaching Hospitals NHS Trust, Boston, GBR."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Mannath SN",
+            "lastName": "Mannath",
+            "firstName": "Sathia Narayanan",
+            "initials": "SN",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Diabetes and Endocrinology, United Lincolnshire Teaching Hospitals NHS Trust, Boston, GBR."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Proctor S",
+            "lastName": "Proctor",
+            "firstName": "Stephen",
+            "initials": "S",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Nephrology, University Hospitals of Derby and Burton NHS Foundation Trust, Derby, GBR."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Fernandez CJ",
+            "lastName": "Fernandez",
+            "firstName": "Cornelius James",
+            "initials": "CJ",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Endocrinology, United Lincolnshire Teaching Hospitals NHS Trust, Lincoln, GBR."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0002-1171-5525"
+          }
+        ]
+      },
+      "journalInfo": {
+        "issue": "11",
+        "volume": "17",
+        "journalIssueId": 4041154,
+        "dateOfPublication": "2025 Nov",
+        "monthOfPublication": 11,
+        "yearOfPublication": 2025,
+        "journal": {
+          "medlineAbbreviation": "Cureus",
+          "title": "Cureus",
+          "essn": "2168-8184",
+          "issn": "2168-8184",
+          "nlmid": "101596737",
+          "isoabbreviation": "Cureus"
+        },
+        "printPublicationDate": "2025-11-01"
+      },
+      "pubYear": "2025",
+      "pageInfo": "e97009",
+      "abstractText": "We report an uncommon presentation of necrotizing autoimmune myopathy (NAM) associated with anti-HMGCR antibodies in a middle-aged woman who lacked typical risk factors, including statin use, malignancy, or connective tissue disease. The patient presented with muscle weakness, markedly elevated creatine kinase levels, and muscle biopsy findings consistent with necrosis. Diagnosis of NAM was confirmed through the detection of anti-HMGCR antibodies. Despite the initiation of corticosteroid therapy, the condition progressed rapidly, highlighting the aggressive nature of this form of autoimmune myositis. This case underscores the importance of considering NAM in the differential diagnosis of idiopathic myopathy, even in the absence of common predisposing factors, and emphasizes the need for early detection and individualized treatment strategies.",
+      "affiliation": "Diabetes and Endocrinology, United Lincolnshire Teaching Hospitals NHS Trust, Boston, GBR.",
+      "publicationStatus": "epublish",
+      "language": "eng",
+      "pubModel": "Electronic-eCollection",
+      "pubTypeList": {
+        "pubType": [
+          "Journal Article",
+          "Case Reports",
+          "case-report"
+        ]
+      },
+      "keywordList": {
+        "keyword": [
+          "Muscle biopsy",
+          "Musculoskeletal Mri",
+          "Myositis-specific Antibodies",
+          "Systemic Steroid Therapy",
+          "Autoimmune Necrotizing Myositis"
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.7759/cureus.97009"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC12709053"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC12709053?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 0,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "N",
+      "hasLabsLinks": "N",
+      "hasData": "N",
+      "license": "cc by",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "N",
+      "dateOfCompletion": "2025-12-19",
+      "dateOfCreation": "2025-12-19",
+      "dateOfRevision": "2025-12-21",
+      "electronicPublicationDate": "2025-11-16",
+      "firstPublicationDate": "2025-11-16",
+      "firstIndexDate": "2025-12-19",
+      "fullTextReceivedDate": "2025-12-22",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "41384183",
+      "source": "MED",
+      "pmid": "41384183",
+      "pmcid": "PMC12689996",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC12689996"
+        ]
+      },
+      "doi": "10.7759/cureus.96449",
+      "title": "Statin-Induced Immune-Mediated Necrotizing Myopathy: A Case Report of a Rare and Underrecognized Cause of Progressive Weakness.",
+      "authorString": "Tangutoori S, Kommineni SS, Gullapalli D, Gudipati MK, Ganti SS.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Tangutoori S",
+            "lastName": "Tangutoori",
+            "firstName": "Shivendra",
+            "initials": "S",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Internal Medicine, Appalachian Regional Healthcare, Harlan, USA."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Kommineni SS",
+            "lastName": "Kommineni",
+            "firstName": "Sai Subramanyam",
+            "initials": "SS",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Internal Medicine, Appalachian Regional Healthcare, Harlan, USA."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Gullapalli D",
+            "lastName": "Gullapalli",
+            "firstName": "Dedeepya",
+            "initials": "D",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Pulmonary and Critical Care Medicine, UMass Chan Medical School - Baystate, Springfield, USA."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Gudipati MK",
+            "lastName": "Gudipati",
+            "firstName": "Mythili Kanthi",
+            "initials": "MK",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Internal Medicine, Appalachian Regional Healthcare, Harlan, USA."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Ganti SS",
+            "lastName": "Ganti",
+            "firstName": "Subramanya Shyam",
+            "initials": "SS",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Internal Medicine/Pulmonary Critical Care, Appalachian Regional Healthcare, Harlan, USA."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "supporting_data"
+        ]
+      },
+      "journalInfo": {
+        "issue": "11",
+        "volume": "17",
+        "journalIssueId": 4041154,
+        "dateOfPublication": "2025 Nov",
+        "monthOfPublication": 11,
+        "yearOfPublication": 2025,
+        "journal": {
+          "medlineAbbreviation": "Cureus",
+          "title": "Cureus",
+          "essn": "2168-8184",
+          "issn": "2168-8184",
+          "nlmid": "101596737",
+          "isoabbreviation": "Cureus"
+        },
+        "printPublicationDate": "2025-11-01"
+      },
+      "pubYear": "2025",
+      "pageInfo": "e96449",
+      "abstractText": "Statin-induced necrotizing autoimmune myopathy is a rare immune-mediated process that leads to muscle necrosis and occurs following exposure to statin therapy. The diagnostic clue for this disorder stems from the development of a proximal muscle weakness associated with the elevation of creatine kinase levels in association with the use of statin medication. Management mainly includes discontinuation of the statin medication, pursuing a tissue diagnosis, and early initiation of immunosuppressive therapy to preserve and regain muscle strength. We present the case of a 54-year-old patient with statin-induced necrotizing autoimmune myopathy who developed proximal muscle weakness a few months after initiation of statin therapy, was positive for anti-HMGCR (anti-hydroxy-methyl-glutaryl coA reductase) autoantibodies, and had evidence of muscle necrosis with minimal cellular infiltration on muscle biopsy.\u00a0A definitive diagnosis can often be made without biopsy in the presence of positive anti-HMGCR antibodies and a compatible clinical presentation, though biopsy remains valuable for seronegative or atypical cases. He was treated with immunosuppressive therapy using intravenous immunoglobulins and was noted to have a good response. This case report highlights the importance of early recognition of statin-related adverse effects that require urgent evaluation and timely therapy to preserve and improve the functional status of a patient.",
+      "affiliation": "Internal Medicine, Appalachian Regional Healthcare, Harlan, USA.",
+      "publicationStatus": "epublish",
+      "language": "eng",
+      "pubModel": "Electronic-eCollection",
+      "pubTypeList": {
+        "pubType": [
+          "Journal Article",
+          "Case Reports",
+          "case-report"
+        ]
+      },
+      "keywordList": {
+        "keyword": [
+          "Statin-induced Myopathy",
+          "Immune-mediated Necrotizing Myopathy",
+          "Lower Limb Weakness",
+          "Endocrine Myopathy",
+          "Statin Induced Necrotizing Autoimmune Myopathy"
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.7759/cureus.96449"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC12689996"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC12689996?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 0,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "N",
+      "hasLabsLinks": "N",
+      "hasData": "Y",
+      "license": "cc by",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "Y",
+      "tmAccessionTypeList": {
+        "accessionType": [
+          "doi"
+        ]
+      },
+      "dateOfCompletion": "2025-12-12",
+      "dateOfCreation": "2025-12-12",
+      "dateOfRevision": "2025-12-14",
+      "electronicPublicationDate": "2025-11-09",
+      "firstPublicationDate": "2025-11-09",
+      "firstIndexDate": "2025-12-12",
+      "fullTextReceivedDate": "2025-12-22",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "41303460",
+      "source": "MED",
+      "pmid": "41303460",
+      "pmcid": "PMC12652557",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC12652557"
+        ]
+      },
+      "doi": "10.3390/ijms262210977",
+      "title": "Targeting TOMM40 and TOMM22 to Rescue Statin-Impaired Mitochondrial Function, Dynamics, and Mitophagy in Skeletal Myotubes.",
+      "authorString": "Yang NV, Rogers S, Guerra R, Chao JY, Pagliarini DJ, Theusch E, Krauss RM.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Yang NV",
+            "lastName": "Yang",
+            "firstName": "Neil V",
+            "initials": "NV",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-8461-7854"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Nutritional Sciences & Toxicology, University of California, Berkeley, CA 94704, USA."
+                },
+                {
+                  "affiliation": "Department of Pediatrics, University of California, San Francisco, CA 90048, USA."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Rogers S",
+            "lastName": "Rogers",
+            "firstName": "Sean",
+            "initials": "S",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Cell Biology and Physiology, Washington University School of Medicine, St. Louis, MO 63110, USA."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Guerra R",
+            "lastName": "Guerra",
+            "firstName": "Rachel",
+            "initials": "R",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Cell Biology and Physiology, Washington University School of Medicine, St. Louis, MO 63110, USA."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Chao JY",
+            "lastName": "Chao",
+            "firstName": "Justin Y",
+            "initials": "JY",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0009-0002-7231-2161"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Nutritional Sciences & Toxicology, University of California, Berkeley, CA 94704, USA."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Pagliarini DJ",
+            "lastName": "Pagliarini",
+            "firstName": "David J",
+            "initials": "DJ",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Cell Biology and Physiology, Washington University School of Medicine, St. Louis, MO 63110, USA."
+                },
+                {
+                  "affiliation": "Department of Biochemistry and Molecular BioPhysics, Washington University School of Medicine, St. Louis, MO 63110, USA."
+                },
+                {
+                  "affiliation": "Department of Genetics, Washington University School of Medicine, St. Louis, MO 63110, USA."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Theusch E",
+            "lastName": "Theusch",
+            "firstName": "Elizabeth",
+            "initials": "E",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-5678-759X"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Pediatrics, University of California, San Francisco, CA 90048, USA."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Krauss RM",
+            "lastName": "Krauss",
+            "firstName": "Ronald M",
+            "initials": "RM",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-4172-6815"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Nutritional Sciences & Toxicology, University of California, Berkeley, CA 94704, USA."
+                },
+                {
+                  "affiliation": "Department of Pediatrics, University of California, San Francisco, CA 90048, USA."
+                },
+                {
+                  "affiliation": "Department of Medicine, University of California, San Francisco, CA 90048, USA."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0002-4172-6815"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-5678-759X"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-8461-7854"
+          },
+          {
+            "type": "ORCID",
+            "value": "0009-0002-7231-2161"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "supporting_data"
+        ]
+      },
+      "journalInfo": {
+        "issue": "22",
+        "volume": "26",
+        "journalIssueId": 4047032,
+        "dateOfPublication": "2025 Nov",
+        "monthOfPublication": 11,
+        "yearOfPublication": 2025,
+        "journal": {
+          "medlineAbbreviation": "Int J Mol Sci",
+          "title": "International journal of molecular sciences",
+          "essn": "1422-0067",
+          "issn": "1422-0067",
+          "nlmid": "101092791",
+          "isoabbreviation": "Int J Mol Sci"
+        },
+        "printPublicationDate": "2025-11-01"
+      },
+      "pubYear": "2025",
+      "pageInfo": "10977",
+      "abstractText": "Statins are the drugs most commonly used for lowering plasma low-density lipoprotein (LDL) cholesterol levels and reducing cardiovascular disease risk. Although generally well-tolerated, statins can induce myopathy, a major cause of non-adherence to treatment. Impaired mitochondrial function has been implicated in the development of statin-induced myopathy, but the underlying mechanism remains unclear. We have shown that simvastatin downregulates the transcription of <i>TOMM40</i> and <i>TOMM22</i>, genes that encode major subunits of the translocase of the outer mitochondrial membrane (TOM) complex. Mitochondrial effects of knockdown of <i>TOMM40</i> and <i>TOMM22</i> in mouse C2C12 and primary human skeletal cell myotubes include impaired oxidative function, increased superoxide production, reduced cholesterol and CoQ levels, and disrupted markers of mitochondrial dynamics and morphology as well as increased mitophagy, with similar effects resulting from simvastatin exposure. Overexpression of <i>TOMM40</i> and <i>TOMM22</i> in simvastatin-treated mouse and human skeletal muscle cells rescued effects on markers of mitochondrial dynamics and morphology, but not oxidative function or cholesterol and CoQ levels. These results show that TOMM40 and TOMM22 have key roles in maintaining both mitochondrial dynamics and function and indicate that their downregulation by statin treatment results in mitochondrial effects that may contribute to statin-induced myopathy.",
+      "affiliation": "Department of Nutritional Sciences & Toxicology, University of California, Berkeley, CA 94704, USA.",
+      "publicationStatus": "epublish",
+      "language": "eng",
+      "pubModel": "Electronic",
+      "pubTypeList": {
+        "pubType": [
+          "research-article",
+          "Journal Article"
+        ]
+      },
+      "grantsList": {
+        "grant": [
+          {
+            "agency": "NIH HHS",
+            "acronym": "NH",
+            "grantId": "1T32DK007120-23",
+            "orderIn": 0
+          },
+          {
+            "agency": "Jordan Family Foundation",
+            "grantId": "Jordan Family Foundation",
+            "orderIn": 0
+          },
+          {
+            "agency": "NIH HHS",
+            "acronym": "NH",
+            "grantId": "1R35GM131795-23",
+            "orderIn": 0
+          },
+          {
+            "agency": "NIDDK NIH HHS",
+            "acronym": "DK",
+            "grantId": "T32 DK007120",
+            "orderIn": 0
+          },
+          {
+            "agency": "NIGMS NIH HHS",
+            "acronym": "GM",
+            "grantId": "R35 GM131795",
+            "orderIn": 0
+          }
+        ]
+      },
+      "meshHeadingList": {
+        "meshHeading": [
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Cell Line"
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Mitochondria",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "DE",
+                  "qualifierName": "drug effects"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "ME",
+                  "qualifierName": "metabolism"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Animals"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Humans"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Mice"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Ubiquinone",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "ME",
+                  "qualifierName": "metabolism"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Simvastatin",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "AE",
+                  "qualifierName": "adverse effects"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "PD",
+                  "qualifierName": "pharmacology"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Cholesterol",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "ME",
+                  "qualifierName": "metabolism"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Membrane Transport Proteins",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "GE",
+                  "qualifierName": "genetics"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "ME",
+                  "qualifierName": "metabolism"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Hydroxymethylglutaryl-CoA Reductase Inhibitors",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "AE",
+                  "qualifierName": "adverse effects"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "PD",
+                  "qualifierName": "pharmacology"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Muscle Fibers, Skeletal",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "DE",
+                  "qualifierName": "drug effects"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "ME",
+                  "qualifierName": "metabolism"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Mitophagy",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "DE",
+                  "qualifierName": "drug effects"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Mitochondrial Precursor Protein Import Complex Proteins"
+          }
+        ]
+      },
+      "keywordList": {
+        "keyword": [
+          "Skeletal muscle",
+          "Statin",
+          "transmission electron microscopy",
+          "Mitochondrial Dynamics",
+          "Translocase Of Outer Mitochondrial Membrane"
+        ]
+      },
+      "chemicalList": {
+        "chemical": [
+          {
+            "name": "TOMM40 protein, human",
+            "registryNumber": "0"
+          },
+          {
+            "name": "Membrane Transport Proteins",
+            "registryNumber": "0"
+          },
+          {
+            "name": "Ubiquinone",
+            "registryNumber": "1339-63-5"
+          },
+          {
+            "name": "Hydroxymethylglutaryl-CoA Reductase Inhibitors",
+            "registryNumber": "0"
+          },
+          {
+            "name": "Cholesterol",
+            "registryNumber": "97C5T2UQ7J"
+          },
+          {
+            "name": "Simvastatin",
+            "registryNumber": "AGG2FN16EV"
+          },
+          {
+            "name": "Mitochondrial Precursor Protein Import Complex Proteins",
+            "registryNumber": "0"
+          }
+        ]
+      },
+      "subsetList": {
+        "subset": [
+          {
+            "code": "IM",
+            "name": "Index Medicus"
+          }
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.3390/ijms262210977"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC12652557"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC12652557?pdf=render"
+          }
+        ]
+      },
+      "commentCorrectionList": {
+        "commentCorrection": [
+          {
+            "source": "MED",
+            "id": "37425714",
+            "reference": "bioRxiv. 2023 Jun 26:2023.06.24.546411. doi: 10.1101/2023.06.24.546411.",
+            "type": "Update of",
+            "orderIn": 1
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 2,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "Y",
+      "hasLabsLinks": "Y",
+      "hasData": "Y",
+      "license": "cc by",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "Y",
+      "tmAccessionTypeList": {
+        "accessionType": [
+          "doi"
+        ]
+      },
+      "dateOfCompletion": "2025-11-27",
+      "dateOfCreation": "2025-11-27",
+      "dateOfRevision": "2025-12-03",
+      "electronicPublicationDate": "2025-11-13",
+      "firstPublicationDate": "2025-11-13",
+      "firstIndexDate": "2025-11-27",
+      "fullTextReceivedDate": "2025-12-22",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "41200259",
+      "source": "MED",
+      "pmid": "41200259",
+      "pmcid": "PMC12588542",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC12588542"
+        ]
+      },
+      "doi": "10.7759/cureus.96123",
+      "title": "Statin-Associated Immune-Mediated Necrotizing Myopathy With Dual Anti-3-Hydroxy-3-Methylglutaryl-Coenzyme A Reductase (Anti-HMGCR) and Anti-OJ Positivity: A Case Report of Fulminant Weakness and Respiratory Failure.",
+      "authorString": "Rahman MA, John D, Khan T, Farooq M, Hidelaratchi P.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Rahman MA",
+            "lastName": "Rahman",
+            "firstName": "Mohammad Ashiqur",
+            "initials": "MA",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Respiratory Medicine, University Hospitals of Leicester NHS Trust, Leicester, GBR."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "John D",
+            "lastName": "John",
+            "firstName": "Deena",
+            "initials": "D",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Respiratory Medicine, University Hospitals of Leicester NHS Trust, Leicester, GBR."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Khan T",
+            "lastName": "Khan",
+            "firstName": "Tehreem",
+            "initials": "T",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Respiratory Medicine, University Hospitals of Leicester NHS Trust, Leicester, GBR."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Farooq M",
+            "lastName": "Farooq",
+            "firstName": "Muhammad",
+            "initials": "M",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Respiratory Medicine, University Hospitals of Leicester NHS Trust, Leicester, GBR."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Hidelaratchi P",
+            "lastName": "Hidelaratchi",
+            "firstName": "Priyangika",
+            "initials": "P",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Respiratory Medicine, University Hospitals of Leicester NHS Trust, Leicester, GBR."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "journalInfo": {
+        "issue": "11",
+        "volume": "17",
+        "journalIssueId": 4041154,
+        "dateOfPublication": "2025 Nov",
+        "monthOfPublication": 11,
+        "yearOfPublication": 2025,
+        "journal": {
+          "medlineAbbreviation": "Cureus",
+          "title": "Cureus",
+          "essn": "2168-8184",
+          "issn": "2168-8184",
+          "nlmid": "101596737",
+          "isoabbreviation": "Cureus"
+        },
+        "printPublicationDate": "2025-11-01"
+      },
+      "pubYear": "2025",
+      "pageInfo": "e96123",
+      "abstractText": "Immune-mediated necrotizing myopathy (IMNM) is a rare and aggressive form\u00a0of idiopathic inflammatory myopathy, which is often associated with statin exposure and myositis-specific antibodies such as anti-HMGCR or anti-synthetase antibodies. It is characterized by rapidly progressive muscle weakness, markedly elevated creatine kinase (CK), and often significant morbidity due to respiratory or bulbar involvement.\u00a0 We share the story of a 71-year-old man with type 2 diabetes mellitus, asthma, chronic kidney disease, and hypercholesterolemia who presented with progressive weight loss and difficulty in walking. He was on Atorvastatin for elevated cholesterol levels. His condition rapidly worsened, leading to lower limb weakness, dysphagia, and recurrent type 2 respiratory failure, requiring prolonged non-invasive ventilation. Electromyography, lower limb MRI, showed features of polymyositis, and biopsy confirmed IMNM. Serology was positive for anti-HMG-CoA (3-hydroxy-3-methylglutaryl-coenzyme A) reductase and anti-OJ antibodies. He was treated with high-dose corticosteroids, mycophenolate, and intravenous immunoglobulin. His hospital course was complicated by aspiration pneumonia, paroxysmal atrial fibrillation, and severe dysphagia requiring gastrostomy feeding. With intensive multidisciplinary care, including respiratory, rheumatology, physiotherapy, and speech therapy, he gradually improved in respiratory function and mobility, regaining upper limb strength and partial independence at discharge.\u00a0 This case demonstrates the diagnostic complexity of IMNM, the need for early recognition in patients with statin exposure and rapidly progressive weakness, and the importance of aggressive immunosuppression alongside comprehensive multidisciplinary care. Despite multiple complications, meaningful functional recovery is possible with timely and coordinated management.",
+      "affiliation": "Respiratory Medicine, University Hospitals of Leicester NHS Trust, Leicester, GBR.",
+      "publicationStatus": "epublish",
+      "language": "eng",
+      "pubModel": "Electronic-eCollection",
+      "pubTypeList": {
+        "pubType": [
+          "Journal Article",
+          "Case Reports",
+          "case-report"
+        ]
+      },
+      "keywordList": {
+        "keyword": [
+          "Rheumatology",
+          "Pulmonology",
+          "Immune-mediated Necrotizing Myopathy",
+          "Anti-hmgcr Myopathy",
+          "Immune Mediated Necrotizing Myopathy (Imnm)",
+          "Anti-oj Myopathy",
+          "Life Support Non Invasive Ventilation",
+          "Myopathy Associated Respiratory Failure",
+          "Overlap Myopathy",
+          "Statin Associated Myopathy."
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.7759/cureus.96123"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC12588542"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC12588542?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 0,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "N",
+      "hasLabsLinks": "N",
+      "hasData": "N",
+      "license": "cc by",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "N",
+      "dateOfCompletion": "2025-11-07",
+      "dateOfCreation": "2025-11-07",
+      "dateOfRevision": "2025-11-09",
+      "electronicPublicationDate": "2025-11-05",
+      "firstPublicationDate": "2025-11-05",
+      "firstIndexDate": "2025-11-07",
+      "fullTextReceivedDate": "2025-12-04",
+      "hasEvaluations": "N"
+    }
+  ]
+}
