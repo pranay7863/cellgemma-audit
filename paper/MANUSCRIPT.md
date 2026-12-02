@@ -2,7 +2,7 @@
 
 **Author:** Pranay Nitin Mane  
 **Affiliation:** Stylomo AI Technologies Private Limited, Dhule, Maharashtra, India (`https://stylomo.com` · `hello@stylomo.com`)  
-**Date:** December 2, 2026 · **License:** CC BY 4.0 (Preprint) / Apache 2.0 (Code)  
+**Date:** December 2, 2026 · **DOI:** [`10.5281/zenodo.24750051`](https://doi.org/10.5281/zenodo.24750051) · **License:** CC BY 4.0 (Preprint) / Apache 2.0 (Code)  
 **Model Evaluated:** `google/cellgemma-e4b` (Google DeepMind, Apache 2.0) · **Code:** `https://github.com/pranay7863/cellgemma-audit`
 
 ---

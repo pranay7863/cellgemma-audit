@@ -2,6 +2,7 @@ cff-version: 1.2.0
 message: "If you use this audit, linear cross-modal subspace adapter, or 665-simulation dataset, please cite it as below."
 title: "Modality Siloing, Linear Subspace Rescue, and Multi-Cell Immuno-Sensitizing Drug Repurposing in CellGemma"
 version: 1.0.0
+doi: 10.5281/zenodo.24750051
 date-released: 2026-12-02
 license: Apache-2.0
 repository-code: "https://github.com/pranay7863/cellgemma-audit"

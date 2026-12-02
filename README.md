@@ -1,6 +1,12 @@
 # CellGemma Audit: Modality Siloing, Linear Subspace Rescue & Immuno-Sensitizing Drug Repurposing
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24750051.svg)](https://doi.org/10.5281/zenodo.24750051)
+[![License: Apache-2.0](https://img.shields.io/badge/Code-Apache%202.0-blue.svg)](LICENSE)
+[![Paper: CC BY 4.0](https://img.shields.io/badge/Preprint-CC%20BY%204.0-green.svg)](https://doi.org/10.5281/zenodo.24750051)
+
 Independent empirical stress-test, cross-lineage verification, and translational discovery study of Google DeepMind's **CellGemma** (`google/cellgemma-e4b`, Apache 2.0) across **665 single-cell simulations** in `KRAS` p.G12S / `STK11`-null / `SMARCA4`-null lung adenocarcinoma (**A549**) and chronic myeloid leukemia (**K562**).
+
+**Preprint DOI:** [https://doi.org/10.5281/zenodo.24750051](https://doi.org/10.5281/zenodo.24750051)
 
 ---
 
@@ -47,6 +53,22 @@ python paper/run_stage4_stats.py
 uv run --with matplotlib --with numpy paper/make_figures.py
 uv run --with matplotlib --with numpy paper/make_fig4.py
 uv run --python 3.12 --with reportlab --with pillow paper/build_pdf.py
+```
+
+## Citation
+
+```bibtex
+@misc{mane2026cellgemma,
+  title     = {Modality Siloing, Linear Subspace Rescue, and Multi-Cell Immuno-Sensitizing Drug Repurposing in CellGemma},
+  author    = {Mane, Pranay Nitin},
+  year      = {2026},
+  month     = dec,
+  version   = {1.0.0},
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.24750051},
+  url       = {https://doi.org/10.5281/zenodo.24750051},
+  note      = {Stylomo AI Technologies Private Limited. Code: https://github.com/pranay7863/cellgemma-audit}
+}
 ```
 
 ## Author & Affiliation
